@@ -66,6 +66,12 @@ const GUIDES = [
   ...['en', 'de'].map((l) => ({
     key: 'referees', src: `support/guides/openvolley-referee-day-one-${l}.pdf`, file: `openvolley-referee-day-one-${l}.pdf`, docLang: l,
   })),
+  // "Tablets in the hall with the desktop app" (the local server; de and en;
+  // sources in support/guides/src). "Which app for what" links it from the
+  // hall server row (APPS guide).
+  ...['en', 'de'].map((l) => ({
+    key: 'localServer', src: `support/guides/openvolley-local-server-${l}.pdf`, file: `openvolley-local-server-${l}.pdf`, docLang: l,
+  })),
   ...['en', 'de', 'fr', 'it'].map((l) => ({
     key: 'quick', src: `support/guides/openvolley-quick-guide-${l}.pdf`, file: `openvolley-quick-guide-${l}.pdf`, docLang: l,
   })),
@@ -105,14 +111,15 @@ const DOWNLOADS = [
   { label: 'Android', href: 'https://get.openvolley.app/#android', icon: 'tablet-smartphone' },
 ];
 
-// "Which app for what": the app, where it runs, and its help section
+// "Which app for what": the app, where it runs, its help section and (guide)
+// the GUIDES key of a guide it links in the page's language, when there is one
 const APPS = [
   { key: 'scorer', host: 'app.openvolley.app', icon: 'notebook-pen', section: 'home' },
   { key: 'referee', host: 'referee.openvolley.app', icon: 'whistle', section: 'referee' },
   { key: 'bench', host: 'bench.openvolley.app', icon: 'users', section: 'bench' },
   { key: 'livescore', host: 'livescore.openvolley.app', icon: 'radio', section: 'livescore' },
   { key: 'roster', host: 'roster.openvolley.app', icon: 'file-user', section: 'setup' },
-  { key: 'hall', host: 'get.openvolley.app', icon: 'server', section: 'connections' },
+  { key: 'hall', host: 'get.openvolley.app', icon: 'server', section: 'connections', guide: 'localServer' },
 ];
 
 // The page's own words. The form's labels follow the app's Support & feedback
@@ -154,6 +161,7 @@ const UI = {
       referees: { title: 'eScoresheet für Schiedsrichter:innen', desc: 'Was sich für Schiedsrichter:innen ändert: Kader, Schiedsrichter-Tablet, Rücknahmen, Unterschriften und wo ihr das Matchblatt für den Upload findet.' },
       scorers: { title: 'Tag 1 für Schreiber:innen', desc: 'Eine Seite für Schreiber:innen: zu Hause üben, das Spiel in der Halle erstellen, Kader, Auslosung, Unterschriften und Abschluss.' },
       clubs: { title: 'Tag 1 für Vereine', desc: 'Für Vereinsverantwortliche: Konto ja oder nein, einmal einrichten, Schreiber:innen einladen, Datenschutz.' },
+      localServer: { title: 'Tablets in der Halle mit der Desktop-App', desc: 'Die Desktop-App als lokaler Server: Tablets im WLAN der Halle oder im WLAN des Laptops verbinden, was ohne Internet passiert und was hilft, wenn etwas nicht geht.' },
       quick: { title: 'Kurzanleitung', desc: 'Das eScoresheet Schritt für Schritt, vom ersten Öffnen bis zum Spielende (OpenVolley 26.11.9).' },
       rollout: { title: 'Roll-out-Info', desc: 'Was das eScoresheet bietet und die nächsten Schritte der Einführung.' },
     },
@@ -162,6 +170,7 @@ const UI = {
     downloadsLead: 'Die Desktop-App für Windows, macOS und Linux und die Android-App. Alle Pakete und Signaturschlüssel stehen auf get.openvolley.app.',
     whichTitle: 'Welche App wofür',
     help: 'Hilfe',
+    guideLink: 'Anleitung (PDF)',
     apps: {
       scorer: { title: 'eScoresheet (Schreiber)', desc: 'Am Schreibertisch: Spiel einrichten, Auslosung, jeder Ballwechsel, Unterschriften. Im Browser oder als Desktop- oder Android-App.' },
       referee: { title: 'Schiedsrichter-Tablet', desc: 'Für den 1. und 2. Schiedsrichter: Spielstand, Aufstellungen mit Rotation, Auszeiten, Wechsel und Sanktionen.' },
@@ -262,6 +271,7 @@ const UI = {
       referees: { title: 'eScoresheet for referees', desc: 'What changes for referees: rosters, the referee tablet, taking a rally back, signatures and where you find the scoresheet for the upload.' },
       scorers: { title: 'Day one for scorers', desc: 'One page for scorers: practise at home, create the match in the hall, rosters, coin toss, signatures and closing the match.' },
       clubs: { title: 'Day one for clubs', desc: 'For club managers: account or not, the one-time setup, inviting scorers, data protection.' },
+      localServer: { title: 'Tablets in the hall with the desktop app', desc: 'The desktop app as the local server: connect the tablets on the hall Wi-Fi or the laptop’s own Wi-Fi, what happens without internet, and what helps when something does not work.' },
       quick: { title: 'Quick guide', desc: 'The eScoresheet step by step, from the first open to the match end (OpenVolley 26.11.9).' },
       rollout: { title: 'Roll-out info', desc: 'What the eScoresheet offers and the next steps of the roll-out.' },
     },
@@ -270,6 +280,7 @@ const UI = {
     downloadsLead: 'The desktop app for Windows, macOS and Linux, and the Android app. All packages and signing keys are on get.openvolley.app.',
     whichTitle: 'Which app for what',
     help: 'Help',
+    guideLink: 'Guide (PDF)',
     apps: {
       scorer: { title: 'eScoresheet (scorer)', desc: 'At the scorer’s table: match setup, coin toss, every rally, signatures. In the browser, or as the desktop or Android app.' },
       referee: { title: 'Referee tablet', desc: 'For the 1st and 2nd referee: the score, the line-ups with the rotation, time-outs, substitutions and sanctions.' },
@@ -798,12 +809,16 @@ function guidesHtml(lang, ui) {
   const downloads = DOWNLOADS.map((d) => `<a class="btn btn-ghost btn-sm" href="${d.href}">${icon(d.icon)}${d.label}</a>`).join('\n            ');
   const apps = APPS.map((a) => {
     const app = ui.apps[a.key];
+    const guide = a.guide && GUIDES.find((g) => g.key === a.guide && g.docLang === lang);
+    const guideLink = guide && ui.guideLink
+      ? `<a href="${GUIDE_URL}/${guide.file}" hreflang="${guide.docLang}" type="application/pdf">${t(ui.guideLink, lang)}</a>`
+      : '';
     return `<li class="app-row">
               <span class="row-icon">${icon(a.icon)}</span>
               <span class="row-body">
                 <span class="row-title">${t(app.title, lang)}</span>
                 <span class="row-desc">${t(app.desc, lang)}</span>
-                <span class="app-links"><a href="https://${a.host}">${a.host}</a><a href="#${a.section}">${t(ui.help, lang)}</a></span>
+                <span class="app-links"><a href="https://${a.host}">${a.host}</a><a href="#${a.section}">${t(ui.help, lang)}</a>${guideLink}</span>
               </span>
             </li>`;
   }).join('\n            ');
