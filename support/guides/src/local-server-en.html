@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpenVolley eScoresheet: tablets in the hall with the desktop app</title>
+<link rel="stylesheet" href="referee-day-one.css">
+</head>
+<body>
+<header><img src="../../../assets/brand/openvolley-lockup.svg" alt="OpenVolley"><span>As of 28.11.2026 · www.openvolley.app/en/support</span></header>
+
+<h1>Tablets in the hall with the desktop app</h1>
+<p class="lead">The OpenVolley desktop app on the scorer's laptop is also the local server for the tablets. The referee, bench and livescore tablets connect to the laptop over the hall's network, so they need no internet. This page says how to set it up and what happens during the match.</p>
+
+<h2>How it works</h2>
+<ul>
+<li><b>Local server and internet at the same time.</b> The tablets on the hall network follow the laptop. When the laptop has internet, it also keeps the cloud copy of the match up to date (cloud backup, online livescore) while it serves the tablets.</li>
+<li><b>The scorer's device has the final word.</b> The tablets show what the scorer records. A time-out request or a line-up sent from a bench tablet is only a notice until the scorer records or confirms it.</li>
+<li><b>No internet?</b> The hall goes on: scoring and the tablets on the hall network keep working. Only the cloud copy waits, and the laptop sends it when the internet is back.</li>
+</ul>
+<table class="cols3">
+<thead><tr><th>Step 1 offers</th><th>Windows</th><th>Linux</th><th>macOS</th></tr></thead>
+<tbody>
+<tr><th>“Hall Wi-Fi”</th><td>Yes, also with a network cable</td><td>Yes, also with a network cable</td><td>Yes, also with a network cable</td></tr>
+<tr><th>“Wi-Fi from this computer”</th><td>Yes. The laptop stays on its own Wi-Fi, so the cloud copy keeps going.</td><td>Yes. The laptop leaves its own Wi-Fi while this runs: the cloud copy waits unless the laptop is on a network cable.</td><td>Not offered. Use the hall Wi-Fi or a travel router.</td></tr>
+<tr><th>“Bluetooth” (“Experimental”)</th><td>Not offered</td><td>Last resort when no Wi-Fi works. Slow, about 6 devices.</td><td>Not offered</td></tr>
+</tbody>
+</table>
+
+<h2>Before the match day (once)</h2>
+<ol>
+<li>Install the desktop app on the scorer's laptop from <a href="https://get.openvolley.app">get.openvolley.app</a> (Windows, macOS or Linux). On Windows the installer asks once for an administrator password and lets the tablets through the firewall. On a Mac, if macOS asks whether OpenVolley may accept incoming network connections, choose “Allow”.</li>
+<li>Sign in on the laptop if the match should also go to the cloud. Without an account the match stays on the laptop, and the tablets work on the hall network only.</li>
+<li>Practise once: start a test match, connect one tablet as below and score a few points.</li>
+</ol>
+
+<h2>In the hall: connect the tablets</h2>
+<ol>
+<li>Open the desktop app on the laptop. It starts the local server by itself. Then open the match, because codes and PINs belong to a match (without one the dialog says “Open a match first”).</li>
+<li>Open the menu (☰) in the header and tap “Connect tablets”.</li>
+<li>Step 1, “How tablets connect”:
+<ul>
+<li>“Hall Wi-Fi”: the hall has a Wi-Fi and the laptop is on it, or on the hall network by cable (the dialog then shows “This computer: … (Ethernet)”). The tablets join the same Wi-Fi.</li>
+<li>“Wi-Fi from this computer”: there is no hall Wi-Fi, or the tablets cannot reach the laptop on it. Tap “Create Wi-Fi”, and the laptop makes its own Wi-Fi (OpenVolley-… with a password). On Linux the app may ask “Leave the hall Wi-Fi?” first. On each tablet, scan the Wi-Fi code first (“Scan to join this Wi-Fi first”). iPad: open the Camera, point it at the Wi-Fi code, tap “Join”. Android: Settings › Wi-Fi › QR icon (or the camera). If the tablet says “No internet”, choose “Stay connected”.</li>
+</ul>
+“Internet” is the other way: there the tablets use mobile data and follow the cloud copy, not the local server, and the laptop must be signed in and online.</li>
+<li>Step 2, “Which tablet”: pick “Referee”, “Home bench”, “Away bench” or “Livescore” and turn it on (“Let … in”).</li>
+<li>Step 3, “Scan, then enter the PIN”: scan the code with the tablet's camera. The tablet opens its page; type the PIN shown on the laptop and tap “Enter” (referee) or “Connect” (bench). The livescore needs no PIN. No camera? “Type the address” shows the address for the tablet's browser.</li>
+<li>Repeat steps 4 and 5 for every tablet, then tap “Done”. The chip in the header (for example 2/3) counts the connected tablets; tap it to see which one is missing.</li>
+</ol>
+
+<h2 class="page2">During the match</h2>
+<ul>
+<li><b>Keep the app running.</b> Closing the window asks “Keep OpenVolley running in the tray?”: choose “Hide window”, and the tablets stay connected. “Quit completely” stops the local server: the tablets on the hall network lose the connection and show that they are offline (“No connection to the server”). They do not switch to the internet by themselves. Start the app again and continue the match from Home; with “Wi-Fi from this computer”, create the Wi-Fi again.</li>
+<li><b>The internet drops?</b> Nothing to do. Scoring and the tablets on the hall network go on, because the server is on the laptop. The header shows “Local only (3 waiting)”: the changes wait on the laptop.</li>
+<li><b>The internet is back?</b> The laptop sends the waiting changes and the current score by itself, and the header goes back to “Connected”. Do not delete the match from the laptop while changes are waiting.</li>
+<li><b>“Sign in to sync”?</b> The laptop is not signed in, so the changes stay on it. Sign in if the match should go to the cloud; the waiting changes go up right after.</li>
+</ul>
+
+<div class="box">
+<h2>If something does not work</h2>
+<ul>
+<li><b>The tablet is on the Wi-Fi, but the page does not load.</b> Some hall Wi-Fis keep devices apart: choose “Wi-Fi from this computer” (or “Internet”). On Windows: Windows Security › Firewall &amp; network protection › Allow an app through firewall › OpenVolley › tick “Public”.</li>
+<li><b>Same network?</b> The laptop and the tablets must be on the same Wi-Fi. Step 1 names the laptop's Wi-Fi: compare it with the one on the tablet.</li>
+<li><b>“This computer is on no network.”</b> Connect the laptop to the hall Wi-Fi or a cable, or use “Wi-Fi from this computer”.</li>
+<li><b>“Needs the desktop app”:</b> you are in a browser, not in the desktop app. Open the desktop app.</li>
+<li><b>The laptop cannot create a Wi-Fi</b> (for example “The Wi-Fi adapter of this computer cannot host a hotspot.”), <b>or it is a Mac:</b> use a small travel router, no internet needed. Switch it on, connect the laptop and the tablets to it, then choose “Hall Wi-Fi”.</li>
+<li><b>The tablet shows “Connect to server”:</b> choose “Local server” and type the address from “Type the address” (step 5).</li>
+<li><b>The referee tablet says “Offline: no connection to the scoresheet”:</b> check that the laptop is on, the app runs and the tablet is still on the Wi-Fi. The tablet reconnects by itself; if not, tap “Refresh” in its menu.</li>
+<li><b>On Linux, a firewall message with a command:</b> run the command shown as administrator, then try again.</li>
+<li><b>The app does not start:</b> another program uses port 5173 or 8080, the ports the tablets connect to. Close it or restart the laptop.</li>
+<li><b>After the match</b>, if someone may have seen the Wi-Fi password: “New password” (while the Wi-Fi is off) makes a new one.</li>
+</ul>
+</div>
+<p class="foot"><b>Help:</b> “Help” in the “Connect tablets” dialog, and the questions under “Connecting tablets” on <a href="https://www.openvolley.app/en/support#connections">www.openvolley.app/en/support</a>; there is a form there too, or you write to support@openvolley.app and get the answer by email.</p>
+</body>
+</html>

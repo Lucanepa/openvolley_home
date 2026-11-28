@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>OpenVolley eScoresheet: Tablets in der Halle mit der Desktop-App</title>
+<link rel="stylesheet" href="referee-day-one.css">
+</head>
+<body>
+<header><img src="../../../assets/brand/openvolley-lockup.svg" alt="OpenVolley"><span>Stand 28.11.2026 · www.openvolley.app/support</span></header>
+
+<h1>Tablets in der Halle mit der Desktop-App</h1>
+<p class="lead">Die OpenVolley-Desktop-App auf dem Laptop am Schreibertisch ist auch der lokale Server für die Tablets. Die Tablets für Schiedsrichter, Bänke und Livescore verbinden sich über das Netz der Halle mit dem Laptop und brauchen darum kein Internet. Hier steht, wie du das einrichtest und was während des Spiels passiert.</p>
+
+<h2>So funktioniert es</h2>
+<ul>
+<li><b>Lokaler Server und Internet gleichzeitig.</b> Die Tablets im Hallennetz folgen dem Laptop. Hat der Laptop Internet, hält er zusätzlich die Cloud-Kopie des Spiels aktuell (Cloud-Backup, Online-Livescore), während er die Tablets bedient.</li>
+<li><b>Das Gerät des Schreibers hat das letzte Wort.</b> Die Tablets zeigen, was der Schreiber erfasst. Eine Anfrage für eine Auszeit oder eine Aufstellung vom Bank-Tablet ist nur ein Hinweis, bis der Schreiber sie erfasst oder bestätigt.</li>
+<li><b>Kein Internet?</b> Die Halle läuft weiter: Das Erfassen und die Tablets im Hallennetz funktionieren. Nur die Cloud-Kopie wartet, und der Laptop sendet sie, sobald das Internet zurück ist.</li>
+</ul>
+<table class="cols3">
+<thead><tr><th>Schritt 1 bietet</th><th>Windows</th><th>Linux</th><th>macOS</th></tr></thead>
+<tbody>
+<tr><th>«WLAN der Halle»</th><td>Ja, auch mit Netzwerkkabel</td><td>Ja, auch mit Netzwerkkabel</td><td>Ja, auch mit Netzwerkkabel</td></tr>
+<tr><th>«WLAN von diesem Computer»</th><td>Ja. Der Laptop bleibt in seinem eigenen WLAN, die Cloud-Kopie läuft weiter.</td><td>Ja. Der Laptop verlässt dabei sein eigenes WLAN: Die Cloud-Kopie wartet, ausser er hängt am Netzwerkkabel.</td><td>Nicht angeboten. Nimm das WLAN der Halle oder einen Reiserouter.</td></tr>
+<tr><th>«Bluetooth» («Experimentell»)</th><td>Nicht angeboten</td><td>Letzter Ausweg, wenn kein WLAN geht. Langsam, etwa 6 Geräte.</td><td>Nicht angeboten</td></tr>
+</tbody>
+</table>
+
+<h2>Vor dem Spieltag (einmal)</h2>
+<ol>
+<li>Installiere die Desktop-App von <a href="https://get.openvolley.app">get.openvolley.app</a> auf dem Laptop am Schreibertisch (Windows, macOS oder Linux). Unter Windows fragt das Installationsprogramm einmal nach einem Administratorpasswort und lässt die Tablets durch die Firewall. Fragt macOS, ob OpenVolley eingehende Netzwerkverbindungen annehmen darf, wähle «Erlauben».</li>
+<li>Melde dich auf dem Laptop an, wenn das Spiel auch in die Cloud soll. Ohne Konto bleibt das Spiel auf dem Laptop, und die Tablets gehen nur im Hallennetz.</li>
+<li>Übe einmal: Starte ein Testspiel, verbinde ein Tablet wie unten beschrieben und erfasse ein paar Punkte.</li>
+</ol>
+
+<h2>In der Halle: die Tablets verbinden</h2>
+<ol>
+<li>Öffne die Desktop-App auf dem Laptop. Sie startet den lokalen Server selbst. Öffne dann das Spiel, denn Codes und PINs gehören zu einem Spiel (ohne Spiel zeigt der Dialog «Zuerst ein Spiel öffnen»).</li>
+<li>Öffne das Menü (☰) in der Kopfzeile und tippe auf «Tablets verbinden».</li>
+<li>Schritt 1, «Wie die Tablets verbinden»:
+<ul>
+<li>«WLAN der Halle»: Die Halle hat WLAN und der Laptop ist darin, oder er hängt per Kabel im Hallennetz (dann zeigt der Dialog «Dieser Computer: … (Ethernet)»). Die Tablets gehen ins gleiche WLAN.</li>
+<li>«WLAN von diesem Computer»: Die Halle hat kein WLAN, oder die Tablets erreichen den Laptop darin nicht. Tippe auf «WLAN erstellen», und der Laptop macht ein eigenes WLAN (OpenVolley-… mit Passwort). Unter Linux fragt die App eventuell zuerst «Hallen-WLAN verlassen?». Scanne auf jedem Tablet zuerst den WLAN-Code («Zuerst scannen, um diesem WLAN beizutreten»). iPad: Kamera öffnen, auf den WLAN-Code richten, «Verbinden» tippen. Android: Einstellungen › WLAN › QR-Symbol (oder Kamera). Meldet das Tablet «Kein Internet», wähle «Verbunden bleiben».</li>
+</ul>
+«Internet» ist der andere Weg: Dort nutzen die Tablets mobile Daten und folgen der Cloud-Kopie, nicht dem lokalen Server, und der Laptop muss angemeldet und online sein.</li>
+<li>Schritt 2, «Welches Tablet»: Wähle «Schiedsrichter», «Heimbank», «Gästebank» oder «Livescore» und schalte es ein («… zulassen»).</li>
+<li>Schritt 3, «Scannen, dann PIN eingeben»: Scanne den Code mit der Kamera des Tablets. Das Tablet öffnet seine Seite; tippe die PIN vom Laptop ein und dann auf «Eingeben» (Schiedsrichter) oder «Verbinden» (Bank). Der Livescore braucht keine PIN. Keine Kamera? «Adresse eintippen» zeigt die Adresse für den Browser des Tablets.</li>
+<li>Wiederhole Schritt 4 und 5 für jedes Tablet und tippe dann auf «Fertig». Der Chip in der Kopfzeile (zum Beispiel 2/3) zählt die verbundenen Tablets; tippe darauf, um zu sehen, welches fehlt.</li>
+</ol>
+
+<h2 class="page2">Während des Spiels</h2>
+<ul>
+<li><b>Lass die App laufen.</b> Beim Schliessen des Fensters fragt sie «OpenVolley im Infobereich weiterlaufen lassen?»: Wähle «Fenster ausblenden», dann bleiben die Tablets verbunden. «Ganz beenden» stoppt den lokalen Server: Die Tablets im Hallennetz verlieren die Verbindung und zeigen, dass sie offline sind («Keine Verbindung zum Server»). Sie wechseln nicht von selbst aufs Internet. Starte die App wieder und setze das Spiel auf der Startseite fort; mit «WLAN von diesem Computer» erstellst du das WLAN neu.</li>
+<li><b>Internet weg?</b> Nichts zu tun. Das Erfassen und die Tablets im Hallennetz laufen weiter, weil der Server auf dem Laptop ist. Die Kopfzeile zeigt «Nur lokal (3 ausstehend)»: Die Änderungen warten auf dem Laptop.</li>
+<li><b>Internet zurück?</b> Der Laptop sendet die wartenden Änderungen und den aktuellen Spielstand selbst, und die Kopfzeile zeigt wieder «Verbunden». Lösche das Spiel nicht vom Laptop, solange Änderungen warten.</li>
+<li><b>«Zum Synchronisieren anmelden»?</b> Der Laptop ist nicht angemeldet, darum bleiben die Änderungen auf ihm. Melde dich an, wenn das Spiel in die Cloud soll; die wartenden Änderungen gehen gleich danach hoch.</li>
+</ul>
+
+<div class="box">
+<h2>Wenn etwas nicht geht</h2>
+<ul>
+<li><b>Das Tablet ist im WLAN, aber die Seite lädt nicht.</b> Manche Hallen-WLANs trennen die Geräte voneinander: Wähle «WLAN von diesem Computer» (oder «Internet»). Unter Windows: Windows-Sicherheit › Firewall- &amp; Netzwerkschutz › App durch Firewall zulassen › OpenVolley › «Öffentlich» ankreuzen.</li>
+<li><b>Gleiches Netz?</b> Laptop und Tablets müssen im gleichen WLAN sein. Schritt 1 nennt das WLAN des Laptops: Vergleiche es mit dem auf dem Tablet.</li>
+<li><b>«Dieser Computer ist in keinem Netz.»</b> Verbinde den Laptop mit dem WLAN der Halle oder einem Kabel, oder nimm «WLAN von diesem Computer».</li>
+<li><b>«Braucht die Desktop-App»:</b> Du bist im Browser, nicht in der Desktop-App. Öffne die Desktop-App.</li>
+<li><b>Der Laptop kann kein WLAN erstellen</b> (zum Beispiel «Der WLAN-Adapter dieses Computers kann keinen Hotspot bereitstellen.»), <b>oder es ist ein Mac:</b> Nimm einen kleinen Reiserouter, ohne Internet. Einschalten, Laptop und Tablets damit verbinden, dann «WLAN der Halle» wählen.</li>
+<li><b>Das Tablet zeigt «Mit Server verbinden»:</b> Wähle «Lokaler Server» und tippe die Adresse aus «Adresse eintippen» ein (Schritt 5).</li>
+<li><b>Das Schiedsrichter-Tablet meldet «Offline: keine Verbindung zum Matchblatt»:</b> Prüfe, ob der Laptop an ist, die App läuft und das Tablet noch im WLAN ist. Das Tablet verbindet sich von selbst wieder; sonst tippe in seinem Menü auf «Aktualisieren».</li>
+<li><b>Unter Linux eine Firewall-Meldung mit einem Befehl:</b> Führe den gezeigten Befehl als Administrator aus und versuche es dann erneut.</li>
+<li><b>Die App startet nicht:</b> Ein anderes Programm belegt Port 5173 oder 8080, mit denen sich die Tablets verbinden. Schliesse es oder starte den Laptop neu.</li>
+<li><b>Nach dem Spiel</b>, falls jemand das WLAN-Passwort gesehen hat: «Neues Passwort» (solange das WLAN aus ist) macht ein neues.</li>
+</ul>
+</div>
+<p class="foot"><b>Hilfe:</b> «Hilfe» im Dialog «Tablets verbinden» und die Fragen unter «Tablets verbinden» auf <a href="https://www.openvolley.app/support#connections">www.openvolley.app/support</a>; dort gibt es auch ein Formular, oder du schreibst an support@openvolley.app und bekommst die Antwort per E-Mail.</p>
+</body>
+</html>
