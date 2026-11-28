@@ -53,6 +53,27 @@ language, unless they picked one with the language switch.
 | `guides/openvolley-local-server-<lang>.pdf` | "Tablets in the hall with the desktop app": the desktop app as the local server for the tablets (hall Wi-Fi, the laptop's own Wi-Fi, what happens without internet, troubleshooting), two pages in de and en; sources `guides/src/local-server-<lang>.html`, printed by the same `render.sh`. Listed with the guides and linked from the hall server row of "Which app for what" (`guide` in `APPS`) | /support/guides/ |
 | `hyphenate.mjs` | Soft hyphens and a break after a slash between letters for the justified running text, in the page's language: the answers and descriptions at build time, the guides when printed. Quoted labels, links, addresses, numbers and names stay whole; the CSS says `hyphens: manual` | (built into the pages) |
 | `../support.css`, `../support.js` | Style, search and contact form | /support.css, /support.js |
+| (written by `build.mjs`) `offline.json` | What the app's "Prepare for offline" saves: the guides per language and the videos with posters and subtitles, each with its size and SHA-256 (see below) | /support/offline.json |
+| `../_headers` | `Access-Control-Allow-Origin: *` on the guides, the videos and `offline.json` (the app reads them from its own origins), `no-cache` on `offline.json` | (Cloudflare Pages) |
+
+## Offline in the app
+
+The app's "Prepare for offline" (openvolley repository,
+`escoresheet/frontend/src/lib/helpFiles.js`) saves the guides in the device's
+language and, when switched on, the videos, so they open in the app's help
+without internet. It reads which files there are from `/support/offline.json`,
+which `build.mjs` (`offlineManifest`) writes on every build: each guide of
+`GUIDES` per language with its English (and, where the page lists it, its
+own) title, and each published video with its poster and subtitles, each
+file with its size and SHA-256. The app downloads only files whose SHA-256
+changed and checks every download against it. New or changed guides and
+videos therefore reach the app with the next website deploy, no app release
+needed; a renamed `GUIDES` key is a new guide for the app.
+
+The app reads these files from its own origins (app.openvolley.app, and the
+Android, iOS and desktop apps), so they must answer with
+`Access-Control-Allow-Origin` (`_headers`: `*`, as Cloudflare Pages sends on
+every file anyway; they are public and read without cookies).
 
 The app streams the videos from `/support/videos/` too, so keep those names.
 Cloudflare Pages takes files up to 25 MiB; the videos are made to stay under
