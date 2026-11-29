@@ -14,6 +14,7 @@
 // support/README.md for updating them.
 
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, statSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROUTES as LEGAL_ROUTES, legalLinksHtml, slug } from '../legal/build.mjs';
@@ -34,6 +35,8 @@ const LANGS = ['de', 'en', 'fr', 'it'];
 export const ROUTES = { de: '/support', en: '/en/support', fr: '/fr/support', it: '/it/support' };
 const VIDEO_URL = '/support/videos';
 const GUIDE_URL = '/support/guides';
+// The list of the files the app saves for offline use (offlineManifest)
+const OFFLINE_URL = '/support/offline.json';
 const CONTACT_API = 'https://backend.openvolley.app/api/contact';
 const CONTACT_EMAIL = 'support@openvolley.app';
 // The backend's limits (escoresheet/backend/lib/contact.js)
@@ -1104,6 +1107,56 @@ ${alternates}
 `;
 }
 
+/** A published file of `dir` for the offline list: its name, size and SHA-256 (hex). */
+function offlineFile(dir, file) {
+  const buf = readFileSync(join(dir, file));
+  return { file, bytes: buf.length, sha256: createHash('sha256').update(buf).digest('hex') };
+}
+
+/**
+ * /support/offline.json: what the app's "Prepare for offline" saves on a
+ * device (openvolley repository, escoresheet/frontend/src/lib/helpFiles.js):
+ * every guide of GUIDES in each of its languages, and every published video
+ * with its poster and subtitles, each with its size and SHA-256. The app
+ * downloads only the files whose SHA-256 changed and checks each download
+ * against it. File names only: the guides are under /support/guides/, the
+ * videos under /support/videos/. No dates in it, so it changes only when a
+ * file does. Read from other origins (the app and its Android, iOS and
+ * desktop apps): see _headers.
+ */
+function offlineManifest(data) {
+  const guides = [];
+  for (const g of GUIDES) {
+    let entry = guides.find((x) => x.key === g.key);
+    if (!entry) {
+      // its title in each page language that has one (the fr and it pages
+      // list only the Quick guide: the app shows the others' English title)
+      const title = Object.fromEntries(LANGS.map((l) => [l, UI[l].guides?.[g.key]?.title]).filter(([, v]) => v));
+      if (!title.en) throw new Error(`support/build.mjs: guide "${g.key}" has no en title`);
+      entry = { key: g.key, title, files: {} };
+      guides.push(entry);
+    }
+    entry.files[g.docLang] = offlineFile(join(ROOT, dirname(g.src)), g.file);
+  }
+  const dir = join(HERE, 'videos');
+  const videos = [];
+  for (const v of data.videos.values()) {
+    const published = v.id === FIRST_MATCH ? data.firstMatch : (v.files ? v : null);
+    if (!published) continue;
+    videos.push({
+      id: v.id,
+      title: v.title,
+      durationSec: v.durationSec,
+      width: published.size?.width || null,
+      height: published.size?.height || null,
+      video: offlineFile(dir, v.file),
+      poster: offlineFile(dir, v.poster),
+      tracks: Object.fromEntries(Object.entries(v.tracks || {}).map(([l, f]) => [l, offlineFile(dir, f)])),
+    });
+  }
+  return { version: 1, guides, videos };
+}
+
 function build() {
   const data = loadData();
 
@@ -1130,8 +1183,12 @@ function build() {
     for (const g of GUIDES) copyFileSync(join(ROOT, g.src), join(guideDir, g.file));
   }
 
+  const offline = offlineManifest(data);
+  writeFileSync(join(OUT, OFFLINE_URL.slice(1)), `${JSON.stringify(offline)}\n`);
+
   const questions = data.help.sections.reduce((n, s) => n + s.faq.length, 0);
   console.log(`Support pages: ${LANGS.length} written (${data.help.sections.length} sections, ${questions} questions, ${videoFiles} video files, ${GUIDES.length} guides).`);
+  console.log(`Offline list ${OFFLINE_URL}: ${offline.guides.length} guides, ${offline.videos.length} videos.`);
 }
 
 build();

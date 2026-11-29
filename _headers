@@ -1,0 +1,21 @@
+# Cloudflare Pages response headers (build.sh copies this file to dist/).
+#
+# The OpenVolley app saves the guides and the help videos for offline use
+# ("Prepare for offline") and shows the videos' subtitles, so it reads these
+# files from another origin: app.openvolley.app in a browser, https://localhost
+# (Android app), capacitor://localhost (iOS app) and http://localhost:5173
+# (desktop app). They are public files, read without cookies, so any origin
+# may read them: "*". Cloudflare Pages already sends "*" on every file; the
+# rules below keep it stated for the files the app depends on. (_headers sets
+# one fixed value per path: naming only the app's origins would need a Pages
+# Function in front of every video, for files anyone can download anyway.)
+#
+# /support/offline.json lists those files with their size and SHA-256
+# (support/build.mjs offlineManifest): asked again on every Prepare.
+/support/offline.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
+/support/guides/*
+  Access-Control-Allow-Origin: *
+/support/videos/*
+  Access-Control-Allow-Origin: *
