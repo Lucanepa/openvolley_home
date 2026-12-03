@@ -91,7 +91,7 @@ const GROUPS = [
   { id: 'tablets', title: { de: 'Tablets und Anzeigen', en: 'Tablets and screens', fr: 'Tablettes et écrans', it: 'Tablet e schermi' },
     sections: ['connections', 'referee', 'bench', 'livescore'] },
   { id: 'devices', title: { de: 'Geräte, offline und Updates', en: 'Devices, offline and updates', fr: 'Appareils, hors ligne et mises à jour', it: 'Dispositivi, offline e aggiornamenti' },
-    sections: ['handover', 'sync-offline', 'install-updates'] },
+    sections: ['handover', 'sync-offline', 'hall-server', 'install-updates'] },
   { id: 'clubs', title: { de: 'Vereine und Teams', en: 'Clubs and teams', fr: 'Clubs et équipes', it: 'Società e squadre' },
     sections: ['club-manager', 'team-links', 'requests', 'team-manager', 'club-licences', 'club-api', 'manager-accounts'] },
   { id: 'more', title: { de: 'Weitere Werkzeuge', en: 'More tools', fr: 'Autres outils', it: 'Altri strumenti' },
