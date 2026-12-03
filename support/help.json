@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T19:07:21.195Z",
-  "appVersion": "26.11.9",
+  "generatedAt": "2026-12-03T12:07:24.145Z",
+  "appVersion": "26.11.11",
   "languages": [
     "en",
     "de",
@@ -196,10 +196,10 @@
             "it": "Svizzera o Globale?"
           },
           "answer": {
-            "en": "At the first open the app asks “How do you use OpenVolley?”. “Swiss”: Swiss league games with sign-in, the game list, the Einsatzliste, club rosters and the cloud. “Global”: any tournament or friendly, no sign-in, games and rosters from Excel; teams and players stay on this device. Change it later in “Options” › “Tool”, as long as no match is on this device.",
-            "de": "Beim ersten Öffnen fragt die App «Wie nutzt du OpenVolley?». «Schweiz»: Schweizer Ligaspiele mit Anmeldung, Spielliste, Einsatzliste, Vereinskadern und der Cloud. «Global»: jedes Turnier oder Freundschaftsspiel, ohne Anmeldung, Spiele und Kader aus Excel; Teams und Spieler bleiben auf diesem Gerät. Du kannst das später in «Optionen» › «Werkzeug» ändern, solange kein Spiel auf diesem Gerät ist.",
-            "fr": "À la première ouverture, l'app demande « Comment utilises-tu OpenVolley ? ». « Suisse » : les matchs des ligues suisses, avec connexion, la liste des matchs, l'Einsatzliste, les effectifs du club et le cloud. « Global » : n'importe quel tournoi ou match entre amis, sans connexion, matchs et effectifs depuis Excel ; les équipes et les joueurs restent sur cet appareil. Change-le plus tard dans « Options » › « Outil », tant qu'aucun match n'est sur cet appareil.",
-            "it": "Alla prima apertura l'app chiede «Come usi OpenVolley?». «Svizzera»: partite dei campionati svizzeri con accesso, lista delle partite, Einsatzliste, roster della società e cloud. «Globale»: qualsiasi torneo o amichevole, senza accesso, partite e roster da Excel; squadre e giocatori restano su questo dispositivo. Puoi cambiarlo più tardi in «Opzioni» › «Strumento», finché su questo dispositivo non c'è nessuna partita."
+            "en": "The app picks the tool from where you are: in Switzerland “Swiss” (Swiss league games with sign-in, the game list, the Einsatzliste, club rosters and the cloud), anywhere else “Global” (any tournament or friendly, no sign-in, games and rosters from Excel; teams and players stay on this device). Only if that check fails does it ask “How do you use OpenVolley?”. Change it in “Options” › “Tool”, as long as no match is on this device.",
+            "de": "Die App wählt das Werkzeug nach deinem Standort: in der Schweiz «Schweiz» (Schweizer Ligaspiele mit Anmeldung, Spielliste, Einsatzliste, Vereinskadern und der Cloud), überall sonst «Global» (jedes Turnier oder Freundschaftsspiel, ohne Anmeldung, Spiele und Kader aus Excel; Teams und Spieler bleiben auf diesem Gerät). Nur wenn diese Prüfung scheitert, fragt sie «Wie nutzt du OpenVolley?». Du kannst das in «Optionen» › «Werkzeug» ändern, solange kein Spiel auf diesem Gerät ist.",
+            "fr": "L'app choisit l'outil selon l'endroit où tu te trouves : en Suisse « Suisse » (les matchs des ligues suisses, avec connexion, la liste des matchs, l'Einsatzliste, les effectifs du club et le cloud), ailleurs « Global » (n'importe quel tournoi ou match entre amis, sans connexion, matchs et effectifs depuis Excel ; les équipes et les joueurs restent sur cet appareil). Seulement si cette vérification échoue, elle demande « Comment utilises-tu OpenVolley ? ». Change-le dans « Options » › « Outil », tant qu'aucun match n'est sur cet appareil.",
+            "it": "L'app sceglie lo strumento in base a dove ti trovi: in Svizzera «Svizzera» (partite dei campionati svizzeri con accesso, lista delle partite, Einsatzliste, roster della società e cloud), altrove «Globale» (qualsiasi torneo o amichevole, senza accesso, partite e roster da Excel; squadre e giocatori restano su questo dispositivo). Solo se questo controllo non riesce chiede «Come usi OpenVolley?». Puoi cambiarlo in «Opzioni» › «Strumento», finché su questo dispositivo non c'è nessuna partita."
           }
         },
         {
@@ -285,10 +285,10 @@
             "it": "Posso caricare la partita dal calendario?"
           },
           "answer": {
-            "en": "Yes. On the “Match info” card, tap “Load match from schedule”. Choose the gender and the league, then the game. The app fills in the game number, the teams, the date, the time, the hall and the referees. It needs an internet connection. Then set the team colours and the short names.",
-            "de": "Ja. Tippe auf der Karte «Spielinfo» auf «Spiel aus dem Spielplan laden». Wähle Geschlecht und Liga, dann das Spiel. Die App trägt Spielnummer, Teams, Datum, Zeit, Halle und Schiedsrichter ein. Dafür braucht es eine Internetverbindung. Lege danach die Teamfarben und die Kurznamen fest.",
-            "fr": "Oui. Sur la carte « Information match », appuie sur « Charger match depuis le calendrier ». Choisis le genre et la ligue, puis le match. L'app remplit le numéro du match, les équipes, la date, l'heure, la salle et les arbitres. Une connexion internet est nécessaire. Règle ensuite les couleurs et les noms courts des équipes.",
-            "it": "Sì. Sulla scheda «Info partita», tocca «Carica partita dal calendario». Scegli genere e campionato, poi la partita. L'app inserisce numero partita, squadre, data, ora, palestra e arbitri. Serve una connessione internet. Poi imposta i colori e i nomi brevi delle squadre."
+            "en": "Yes. On the “Match info” card, tap “Load match from schedule”. Choose the gender and the league, then the game. The app fills in the game number, the teams, the date, the time, the hall and the referees. It needs an internet connection. Then set the team colours.",
+            "de": "Ja. Tippe auf der Karte «Spielinfo» auf «Spiel aus dem Spielplan laden». Wähle Geschlecht und Liga, dann das Spiel. Die App trägt Spielnummer, Teams, Datum, Zeit, Halle und Schiedsrichter ein. Dafür braucht es eine Internetverbindung. Lege danach die Teamfarben fest.",
+            "fr": "Oui. Sur la carte « Information match », appuie sur « Charger match depuis le calendrier ». Choisis le genre et la ligue, puis le match. L'app remplit le numéro du match, les équipes, la date, l'heure, la salle et les arbitres. Une connexion internet est nécessaire. Règle ensuite les couleurs des équipes.",
+            "it": "Sì. Sulla scheda «Info partita», tocca «Carica partita dal calendario». Scegli genere e campionato, poi la partita. L'app inserisce numero partita, squadre, data, ora, palestra e arbitri. Serve una connessione internet. Poi imposta i colori delle squadre."
           }
         },
         {
@@ -330,10 +330,10 @@
             "it": "Quali ufficiali di gara devo inserire?"
           },
           "answer": {
-            "en": "The 1st referee and the scorer, with the scorer's date of birth. Signed in, the scorer is you. “Database” picks a referee from the list. The 2nd referee, the assistant scorer and the line judges are optional (switch them on). The 2nd referee and the assistant scorer sign at the match end when they are entered.",
-            "de": "Den 1. Schiedsrichter und den Schreiber, mit dem Geburtsdatum des Schreibers. Bist du angemeldet, bist du der Schreiber. «Datenbank» wählt einen Schiedsrichter aus der Liste. 2. Schiedsrichter, Schreiberassistent und Linienrichter sind freiwillig (schalte sie ein). Der 2. Schiedsrichter und der Schreiberassistent unterschreiben am Spielende, wenn sie eingetragen sind.",
-            "fr": "Le premier arbitre et le marqueur, avec la date de naissance du marqueur. Si tu es connecté, le marqueur, c'est toi. « Base de données » choisit un arbitre dans la liste. Le second arbitre, le marqueur adjoint et les juges de ligne sont facultatifs (active-les). Le second arbitre et le marqueur adjoint signent à la fin du match s'ils sont saisis.",
-            "it": "Il 1° arbitro e il segnapunti, con la data di nascita del segnapunti. Con l'accesso, il segnapunti sei tu. «Database» sceglie un arbitro dalla lista. Il 2° arbitro, il segnapunti assistente e i giudici di linea sono facoltativi (attivali). Il 2° arbitro e il segnapunti assistente firmano a fine partita, se sono inseriti."
+            "en": "The 1st referee and the scorer, with the scorer's licence number. Signed in, the scorer is you. “Database” picks a referee from the list. The 2nd referee, the assistant scorer and the line judges are optional (switch them on). The 2nd referee and the assistant scorer sign at the match end when they are entered.",
+            "de": "Den 1. Schiedsrichter und den Schreiber, mit der Lizenznummer des Schreibers. Bist du angemeldet, bist du der Schreiber. «Datenbank» wählt einen Schiedsrichter aus der Liste. 2. Schiedsrichter, Schreiberassistent und Linienrichter sind freiwillig (schalte sie ein). Der 2. Schiedsrichter und der Schreiberassistent unterschreiben am Spielende, wenn sie eingetragen sind.",
+            "fr": "Le premier arbitre et le marqueur, avec le numéro de licence du marqueur. Si tu es connecté, le marqueur, c'est toi. « Base de données » choisit un arbitre dans la liste. Le second arbitre, le marqueur adjoint et les juges de ligne sont facultatifs (active-les). Le second arbitre et le marqueur adjoint signent à la fin du match s'ils sont saisis.",
+            "it": "Il 1° arbitro e il segnapunti, con il numero di licenza del segnapunti. Con l'accesso, il segnapunti sei tu. «Database» sceglie un arbitro dalla lista. Il 2° arbitro, il segnapunti assistente e i giudici di linea sono facoltativi (attivali). Il 2° arbitro e il segnapunti assistente firmano a fine partita, se sono inseriti."
           }
         },
         {
@@ -450,10 +450,10 @@
             "it": "Posso cambiare la configurazione dopo il sorteggio?"
           },
           "answer": {
-            "en": "Once the coin toss is confirmed, Match setup is read-only, except the shirt colours: tap a team's shirt to change it. In the scoring screen, Match › “Edit match info” changes the hall, the game number, the date, the officials, the team contacts and each team's short name and shirt colour, and “Edit home roster” or “Edit away roster” a roster. Everything else goes through Match › “Corrections”.",
-            "de": "Sobald die Auslosung bestätigt ist, lässt sich die Spieleinrichtung nur noch ansehen, ausser den Trikotfarben: Tippe auf das Trikot eines Teams, um sie zu ändern. Auf dem Erfassungsbildschirm ändert Spiel › «Spielinfo bearbeiten» Halle, Spielnummer, Datum, Offizielle, Teamkontakte sowie Kurzname und Trikotfarbe jedes Teams, und «Heim-Aufstellung bearbeiten» oder «Gast-Aufstellung bearbeiten» einen Kader. Alles andere geht über Spiel › «Korrekturen».",
-            "fr": "Une fois le tirage au sort confirmé, la configuration du match est en lecture seule, sauf les couleurs des maillots : appuie sur le maillot d'une équipe pour la changer. Sur l'écran de saisie, Match › « Modifier les infos du match » change la salle, le numéro du match, la date, les officiels, les contacts des équipes ainsi que le nom court et la couleur du maillot de chaque équipe, et « Modifier la composition domicile » ou « Modifier la composition visiteur » un effectif. Tout le reste passe par Match › « Corrections ».",
-            "it": "Una volta confermato il sorteggio, la configurazione della partita è in sola lettura, tranne i colori delle maglie: tocca la maglia di una squadra per cambiarlo. Nella schermata del punteggio, Partita › «Modifica info partita» cambia la palestra, il numero partita, la data, gli ufficiali di gara, i contatti delle squadre e il nome breve e il colore della maglia di ogni squadra, e «Modifica rosa squadra casa» o «Modifica rosa squadra ospite» un roster. Tutto il resto passa da Partita › «Correzioni»."
+            "en": "Once the coin toss is confirmed, Match setup is read-only, except the shirt colours: tap a team's shirt to change it. In the scoring screen, Match › “Edit match info” changes the hall, the game number, the date, the officials, the team contacts and each team's shirt colour, and “Edit home roster” or “Edit away roster” a roster. Everything else goes through Match › “Corrections”.",
+            "de": "Sobald die Auslosung bestätigt ist, lässt sich die Spieleinrichtung nur noch ansehen, ausser den Trikotfarben: Tippe auf das Trikot eines Teams, um sie zu ändern. Auf dem Erfassungsbildschirm ändert Spiel › «Spielinfo bearbeiten» Halle, Spielnummer, Datum, Offizielle, Teamkontakte sowie die Trikotfarbe jedes Teams, und «Heim-Aufstellung bearbeiten» oder «Gast-Aufstellung bearbeiten» einen Kader. Alles andere geht über Spiel › «Korrekturen».",
+            "fr": "Une fois le tirage au sort confirmé, la configuration du match est en lecture seule, sauf les couleurs des maillots : appuie sur le maillot d'une équipe pour la changer. Sur l'écran de saisie, Match › « Modifier les infos du match » change la salle, le numéro du match, la date, les officiels, les contacts des équipes ainsi que la couleur du maillot de chaque équipe, et « Modifier la composition domicile » ou « Modifier la composition visiteur » un effectif. Tout le reste passe par Match › « Corrections ».",
+            "it": "Una volta confermato il sorteggio, la configurazione della partita è in sola lettura, tranne i colori delle maglie: tocca la maglia di una squadra per cambiarlo. Nella schermata del punteggio, Partita › «Modifica info partita» cambia la palestra, il numero partita, la data, gli ufficiali di gara, i contatti delle squadre e il colore della maglia di ogni squadra, e «Modifica rosa squadra casa» o «Modifica rosa squadra ospite» un roster. Tutto il resto passa da Partita › «Correzioni»."
           }
         }
       ]
@@ -1207,10 +1207,10 @@
             "it": "Come chiamo un timeout?"
           },
           "answer": {
-            "en": "Between rallies, tap the team's “TO” box. Check the dialog and tap “Confirm time-out”: a 30-second countdown starts. “Stop timeout” ends it early. Each team has 2 time-outs per set; for a third, the app opens a warning that records it as an improper request (or a delay if the time-out already started). No time-out during the interval between sets.",
-            "de": "Tippe zwischen zwei Spielzügen auf das «TO»-Feld des Teams. Prüfe den Dialog und tippe auf «Auszeit bestätigen»: Ein Countdown von 30 Sekunden startet. «Auszeit beenden» beendet ihn früher. Jedes Team hat 2 Auszeiten pro Satz; bei einer dritten öffnet die App eine Warnung, die sie als nicht ordnungsgemässen Antrag erfasst (oder als Verzögerung, wenn die Auszeit schon begonnen hat). Keine Auszeit in der Pause zwischen den Sätzen.",
-            "fr": "Entre deux échanges, appuie sur la case « TM » de l'équipe. Vérifie la boîte de dialogue et appuie sur « Confirmer temps-mort » : un compte à rebours de 30 secondes démarre. « Arrêter le temps-mort » le termine plus tôt. Chaque équipe a 2 temps-morts par set ; pour un troisième, l'app ouvre un avertissement qui l'enregistre comme demande non fondée (ou comme retard si le temps-mort a déjà commencé). Pas de temps-mort pendant la pause entre les sets.",
-            "it": "Tra due scambi, tocca la casella «TO» della squadra. Controlla la finestra e tocca «Conferma timeout»: parte un conto alla rovescia di 30 secondi. «Ferma timeout» lo chiude prima. Ogni squadra ha 2 timeout per set; per un terzo, l'app apre un avviso che lo registra come richiesta impropria (o come ritardo se il timeout è già iniziato). Nessun timeout durante l'intervallo tra i set."
+            "en": "Between rallies, tap the team's “Time-out” box. Check the dialog and tap “Confirm”: a 30-second countdown starts. “Stop timeout” ends it early. Each team has 2 time-outs per set; for a third, the app opens a warning that records it as an improper request (or a delay if the time-out already started). No time-out during the interval between sets.",
+            "de": "Tippe zwischen zwei Spielzügen auf das Feld «Auszeit» des Teams. Prüfe den Dialog und tippe auf «Bestätigen»: Ein Countdown von 30 Sekunden startet. «Auszeit beenden» beendet ihn früher. Jedes Team hat 2 Auszeiten pro Satz; bei einer dritten öffnet die App eine Warnung, die sie als nicht ordnungsgemässen Antrag erfasst (oder als Verzögerung, wenn die Auszeit schon begonnen hat). Keine Auszeit in der Pause zwischen den Sätzen.",
+            "fr": "Entre deux échanges, appuie sur la case « Temps-mort » de l'équipe. Vérifie la boîte de dialogue et appuie sur « Confirmer » : un compte à rebours de 30 secondes démarre. « Arrêter le temps-mort » le termine plus tôt. Chaque équipe a 2 temps-morts par set ; pour un troisième, l'app ouvre un avertissement qui l'enregistre comme demande non fondée (ou comme retard si le temps-mort a déjà commencé). Pas de temps-mort pendant la pause entre les sets.",
+            "it": "Tra due scambi, tocca la casella «Timeout» della squadra. Controlla la finestra e tocca «Conferma»: parte un conto alla rovescia di 30 secondi. «Ferma timeout» lo chiude prima. Ogni squadra ha 2 timeout per set; per un terzo, l'app apre un avviso che lo registra come richiesta impropria (o come ritardo se il timeout è già iniziato). Nessun timeout durante l'intervallo tra i set."
           }
         },
         {
@@ -1456,10 +1456,10 @@
             "it": "Come registro una richiesta impropria o un ritardo?"
           },
           "answer": {
-            "en": "Under each team's “TO” and “SUB” boxes are “Improper request” and “Delay warning” (on a small screen under “IR & delays”). A team has one improper request: then the button gives way to an “Improper request” box. After the delay warning the button becomes “Delay penalty”: point and service to the opponent. The app writes them on the scoresheet.",
-            "de": "Unter den Feldern «TO» und «AUS» jedes Teams stehen «Nicht ordnungsgemässe Anträge» und «Verwarnung wegen Verzögerung» (auf einem kleinen Bildschirm unter «NOA & Verzög.»). Ein Team hat einen nicht ordnungsgemässen Antrag: Danach weicht die Schaltfläche einem Feld «Nicht ordnungsgemässer Antrag». Nach der Verwarnung wegen Verzögerung wird die Schaltfläche zu «Bestrafung wegen Verzögerung»: Punkt und Aufschlag für den Gegner. Die App trägt sie ins Matchblatt ein.",
-            "fr": "Sous les cases « TM » et « RMP » de chaque équipe se trouvent « Demande non fondée » et « Avertissement pour retard » (sur un petit écran, sous « Dem. non fondée & retards »). Une équipe a une seule demande non fondée : ensuite le bouton laisse la place à une case « Demande non fondée ». Après l'avertissement pour retard, le bouton devient « Pénalisation pour retard » : point et service à l'adversaire. L'app les inscrit sur la feuille de match.",
-            "it": "Sotto le caselle «TO» e «SOS» di ogni squadra ci sono «Richiesta impropria» e «Avvertimento per ritardo» (su uno schermo piccolo sotto «RI & ritardi»). Una squadra ha una sola richiesta impropria: poi il pulsante lascia il posto a una casella «Richiesta impropria». Dopo l'avvertimento per ritardo il pulsante diventa «Penalità per ritardo»: punto e servizio all'avversario. L'app li scrive sul referto."
+            "en": "Under each team's “Time-out” and “Substitution” boxes are “Improper request” and “Delay warning” (on a small screen under “IR & delays”). A team has one improper request: then the button gives way to an “Improper request” box. After the delay warning the button becomes “Delay penalty”: point and service to the opponent. The app writes them on the scoresheet.",
+            "de": "Unter den Feldern «Auszeit» und «Auswechslung» jedes Teams stehen «Nicht ordnungsgemässe Anträge» und «Verwarnung wegen Verzögerung» (auf einem kleinen Bildschirm unter «NOA & Verzög.»). Ein Team hat einen nicht ordnungsgemässen Antrag: Danach weicht die Schaltfläche einem Feld «Nicht ordnungsgemässer Antrag». Nach der Verwarnung wegen Verzögerung wird die Schaltfläche zu «Bestrafung wegen Verzögerung»: Punkt und Aufschlag für den Gegner. Die App trägt sie ins Matchblatt ein.",
+            "fr": "Sous les cases « Temps-mort » et « Remplacement » de chaque équipe se trouvent « Demande non fondée » et « Avertissement pour retard » (sur un petit écran, sous « Dem. non fondée & retards »). Une équipe a une seule demande non fondée : ensuite le bouton laisse la place à une case « Demande non fondée ». Après l'avertissement pour retard, le bouton devient « Pénalisation pour retard » : point et service à l'adversaire. L'app les inscrit sur la feuille de match.",
+            "it": "Sotto le caselle «Timeout» e «Sostituzione» di ogni squadra ci sono «Richiesta impropria» e «Avvertimento per ritardo» (su uno schermo piccolo sotto «RI & ritardi»). Una squadra ha una sola richiesta impropria: poi il pulsante lascia il posto a una casella «Richiesta impropria». Dopo l'avvertimento per ritardo il pulsante diventa «Penalità per ritardo»: punto e servizio all'avversario. L'app li scrive sul referto."
           }
         },
         {
@@ -2466,6 +2466,211 @@
       ]
     },
     {
+      "id": "hall-server",
+      "url": "https://openvolley.app/support#hall-server",
+      "title": {
+        "en": "Tablets in the hall with the desktop app",
+        "de": "Tablets in der Halle mit der Desktop-App",
+        "fr": "Tablettes dans la salle avec l'app pour ordinateur",
+        "it": "Tablet in palestra con l'app desktop"
+      },
+      "video": null,
+      "screens": [
+        {
+          "id": "connectTablets",
+          "app": "scorer",
+          "name": {
+            "en": "Connect tablets",
+            "de": "Tablets verbinden",
+            "fr": "Connecter des tablettes",
+            "it": "Collega tablet"
+          }
+        },
+        {
+          "id": "referee",
+          "app": "referee",
+          "name": {
+            "en": "Referee",
+            "de": "Schiedsrichter",
+            "fr": "Espace arbitre",
+            "it": "Arbitro"
+          }
+        },
+        {
+          "id": "bench",
+          "app": "bench",
+          "name": {
+            "en": "Bench",
+            "de": "Bank",
+            "fr": "Espace équipe",
+            "it": "Panchina"
+          }
+        },
+        {
+          "id": "livescore",
+          "app": "livescore",
+          "name": {
+            "en": "Livescore",
+            "de": "Livescore",
+            "fr": "Livescore",
+            "it": "Livescore"
+          }
+        },
+        {
+          "id": "home",
+          "app": "scorer",
+          "name": {
+            "en": "Home",
+            "de": "Startseite",
+            "fr": "Accueil",
+            "it": "Home"
+          }
+        },
+        {
+          "id": "matchSetup",
+          "app": "scorer",
+          "name": {
+            "en": "Match setup",
+            "de": "Spieleinrichtung",
+            "fr": "Configuration du match",
+            "it": "Configurazione partita"
+          }
+        },
+        {
+          "id": "scoreboard",
+          "app": "scorer",
+          "name": {
+            "en": "Scoreboard",
+            "de": "Punktetafel",
+            "fr": "Tableau de score",
+            "it": "Tabellone"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "id": "before",
+          "question": {
+            "en": "What do I prepare before the match day?",
+            "de": "Was bereite ich vor dem Spieltag vor?",
+            "fr": "Que préparer avant le jour de match ?",
+            "it": "Cosa preparo prima del giorno della partita?"
+          },
+          "answer": {
+            "en": "Once, on the scorer's laptop:\n1. Install the desktop app from get.openvolley.app (Windows, macOS or Linux). On Windows the installer asks once for an administrator password and lets the tablets through the firewall.\n2. Sign in if the match should also go to the cloud (cloud backup, online livescore). Without an account the match stays on the laptop, and the tablets work on the hall network only.\n3. Practise once: start a test match, connect one tablet as below and score a few points.",
+            "de": "Einmal, auf dem Laptop am Schreibertisch:\n1. Installiere die Desktop-App von get.openvolley.app (Windows, macOS oder Linux). Unter Windows fragt das Installationsprogramm einmal nach einem Administratorpasswort und lässt die Tablets durch die Firewall.\n2. Melde dich an, wenn das Spiel auch in die Cloud soll (Cloud-Backup, Online-Livescore). Ohne Konto bleibt das Spiel auf dem Laptop, und die Tablets gehen nur im Hallennetz.\n3. Übe einmal: Starte ein Testspiel, verbinde ein Tablet wie unten beschrieben und erfasse ein paar Punkte.",
+            "fr": "Une fois, sur l'ordinateur du marqueur :\n1. Installe l'app pour ordinateur depuis get.openvolley.app (Windows, macOS ou Linux). Sous Windows, l'installateur demande une fois un mot de passe administrateur et laisse passer les tablettes par le pare-feu.\n2. Connecte-toi si le match doit aussi aller dans le cloud (sauvegarde cloud, livescore en ligne). Sans compte, le match reste sur l'ordinateur, et les tablettes ne marchent que sur le réseau de la salle.\n3. Entraîne-toi une fois : lance un match test, connecte une tablette comme ci-dessous et marque quelques points.",
+            "it": "Una volta, sul portatile del segnapunti:\n1. Installa l'app desktop da get.openvolley.app (Windows, macOS o Linux). Su Windows il programma di installazione chiede una volta una password di amministratore e fa passare i tablet dal firewall.\n2. Accedi se la partita deve andare anche nel cloud (backup nel cloud, livescore online). Senza account la partita resta sul portatile, e i tablet funzionano solo sulla rete della palestra.\n3. Prova una volta: avvia una partita test, collega un tablet come sotto e segna qualche punto."
+          }
+        },
+        {
+          "id": "steps",
+          "question": {
+            "en": "How do I connect the tablets in the hall, without internet?",
+            "de": "Wie verbinde ich die Tablets in der Halle, ohne Internet?",
+            "fr": "Comment connecter les tablettes dans la salle, sans internet ?",
+            "it": "Come collego i tablet in palestra, senza internet?"
+          },
+          "answer": {
+            "en": "The desktop app on the laptop is the local server: the tablets connect to it over the hall's network, no internet needed.\n1. Open the desktop app on the laptop (it starts the server by itself), then open the match.\n2. Open the menu (☰) in the header and tap “Connect tablets”.\n3. Step 1, “How tablets connect”: “Hall Wi-Fi” when the laptop is on the hall's Wi-Fi or on a network cable. “Wi-Fi from this computer” when there is none (Windows, Linux): tap “Create Wi-Fi”, then on each tablet scan the Wi-Fi code first (“Scan to join this Wi-Fi first”). If the tablet says “No internet”, choose “Stay connected”.\n4. Step 2, “Which tablet”: pick the tablet and turn it on (“Let … in”).\n5. Step 3, “Scan, then enter the PIN”: scan the code with the tablet's camera, type the PIN shown on the laptop and tap “Enter” (referee) or “Connect” (bench). The livescore needs no PIN. No camera? “Type the address”.\n6. Repeat steps 4 and 5 for every tablet, then tap “Done”. The chip in the header (for example 2/3) counts the connected tablets; tap it to see which one is missing.",
+            "de": "Die Desktop-App auf dem Laptop ist der lokale Server: Die Tablets verbinden sich über das Netz der Halle mit ihr, ohne Internet.\n1. Öffne die Desktop-App auf dem Laptop (sie startet den Server selbst), dann das Spiel.\n2. Öffne das Menü (☰) in der Kopfzeile und tippe auf «Tablets verbinden».\n3. Schritt 1, «Wie die Tablets verbinden»: «WLAN der Halle», wenn der Laptop im WLAN der Halle oder am Netzwerkkabel ist. «WLAN von diesem Computer», wenn es keines gibt (Windows, Linux): Tippe auf «WLAN erstellen» und scanne auf jedem Tablet zuerst den WLAN-Code («Zuerst scannen, um diesem WLAN beizutreten»). Meldet das Tablet «Kein Internet», wähle «Verbunden bleiben».\n4. Schritt 2, «Welches Tablet»: Wähle das Tablet und schalte es ein («… zulassen»).\n5. Schritt 3, «Scannen, dann PIN eingeben»: Scanne den Code mit der Kamera des Tablets, tippe die PIN vom Laptop ein und dann auf «Eingeben» (Schiedsrichter) oder «Verbinden» (Bank). Der Livescore braucht keine PIN. Keine Kamera? «Adresse eintippen».\n6. Wiederhole Schritt 4 und 5 für jedes Tablet und tippe dann auf «Fertig». Der Chip in der Kopfzeile (zum Beispiel 2/3) zählt die verbundenen Tablets; tippe darauf, um zu sehen, welches fehlt.",
+            "fr": "L'app pour ordinateur est le serveur local : les tablettes s'y connectent par le réseau de la salle, sans internet.\n1. Ouvre l'app pour ordinateur (elle démarre le serveur toute seule), puis le match.\n2. Ouvre le menu (☰) de l'en-tête et appuie sur « Connecter des tablettes ».\n3. Étape 1, « Comment les tablettes se connectent » : « Wi-Fi de la salle » si l'ordinateur est sur le Wi-Fi de la salle ou sur un câble réseau. « Wi-Fi de cet ordinateur » s'il n'y en a pas (Windows, Linux) : appuie sur « Créer le Wi-Fi », puis scanne d'abord le code Wi-Fi sur chaque tablette (« Scanne d’abord pour rejoindre ce Wi-Fi »). Si la tablette indique « Pas d’internet », choisis « Rester connecté ».\n4. Étape 2, « Quelle tablette » : choisis la tablette et active-la (« Autoriser … »).\n5. Étape 3, « Scanner, puis saisir le PIN » : scanne le code avec l'appareil photo de la tablette, saisis le PIN affiché sur l'ordinateur et appuie sur « Entrer » (arbitre) ou « Se connecter » (banc). Le livescore n'a pas besoin de PIN. Pas d'appareil photo ? « Saisir l’adresse ».\n6. Répète les étapes 4 et 5 pour chaque tablette, puis appuie sur « Terminé ». La puce de l'en-tête (par exemple 2/3) compte les tablettes connectées ; appuie dessus pour voir laquelle manque.",
+            "it": "L'app desktop sul portatile è il server locale: i tablet vi si collegano tramite la rete della palestra, senza internet.\n1. Apri l'app desktop sul portatile (avvia il server da sola), poi la partita.\n2. Apri il menu (☰) nell'intestazione e tocca «Collega tablet».\n3. Passo 1, «Come si collegano i tablet»: «Wi-Fi della palestra» se il portatile è sul Wi-Fi della palestra o su un cavo di rete. «Wi-Fi da questo computer» se non c'è (Windows, Linux): tocca «Crea Wi-Fi», poi su ogni tablet scansiona prima il codice Wi-Fi («Prima scansiona per collegarti a questo Wi-Fi»). Se il tablet dice «Nessuna connessione a internet», scegli «Resta connesso».\n4. Passo 2, «Quale tablet»: scegli il tablet e attivalo («Ammetti …»).\n5. Passo 3, «Scansiona, poi inserisci il PIN»: scansiona il codice con la fotocamera del tablet, digita il PIN mostrato sul portatile e tocca «Entra» (arbitro) o «Connetti» (panchina). Il livescore non ha bisogno di PIN. Niente fotocamera? «Digita l’indirizzo».\n6. Ripeti i passi 4 e 5 per ogni tablet, poi tocca «Fatto». Il chip nell'intestazione (per esempio 2/3) conta i tablet collegati; toccalo per vedere quale manca."
+          }
+        },
+        {
+          "id": "windowCloses",
+          "question": {
+            "en": "What if the window closes?",
+            "de": "Was, wenn das Fenster geschlossen wird?",
+            "fr": "Et si la fenêtre se ferme ?",
+            "it": "E se la finestra si chiude?"
+          },
+          "answer": {
+            "en": "Closing the window asks “Keep OpenVolley running in the tray?”: choose “Hide window” (without a tray icon: “Minimise window”). The server keeps running and the tablets stay connected. “Quit completely” stops the server: the tablets on the hall network lose the connection and show “No connection to the server”; they do not switch to the internet by themselves. Then start the app again and continue the match from Home; with “Wi-Fi from this computer”, create the Wi-Fi again.",
+            "de": "Beim Schliessen fragt die App «OpenVolley im Infobereich weiterlaufen lassen?»: Wähle «Fenster ausblenden» (ohne Symbol im Infobereich: «Fenster minimieren»). Der Server läuft weiter und die Tablets bleiben verbunden. «Ganz beenden» stoppt den Server: Die Tablets im Hallennetz verlieren die Verbindung und zeigen «Keine Verbindung zum Server»; sie wechseln nicht von selbst aufs Internet. Starte die App dann neu und setze das Spiel auf der Startseite fort; mit «WLAN von diesem Computer» erstellst du das WLAN neu.",
+            "fr": "En fermant la fenêtre, l'app demande « Laisser OpenVolley tourner dans la zone de notification ? » : choisis « Masquer la fenêtre » (sans icône dans la zone de notification : « Réduire la fenêtre »). Le serveur continue et les tablettes restent connectées. « Quitter complètement » arrête le serveur : les tablettes sur le réseau de la salle perdent la connexion et affichent « Pas de connexion au serveur » ; elles ne passent pas toutes seules sur internet. Relance alors l'app et reprends le match depuis l'accueil ; avec « Wi-Fi de cet ordinateur », crée de nouveau le Wi-Fi.",
+            "it": "Chiudendo la finestra, l'app chiede «Lasciare OpenVolley attivo nell'area di notifica?»: scegli «Nascondi finestra» (senza icona nell'area di notifica: «Riduci finestra»). Il server continua e i tablet restano collegati. «Esci del tutto» ferma il server: i tablet sulla rete della palestra perdono la connessione e mostrano «Nessuna connessione al server»; non passano da soli a internet. Allora riavvia l'app e riprendi la partita dalla Home; con «Wi-Fi da questo computer», crea di nuovo il Wi-Fi."
+          }
+        },
+        {
+          "id": "internetDrops",
+          "question": {
+            "en": "What if the internet drops?",
+            "de": "Was, wenn das Internet ausfällt?",
+            "fr": "Et si internet tombe ?",
+            "it": "E se cade internet?"
+          },
+          "answer": {
+            "en": "Nothing to do. Scoring and the tablets on the hall network go on, because the server is on the laptop. The header shows “Local only (3 waiting)”: the changes wait on the laptop. When the internet is back, the laptop sends them and the current score by itself, and the header shows “Connected” again. Do not delete the match from the laptop while changes are waiting.",
+            "de": "Nichts zu tun. Das Erfassen und die Tablets im Hallennetz laufen weiter, weil der Server auf dem Laptop ist. In der Kopfzeile steht «Nur lokal (3 ausstehend)»: Die Änderungen warten auf dem Laptop. Ist das Internet zurück, sendet der Laptop sie und den aktuellen Spielstand selbst, und die Kopfzeile zeigt wieder «Verbunden». Lösche das Spiel nicht vom Laptop, solange Änderungen warten.",
+            "fr": "Rien à faire. La saisie et les tablettes sur le réseau de la salle continuent, car le serveur est sur l'ordinateur. L'en-tête affiche « Local uniquement (3 en attente) » : les modifications attendent sur l'ordinateur. Quand internet revient, l'ordinateur les envoie tout seul avec le score actuel, et l'en-tête affiche de nouveau « Connecté ». Ne supprime pas le match de l'ordinateur tant que des modifications attendent.",
+            "it": "Niente da fare. Il referto e i tablet sulla rete della palestra continuano, perché il server è sul portatile. L'intestazione mostra «Solo locale (3 in attesa)»: le modifiche aspettano sul portatile. Quando internet torna, il portatile le invia da solo insieme al punteggio attuale, e l'intestazione mostra di nuovo «Connesso». Non eliminare la partita dal portatile finché ci sono modifiche in attesa."
+          }
+        },
+        {
+          "id": "linux",
+          "question": {
+            "en": "What changes on Linux with “Wi-Fi from this computer”?",
+            "de": "Was ändert sich unter Linux mit «WLAN von diesem Computer»?",
+            "fr": "Qu'est-ce qui change sous Linux avec « Wi-Fi de cet ordinateur » ?",
+            "it": "Cosa cambia su Linux con «Wi-Fi da questo computer»?"
+          },
+          "answer": {
+            "en": "The laptop leaves its own Wi-Fi while the tablets' Wi-Fi runs (the app may ask “Leave the hall Wi-Fi?” first). Scoring and the tablets go on; the cloud copy waits until the laptop is back on its Wi-Fi, unless it is on a network cable. On Windows the laptop stays on its Wi-Fi. A firewall message with a command: run the command shown as administrator, then try again.",
+            "de": "Der Laptop verlässt sein eigenes WLAN, solange das WLAN der Tablets läuft (die App fragt vielleicht zuerst «Hallen-WLAN verlassen?»). Das Erfassen und die Tablets laufen weiter; die Cloud-Kopie wartet, bis der Laptop wieder in seinem WLAN ist, ausser er hängt am Netzwerkkabel. Unter Windows bleibt der Laptop in seinem WLAN. Eine Firewall-Meldung mit einem Befehl: Führe den gezeigten Befehl als Administrator aus und versuche es erneut.",
+            "fr": "L'ordinateur quitte son propre Wi-Fi tant que le Wi-Fi des tablettes tourne (l'app peut d'abord demander « Quitter le Wi-Fi de la salle ? »). La saisie et les tablettes continuent ; la copie cloud attend que l'ordinateur soit de retour sur son Wi-Fi, sauf s'il est sur un câble réseau. Sous Windows, l'ordinateur reste sur son Wi-Fi. Un message du pare-feu avec une commande : lance la commande affichée en administrateur, puis réessaie.",
+            "it": "Il portatile lascia il proprio Wi-Fi finché è attivo il Wi-Fi dei tablet (prima l'app può chiedere «Lasciare il Wi-Fi della palestra?»). Il referto e i tablet continuano; la copia nel cloud aspetta che il portatile torni sul suo Wi-Fi, a meno che sia su un cavo di rete. Su Windows il portatile resta sul suo Wi-Fi. Un messaggio del firewall con un comando: esegui il comando mostrato come amministratore, poi riprova."
+          }
+        },
+        {
+          "id": "macos",
+          "question": {
+            "en": "Does it work on a Mac?",
+            "de": "Geht es auf einem Mac?",
+            "fr": "Ça marche sur un Mac ?",
+            "it": "Funziona su un Mac?"
+          },
+          "answer": {
+            "en": "Yes, with “Hall Wi-Fi”. A Mac cannot create the tablets' Wi-Fi (“Wi-Fi from this computer” is not offered). No hall Wi-Fi? Use a small travel router, no internet needed: switch it on, connect the Mac and the tablets to it, then choose “Hall Wi-Fi”. If macOS asks whether OpenVolley may accept incoming network connections, choose “Allow”.",
+            "de": "Ja, mit «WLAN der Halle». Ein Mac kann kein WLAN für die Tablets erstellen («WLAN von diesem Computer» gibt es dort nicht). Kein WLAN in der Halle? Nimm einen kleinen Reiserouter, ohne Internet: einschalten, Mac und Tablets damit verbinden, dann «WLAN der Halle» wählen. Fragt macOS, ob OpenVolley eingehende Netzwerkverbindungen annehmen darf, wähle «Erlauben».",
+            "fr": "Oui, avec « Wi-Fi de la salle ». Un Mac ne peut pas créer le Wi-Fi des tablettes (« Wi-Fi de cet ordinateur » n'y est pas proposé). Pas de Wi-Fi dans la salle ? Prends un petit routeur de voyage, sans internet : allume-le, connectes-y le Mac et les tablettes, puis choisis « Wi-Fi de la salle ». Si macOS demande si OpenVolley peut accepter les connexions réseau entrantes, choisis « Autoriser ».",
+            "it": "Sì, con «Wi-Fi della palestra». Un Mac non può creare il Wi-Fi dei tablet («Wi-Fi da questo computer» non è offerto). Niente Wi-Fi in palestra? Usa un piccolo router da viaggio, senza internet: accendilo, collega il Mac e i tablet, poi scegli «Wi-Fi della palestra». Se macOS chiede se OpenVolley può accettare connessioni di rete in entrata, scegli «Consenti»."
+          }
+        },
+        {
+          "id": "notConnecting",
+          "question": {
+            "en": "A tablet does not connect: what do I check?",
+            "de": "Ein Tablet verbindet sich nicht: Was prüfe ich?",
+            "fr": "Une tablette ne se connecte pas : que vérifier ?",
+            "it": "Un tablet non si collega: cosa controllo?"
+          },
+          "answer": {
+            "en": "• Same network: the laptop and the tablet must be on the same Wi-Fi. Compare the Wi-Fi name on both.\n• The page does not load: some hall Wi-Fis keep devices apart. Choose “Wi-Fi from this computer”. On Windows: Windows Security › Firewall & network protection › Allow an app through firewall › OpenVolley › tick “Public”.\n• “This computer is on no network.”: connect the laptop to the hall Wi-Fi or a cable, or use “Wi-Fi from this computer”.\n• The laptop cannot create a Wi-Fi (“The Wi-Fi adapter of this computer cannot host a hotspot.”): use a travel router and “Hall Wi-Fi”.\n• The tablet shows “Connect to server”: choose “Local server” and type the address from “Type the address” (step 3 of “Connect tablets”).\n• The referee tablet says “Offline: no connection to the scoresheet.”: check that the laptop is on, the app runs and the tablet is still on the Wi-Fi. It reconnects by itself; if not, tap “Refresh” in its menu.",
+            "de": "• Gleiches Netz: Laptop und Tablet müssen im gleichen WLAN sein. Vergleiche den WLAN-Namen auf beiden.\n• Die Seite lädt nicht: Manche Hallen-WLANs trennen die Geräte voneinander. Wähle «WLAN von diesem Computer». Unter Windows: Windows-Sicherheit › Firewall- & Netzwerkschutz › App durch Firewall zulassen › OpenVolley › «Öffentlich» ankreuzen.\n• «Dieser Computer ist in keinem Netz.»: Verbinde den Laptop mit dem WLAN der Halle oder einem Kabel, oder nimm «WLAN von diesem Computer».\n• Der Laptop kann kein WLAN erstellen («Der WLAN-Adapter dieses Computers kann keinen Hotspot bereitstellen.»): Nimm einen Reiserouter und «WLAN der Halle».\n• Das Tablet zeigt «Mit Server verbinden»: Wähle «Lokaler Server» und tippe die Adresse aus «Adresse eintippen» ein (Schritt 3 von «Tablets verbinden»).\n• Das Schiedsrichter-Tablet meldet «Offline: keine Verbindung zum Matchblatt.»: Prüfe, ob der Laptop an ist, die App läuft und das Tablet noch im WLAN ist. Es verbindet sich von selbst wieder; sonst tippe in seinem Menü auf «Aktualisieren».",
+            "fr": "• Même réseau : l'ordinateur et la tablette doivent être sur le même Wi-Fi. Compare le nom du Wi-Fi sur les deux.\n• La page ne se charge pas : certains Wi-Fi de salle isolent les appareils. Choisis « Wi-Fi de cet ordinateur ». Sous Windows : Sécurité Windows › Pare-feu et protection du réseau › Autoriser une application via le pare-feu › OpenVolley › coche « Public ».\n• « Cet ordinateur n’est sur aucun réseau. » : connecte l'ordinateur au Wi-Fi de la salle ou à un câble, ou utilise « Wi-Fi de cet ordinateur ».\n• L'ordinateur ne peut pas créer de Wi-Fi (« L’adaptateur Wi-Fi de cet ordinateur ne peut pas créer de point d’accès. ») : prends un routeur de voyage et « Wi-Fi de la salle ».\n• La tablette affiche « Se connecter au serveur » : choisis « Serveur local » et saisis l'adresse de « Saisir l’adresse » (étape 3 de « Connecter des tablettes »).\n• La tablette de l'arbitre indique « Hors ligne : pas de connexion à la feuille de match. » : vérifie que l'ordinateur est allumé, que l'app tourne et que la tablette est toujours sur le Wi-Fi. Elle se reconnecte toute seule ; sinon, appuie sur « Actualiser » dans son menu.",
+            "it": "• Stessa rete: il portatile e il tablet devono essere sullo stesso Wi-Fi. Confronta il nome del Wi-Fi su entrambi.\n• La pagina non si carica: alcuni Wi-Fi delle palestre tengono separati i dispositivi. Scegli «Wi-Fi da questo computer». Su Windows: Sicurezza di Windows › Firewall e protezione della rete › Consenti app attraverso il firewall › OpenVolley › spunta «Pubblica».\n• «Questo computer non è in nessuna rete.»: collega il portatile al Wi-Fi della palestra o a un cavo, o usa «Wi-Fi da questo computer».\n• Il portatile non può creare un Wi-Fi («L’adattatore Wi-Fi di questo computer non può creare un hotspot.»): usa un router da viaggio e «Wi-Fi della palestra».\n• Il tablet mostra «Connetti al server»: scegli «Server locale» e digita l'indirizzo di «Digita l’indirizzo» (passo 3 di «Collega tablet»).\n• Il tablet dell'arbitro dice «Offline: nessuna connessione al referto.»: controlla che il portatile sia acceso, che l'app sia aperta e che il tablet sia ancora sul Wi-Fi. Si ricollega da solo; altrimenti tocca «Aggiorna» nel suo menu."
+          }
+        },
+        {
+          "id": "appWontStart",
+          "question": {
+            "en": "The app does not start?",
+            "de": "Die App startet nicht?",
+            "fr": "L'app ne démarre pas ?",
+            "it": "L'app non si avvia?"
+          },
+          "answer": {
+            "en": "Another program uses port 5173 or 8080, the ports the tablets connect to. Close it or restart the laptop.",
+            "de": "Ein anderes Programm belegt Port 5173 oder 8080, die Ports, mit denen sich die Tablets verbinden. Schliesse es oder starte den Laptop neu.",
+            "fr": "Un autre programme utilise le port 5173 ou 8080, les ports auxquels les tablettes se connectent. Ferme-le ou redémarre l'ordinateur.",
+            "it": "Un altro programma usa la porta 5173 o 8080, le porte a cui si collegano i tablet. Chiudilo o riavvia il portatile."
+          }
+        }
+      ]
+    },
+    {
       "id": "referee",
       "url": "https://openvolley.app/support#referee",
       "title": {
@@ -2586,10 +2791,10 @@
             "it": "Cos'è la finestra «Registrato dal segnapunti»?"
           },
           "answer": {
-            "en": "When the scorer records a time-out, a substitution or a sanction, every referee tablet shows it in a popup, with the team, the set and the score. Tap “OK”, or it closes by itself after 10 seconds. What is recorded while it is open is added to it. During a time-out the countdown shows in the popup and moves to the court when it closes.",
-            "de": "Erfasst der Schreiber eine Auszeit, eine Auswechslung oder eine Sanktion, zeigt jedes Schiedsrichter-Tablet sie in einem Fenster an, mit Mannschaft, Satz und Spielstand. Auf «OK» tippen, oder es schliesst sich nach 10 Sekunden von selbst. Was erfasst wird, während es offen ist, kommt dazu. Während einer Auszeit zeigt es den Countdown, der beim Schliessen aufs Spielfeld wandert.",
-            "fr": "Quand le marqueur enregistre un temps-mort, un remplacement ou une sanction, chaque tablette d'arbitre l'affiche dans une fenêtre, avec l'équipe, le set et le score. Touche « OK », ou elle se ferme seule après 10 secondes. Ce qui est enregistré pendant qu'elle est ouverte s'y ajoute. Pendant un temps-mort, elle montre le compte à rebours, qui rejoint le terrain à la fermeture.",
-            "it": "Quando il segnapunti registra un tempo di riposo, una sostituzione o una sanzione, ogni tablet dell'arbitro la mostra in una finestra, con la squadra, il set e il punteggio. Tocca «OK», oppure si chiude da sola dopo 10 secondi. Ciò che viene registrato mentre è aperta si aggiunge. Durante un tempo di riposo mostra il conto alla rovescia, che passa sul campo alla chiusura."
+            "en": "When the scorer records a time-out, a substitution or a sanction, every referee tablet shows it in a popup, with the team, the set and the score. Tap “OK”, or it closes by itself after 10 seconds. Everything recorded before the next rally is one summary: a new entry shows it again with all the others, even after it closed. Each team has its own column, on the side you see it on the court; a long list scrolls. During a time-out the countdown shows in the popup and moves to the court when it closes.",
+            "de": "Erfasst der Schreiber eine Auszeit, eine Auswechslung oder eine Sanktion, zeigt jedes Schiedsrichter-Tablet sie in einem Fenster an, mit Mannschaft, Satz und Spielstand. Auf «OK» tippen, oder es schliesst sich nach 10 Sekunden von selbst. Alles, was vor dem nächsten Ballwechsel erfasst wird, ist eine Zusammenfassung: Ein neuer Eintrag zeigt sie wieder mit allen anderen, auch wenn das Fenster schon zu war. Jede Mannschaft hat ihre Spalte, auf der Seite, auf der du sie auf dem Feld siehst; eine lange Liste lässt sich scrollen. Während einer Auszeit zeigt es den Countdown, der beim Schliessen aufs Spielfeld wandert.",
+            "fr": "Quand le marqueur enregistre un temps-mort, un remplacement ou une sanction, chaque tablette d'arbitre l'affiche dans une fenêtre, avec l'équipe, le set et le score. Touche « OK », ou elle se ferme seule après 10 secondes. Tout ce qui est enregistré avant l'échange suivant forme un seul résumé : une nouvelle entrée le rouvre avec toutes les autres, même après sa fermeture. Chaque équipe a sa colonne, du côté où tu la vois sur le terrain ; une longue liste défile. Pendant un temps-mort, elle montre le compte à rebours, qui rejoint le terrain à la fermeture.",
+            "it": "Quando il segnapunti registra un tempo di riposo, una sostituzione o una sanzione, ogni tablet dell'arbitro la mostra in una finestra, con la squadra, il set e il punteggio. Tocca «OK», oppure si chiude da sola dopo 10 secondi. Tutto ciò che viene registrato prima dello scambio successivo è un unico riepilogo: una nuova voce lo riapre con tutte le altre, anche dopo la chiusura. Ogni squadra ha la sua colonna, dal lato in cui la vedi in campo; una lista lunga scorre. Durante un tempo di riposo mostra il conto alla rovescia, che passa sul campo alla chiusura."
           }
         },
         {
@@ -3479,6 +3684,21 @@
           }
         },
         {
+          "id": "prepare",
+          "question": {
+            "en": "How do I get ready for a hall without internet?",
+            "de": "Wie bereite ich mich auf eine Halle ohne Internet vor?",
+            "fr": "Comment me préparer pour une salle sans internet ?",
+            "it": "Come mi preparo per una palestra senza internet?"
+          },
+          "answer": {
+            "en": "On Home, tap “Prepare for offline” while you have internet (also in “SV match”). It saves on this device what a new match needs: on the web the app, the PDF import, the photo reading (about 40 MB the first time) and the scoresheet PDF of the match end; the apps for Android, iOS and computers carry them already. “Ready for offline” means a new match starts and is scored without internet: no roster is needed for that, a photo of the list, a PDF or typing it in work offline too. The same tap also updates today's games, the rosters teams sent for them, your club's saved teams and licence lists (“Also prepared”). These copies stay for your account only and go when you sign out. It also saves the guides (PDF) in the app's language and, if you switch on “Also save the help videos” (about 35 MB), the help videos: they then open in the help without internet (“Guides”, and each section's video). The guides and videos are the same for everyone and stay on the device; switching the videos off deletes them.",
+            "de": "Tippe auf der Startseite auf «Für offline vorbereiten», solange du Internet hast (auch unter «SV-Spiel»). Es speichert auf diesem Gerät, was ein neues Spiel braucht: im Web die App, den PDF-Import, die Texterkennung für Fotos (beim ersten Mal etwa 40 MB) und das Matchblatt als PDF am Spielende; die Apps für Android, iOS und Computer haben das schon dabei. «Bereit für offline» heisst: Ein neues Spiel beginnt und läuft ohne Internet. Dafür braucht es keinen Kader: Ein Foto der Liste, ein PDF oder Eintippen gehen auch offline. Der gleiche Tipp aktualisiert auch die Spiele von heute, die Kader, die Teams dafür geschickt haben, und die gespeicherten Teams und Lizenzlisten deines Vereins («Auch vorbereitet»). Diese Kopien bleiben nur für dein Konto und gehen beim Abmelden weg. Es speichert auch die Anleitungen (PDF) in der Sprache der App und, wenn du «Auch die Hilfevideos speichern» einschaltest (etwa 35 MB), die Hilfevideos: Sie öffnen sich dann in der Hilfe ohne Internet («Anleitungen» und das Video jedes Abschnitts). Anleitungen und Videos sind für alle gleich und bleiben auf dem Gerät; Ausschalten löscht die Videos.",
+            "fr": "Sur l'accueil, appuie sur « Préparer pour hors ligne » tant que tu as internet (aussi dans « Match SV »). Cela enregistre sur cet appareil ce dont un nouveau match a besoin : sur le web l'app, l'import PDF, la lecture de photo (environ 40 Mo la première fois) et la feuille de match en PDF de fin de match ; les apps pour Android, iOS et ordinateurs les ont déjà. « Prêt pour hors ligne » veut dire qu'un nouveau match démarre et se marque sans internet : aucun effectif n'est nécessaire pour cela, une photo de la liste, un PDF ou la saisie marchent aussi hors ligne. Le même appui met aussi à jour les matchs du jour, les effectifs que les équipes ont envoyés pour eux, les équipes enregistrées et les listes de licences de ton club (« Aussi préparé »). Ces copies restent pour ton compte seulement et partent quand tu te déconnectes. Il enregistre aussi les guides (PDF) dans la langue de l'app et, si tu actives « Enregistrer aussi les vidéos d'aide » (environ 35 Mo), les vidéos d'aide : elles s'ouvrent ensuite dans l'aide sans internet (« Guides » et la vidéo de chaque section). Les guides et les vidéos sont les mêmes pour tout le monde et restent sur l'appareil ; désactiver les vidéos les supprime.",
+            "it": "Nella home tocca «Prepara per offline» finché hai internet (anche in «Partita SV»). Salva su questo dispositivo ciò che serve a una nuova partita: sul web l'app, l'importazione PDF, la lettura della foto (circa 40 MB la prima volta) e il referto in PDF di fine partita; le app per Android, iOS e computer li hanno già. «Pronto per offline» vuol dire che una nuova partita inizia e si segna senza internet: per questo non serve nessuna rosa, una foto dell'elenco, un PDF o l'inserimento a mano funzionano anche offline. Lo stesso tocco aggiorna anche le partite di oggi, le rose che le squadre hanno inviato per esse, le squadre salvate e gli elenchi di licenze della tua società («Preparato anche»). Queste copie restano solo per il tuo account e se ne vanno quando esci. Salva anche le guide (PDF) nella lingua dell'app e, se attivi «Salva anche i video di aiuto» (circa 35 MB), i video di aiuto: poi si aprono nell'aiuto senza internet («Guide» e il video di ogni sezione). Guide e video sono uguali per tutti e restano sul dispositivo; disattivare i video li elimina."
+          }
+        },
+        {
           "id": "switch",
           "question": {
             "en": "What does the Online switch do?",
@@ -3829,7 +4049,7 @@
             "en": "Yes. In the options, set “Screen mode” to “Auto” or “Smartphone”, and hold the phone upright. The score, the court, the time-outs, the substitutions and the point buttons fit on one screen. On a tablet, scoring is in landscape: held upright, it asks you to turn it.",
             "de": "Ja. Stelle in den Optionen den «Bildschirmmodus» auf «Auto» oder «Smartphone» und halte das Handy hochkant. Spielstand, Feld, Auszeiten, Auswechslungen und Punkt-Schaltflächen passen auf einen Bildschirm. Auf einem Tablet erfasst du im Querformat: Hältst du es hochkant, bittet es dich, es zu drehen.",
             "fr": "Oui. Dans les options, règle le « Mode d'écran » sur « Auto » ou « Smartphone », et tiens le téléphone à la verticale. Le score, le terrain, les temps-morts, les remplacements et les boutons de point tiennent sur un seul écran. Sur une tablette, la saisie se fait en mode paysage : tenue à la verticale, elle te demande de la tourner.",
-            "it": "Sì. Nelle opzioni imposta la «Modalita schermo» su «Auto» o «Phone», e tieni il telefono in verticale. Punteggio, campo, timeout, sostituzioni e pulsanti del punto stanno in un'unica schermata. Su un tablet, il punteggio si tiene in orizzontale: se lo tieni in verticale, ti chiede di girarlo."
+            "it": "Sì. Nelle opzioni imposta la «Modalità schermo» su «Auto» o «Smartphone», e tieni il telefono in verticale. Punteggio, campo, timeout, sostituzioni e pulsanti del punto stanno in un'unica schermata. Su un tablet, il punteggio si tiene in orizzontale: se lo tieni in verticale, ti chiede di girarlo."
           }
         },
         {
@@ -3843,8 +4063,8 @@
           "answer": {
             "en": "Switch on “Keyboard shortcuts” in the options. The keys are A and L for a point to the left or right team, Q and P for a time-out, X and N to exchange the liberos, Backspace for undo, Enter to start the rally or confirm, and Escape to cancel. Change them with “Configure keys” in the scoring screen's options. In continuous play, hold A or L for 2 seconds; Enter only starts the set.",
             "de": "Schalte «Tastaturkürzel» in den Optionen ein. Die Tasten sind A und L für einen Punkt des linken oder rechten Teams, Q und P für eine Auszeit, X und N zum Tauschen der Liberos, Backspace für Rückgängig, Enter zum Starten des Spielzugs oder Bestätigen und Escape zum Abbrechen. Ändere sie mit «Tasten konfigurieren» in den Optionen des Erfassungsbildschirms. Bei fortlaufendem Spiel hältst du A oder L 2 Sekunden gedrückt; Enter startet nur den Satz.",
-            "fr": "Active les « Raccourcis clavier » dans les options. Les touches sont A et L pour un point à l'équipe de gauche ou de droite, Q et P pour un temps-mort, X et N pour échanger les libéros, Retour arrière pour annuler, Entrée pour lancer l'échange ou confirmer, et Échap pour annuler une fenêtre. Change-les avec « Configuration des clés » dans les options de l'écran de saisie. En jeu continu, maintiens A ou L 2 secondes ; Entrée ne fait que démarrer le set.",
-            "it": "Attiva le «Scorciatoie tastiera» nelle opzioni. I tasti sono A e L per un punto alla squadra di sinistra o di destra, Q e P per un timeout, X e N per scambiare i libero, Backspace per annullare, Invio per iniziare lo scambio o confermare ed Esc per chiudere. Cambiali con «Configurazione delle chiavi» nelle opzioni della schermata del punteggio. Nel gioco continuo, tieni premuto A o L per 2 secondi; Invio avvia solo il set."
+            "fr": "Active les « Raccourcis clavier » dans les options. Les touches sont A et L pour un point à l'équipe de gauche ou de droite, Q et P pour un temps-mort, X et N pour échanger les libéros, Retour arrière pour annuler, Entrée pour lancer l'échange ou confirmer, et Échap pour annuler une fenêtre. Change-les avec « Configurer les touches » dans les options de l'écran de saisie. En jeu continu, maintiens A ou L 2 secondes ; Entrée ne fait que démarrer le set.",
+            "it": "Attiva le «Scorciatoie tastiera» nelle opzioni. I tasti sono A e L per un punto alla squadra di sinistra o di destra, Q e P per un timeout, X e N per scambiare i libero, Backspace per annullare, Invio per iniziare lo scambio o confermare ed Esc per chiudere. Cambiali con «Configura i tasti» nelle opzioni della schermata del punteggio. Nel gioco continuo, tieni premuto A o L per 2 secondi; Invio avvia solo il set."
           }
         }
       ]
@@ -3916,10 +4136,10 @@
             "it": "Come passo da Svizzera a Globale?"
           },
           "answer": {
-            "en": "You choose the first time the app opens; later in “Options” › “Tool”. You can only switch while no match is on the device, so delete it first.",
-            "de": "Du wählst beim ersten Öffnen der App; später in «Optionen» › «Werkzeug». Wechseln kannst du nur, solange kein Spiel auf dem Gerät ist, lösche es also zuerst.",
-            "fr": "Tu choisis à la première ouverture de l'app ; plus tard, dans « Options » › « Outil ». Tu ne peux changer que si aucun match n'est sur l'appareil : supprime-le donc d'abord.",
-            "it": "Scegli alla prima apertura dell'app; più tardi in «Opzioni» › «Strumento». Puoi cambiare solo quando sul dispositivo non c'è nessuna partita, quindi eliminala prima."
+            "en": "The app picks it from where you are at the first open; change it in “Options” › “Tool”. You can only switch while no match is on the device, so delete it first.",
+            "de": "Die App wählt es beim ersten Öffnen nach deinem Standort; ändern kannst du es in «Optionen» › «Werkzeug». Wechseln kannst du nur, solange kein Spiel auf dem Gerät ist, lösche es also zuerst.",
+            "fr": "L'app le choisit à la première ouverture selon l'endroit où tu te trouves ; change-le dans « Options » › « Outil ». Tu ne peux changer que si aucun match n'est sur l'appareil : supprime-le donc d'abord.",
+            "it": "L'app lo sceglie alla prima apertura in base a dove ti trovi; puoi cambiarlo in «Opzioni» › «Strumento». Puoi cambiare solo quando sul dispositivo non c'è nessuna partita, quindi eliminala prima."
           }
         },
         {
@@ -5194,6 +5414,7 @@
         "global",
         "handover",
         "sync-offline",
+        "hall-server",
         "install-updates",
         "livescore",
         "bench"
@@ -5213,6 +5434,7 @@
         "roster-details",
         "global",
         "connections",
+        "hall-server",
         "handover"
       ]
     },
@@ -5243,6 +5465,7 @@
         "set-end",
         "corrections",
         "sync-offline",
+        "hall-server",
         "coin-toss",
         "install-updates",
         "livescore"
@@ -5300,6 +5523,7 @@
       },
       "sections": [
         "connections",
+        "hall-server",
         "referee",
         "bench",
         "livescore"
@@ -5355,7 +5579,8 @@
       },
       "sections": [
         "referee",
-        "connections"
+        "connections",
+        "hall-server"
       ]
     },
     "bench": {
@@ -5368,7 +5593,8 @@
       },
       "sections": [
         "bench",
-        "connections"
+        "connections",
+        "hall-server"
       ]
     },
     "livescore": {
@@ -5381,7 +5607,8 @@
       },
       "sections": [
         "livescore",
-        "connections"
+        "connections",
+        "hall-server"
       ]
     },
     "manageMyClub": {
