@@ -226,6 +226,20 @@
     band();
     effects();
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
-  else start();
+  function ready() {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
+  }
+  // 1 August is Swiss: shown only to visitors in CH/LI (the backend's Cloudflare
+  // country, as the app's Swiss/Global pick). Unknown or slow = not shown.
+  // A ?holiday=aug1 preview skips the check.
+  if (theme !== 'aug1' || preview === 'aug1') ready();
+  else {
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    if (ctrl) setTimeout(function () { ctrl.abort(); }, 3000);
+    fetch('https://backend.openvolley.app/api/geo', { cache: 'no-store', credentials: 'omit', signal: ctrl && ctrl.signal })
+      .then(function (r) { return r.json(); })
+      .then(function (b) { var cc = b && b.data && b.data.country; if (cc === 'CH' || cc === 'LI') ready(); })
+      .catch(function () { /* not shown */ });
+  }
 })();
