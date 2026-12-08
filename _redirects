@@ -10,6 +10,10 @@
 /tv/       https://backend.openvolley.app/tv/        302
 /tv/:code  https://backend.openvolley.app/tv/:code  302
 /tv/:code/:court  https://backend.openvolley.app/tv/:code/:court  302
+# The plain Scoreboard (points and sets, no match) runs in the eScoresheet:
+# ?scoreboard opens it there at once (openvolley frontend takeScoreboardLink).
+/scoreboard   https://app.openvolley.app/?scoreboard  302
+/scoreboard/  https://app.openvolley.app/?scoreboard  302
 # The guides' folder has no page of its own: its address goes to the list
 # of guides on the support page.
 /support/guides   /support#guides  302
