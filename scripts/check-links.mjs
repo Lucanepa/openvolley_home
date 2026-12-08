@@ -29,7 +29,11 @@ if (existsSync(join(DIST, '_redirects'))) {
 
 /** URL path -> file in dist, as Cloudflare Pages would serve it. */
 function resolve(pathname) {
-  if (redirects.has(pathname)) return resolve(redirects.get(pathname));
+  if (redirects.has(pathname)) {
+    const to = redirects.get(pathname);
+    // a rule to another site (/tv, /scoreboard) ends there: nothing to find in dist
+    return /^https?:\/\//.test(to) ? to : resolve(to);
+  }
   const p = decodeURIComponent(pathname).replace(/^\//, '');
   const candidates = p === '' || p.endsWith('/') ? [join(DIST, p, 'index.html')] : [join(DIST, p), join(DIST, `${p}.html`), join(DIST, p, 'index.html')];
   return candidates.find((c) => existsSync(c) && statSync(c).isFile()) || null;

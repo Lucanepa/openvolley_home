@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T12:07:24.145Z",
-  "appVersion": "26.11.11",
+  "generatedAt": "2026-12-08T13:29:23.522Z",
+  "appVersion": "26.12.0",
   "languages": [
     "en",
     "de",
@@ -182,7 +182,7 @@
           },
           "answer": {
             "en": "The language is in the menu (☰) of the header. The other settings are in “Options”: on Home, in Match setup, or on the scoring screen under Match › Options. There you find “Tool” (Swiss or Global, on Home), “Theme” (“Light”, “Dark” for a dim hall, “E-ink” in black and white for bright light), “Show tap hints” (the small finger on the buttons you can tap now) and “Set 2-3 interval duration” (the break between sets 2 and 3; when it is extended to 10 minutes, switch on “10-minute interval after set 2” in Match info instead).",
-            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in „Optionen“: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du „Werkzeug“ (Swiss oder Global, auf Home), „Farbschema“ („Hell“, „Dunkel“ für eine dunkle Halle, „E-Ink“ schwarz-weiss für helles Licht), „Tipp-Hinweise anzeigen“ (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und „Pause zwischen Satz 2-3“ (die Pause zwischen Satz 2 und 3; wird sie auf 10 Minuten verlängert, schalte stattdessen „10-Minuten-Pause nach Satz 2“ in den Spielinfos ein).",
+            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in «Optionen»: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du «Werkzeug» (Swiss oder Global, auf Home), «Farbschema» («Hell», «Dunkel» für eine dunkle Halle, «E-Ink» schwarz-weiss für helles Licht), «Tipp-Hinweise anzeigen» (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und «Pause zwischen Satz 2-3» (die Pause zwischen Satz 2 und 3; wird sie auf 10 Minuten verlängert, schalte stattdessen «10-Minuten-Pause nach Satz 2» in den Spielinfos ein).",
             "fr": "La langue est dans le menu (☰) de l'en-tête. Les autres réglages sont dans « Options » : sur l'accueil, dans la préparation du match ou dans l'écran de marque sous Match › Options. Tu y trouves « Outil » (Swiss ou Global, sur l'accueil), « Thème » (« Clair », « Sombre » pour une salle sombre, « E-ink » en noir et blanc pour une lumière vive), « Afficher le doigt sur les boutons » (le petit doigt sur les boutons que tu peux toucher maintenant) et « Pause entre les sets » (la pause entre les sets 2 et 3 ; si elle est prolongée à 10 minutes, active plutôt « Pause de 10 minutes après le set 2 » dans les infos du match).",
             "it": "La lingua è nel menu (☰) dell'intestazione. Le altre impostazioni sono in «Opzioni»: nella pagina iniziale, nell'impostazione partita o nella schermata di segnatura sotto Partita › Opzioni. Lì trovi «Strumento» (Swiss o Global, nella pagina iniziale), «Tema» («Chiaro», «Scuro» per una palestra buia, «E-ink» in bianco e nero per la luce forte), «Mostra il dito sui pulsanti» (il piccolo dito sui pulsanti che puoi toccare adesso) e «Durata pausa set 2-3» (la pausa tra il set 2 e il 3; se viene prolungata a 10 minuti, attiva invece «Intervallo di 10 minuti dopo il set 2» nelle info della partita)."
           }
@@ -212,7 +212,7 @@
           },
           "answer": {
             "en": "Tap “Login” on Home. With an account the app loads the Swiss league games (“Load match from schedule”), your saved teams, your club's licence lists (“Add from club”) and the referee directory, and your official matches are saved in the cloud while you score. Without an account, test, easy and new matches work too; they stay on this device.",
-            "de": "Tippe auf Home auf „Anmeldung“. Mit einem Konto lädt die App die Spiele der Swiss-Volley-Ligen („Spiel aus dem Spielplan laden“), deine gespeicherten Teams, die Lizenzlisten deines Vereins („Aus dem Verein hinzufügen“) und das Schiedsrichterverzeichnis, und deine offiziellen Spiele werden beim Schreiben in der Cloud gesichert. Ohne Konto gehen Test-, Easy- und neue Spiele auch; sie bleiben auf diesem Gerät.",
+            "de": "Tippe auf Home auf «Anmeldung». Mit einem Konto lädt die App die Spiele der Swiss-Volley-Ligen («Spiel aus dem Spielplan laden»), deine gespeicherten Teams, die Lizenzlisten deines Vereins («Aus dem Verein hinzufügen») und das Schiedsrichterverzeichnis, und deine offiziellen Spiele werden beim Schreiben in der Cloud gesichert. Ohne Konto gehen Test-, Easy- und neue Spiele auch; sie bleiben auf diesem Gerät.",
             "fr": "Touche « Connexion » sur l'accueil. Avec un compte, l'app charge les matchs des ligues de Swiss Volley (« Charger match depuis le calendrier »), tes équipes enregistrées, les listes de licences de ton club (« Ajouter du club ») et l'annuaire des arbitres, et tes matchs officiels sont sauvegardés dans le cloud pendant que tu marques. Sans compte, les matchs test, easy et nouveaux marchent aussi ; ils restent sur cet appareil.",
             "it": "Tocca «Accesso» nella pagina iniziale. Con un account l'app carica le partite delle leghe di Swiss Volley («Carica partita dal calendario»), le tue squadre salvate, le liste licenze della tua società («Aggiungi dalla società») e l'elenco degli arbitri, e le tue partite ufficiali vengono salvate nel cloud mentre segni. Senza account funzionano anche le partite test, easy e nuove; restano su questo dispositivo."
           }
@@ -227,7 +227,7 @@
           },
           "answer": {
             "en": "The “?” button opens the help of the screen you are on, with a short video and “Show me”. “Support & feedback” on Home has the help pages and a form for a question or a problem: leave “Include diagnostics” on, it adds what was done in the app in the last two hours and its errors (never passwords, PINs or typed text), so we can see what happened.",
-            "de": "Der „?“-Knopf öffnet die Hilfe des Bildschirms, auf dem du bist, mit einem kurzen Video und „Zeig mir“. „Support & Feedback“ auf Home hat die Hilfeseiten und ein Formular für eine Frage oder ein Problem: Lass „Diagnosedaten mitsenden“ an, es schickt mit, was in den letzten zwei Stunden in der App passiert ist und ihre Fehler (nie Passwörter, PINs oder Eingaben), damit wir sehen, was los war.",
+            "de": "Der «?»-Knopf öffnet die Hilfe des Bildschirms, auf dem du bist, mit einem kurzen Video und «Zeig mir». «Support & Feedback» auf Home hat die Hilfeseiten und ein Formular für eine Frage oder ein Problem: Lass «Diagnosedaten mitsenden» an, es schickt mit, was in den letzten zwei Stunden in der App passiert ist und ihre Fehler (nie Passwörter, PINs oder Eingaben), damit wir sehen, was los war.",
             "fr": "Le bouton « ? » ouvre l'aide de l'écran où tu es, avec une courte vidéo et « Montrer ». « Support & feedback » sur l'accueil a les pages d'aide et un formulaire pour une question ou un problème : laisse « Joindre les diagnostics » activé, il ajoute ce qui a été fait dans l'app ces deux dernières heures et ses erreurs (jamais de mots de passe, de PIN ni de texte saisi), pour qu'on voie ce qui s'est passé.",
             "it": "Il pulsante «?» apre l'aiuto della schermata in cui sei, con un breve video e «Mostrami». «Supporto e feedback» nella pagina iniziale ha le pagine d'aiuto e un modulo per una domanda o un problema: lascia attivo «Includi la diagnostica», aggiunge cosa è stato fatto nell'app nelle ultime due ore e i suoi errori (mai password, PIN o testo digitato), così vediamo cosa è successo."
           }
@@ -301,7 +301,7 @@
           },
           "answer": {
             "en": "Tap “← Back” at the top, next to “Scoresheet” and “Options”. The match stays on Home: “Continue match” opens it again.",
-            "de": "Tippe oben auf „← Zurück“, neben „Scoresheet“ und „Optionen“. Das Spiel bleibt auf Home: „Spiel fortsetzen“ öffnet es wieder.",
+            "de": "Tippe oben auf «← Zurück», neben «Scoresheet» und «Optionen». Das Spiel bleibt auf Home: «Spiel fortsetzen» öffnet es wieder.",
             "fr": "Touche « ← Retour » en haut, à côté de « eScoresheet » et « Options ». Le match reste sur l'accueil : « Continuer le match » le rouvre.",
             "it": "Tocca «← Indietro» in alto, accanto a «eScoresheet» e «Opzioni». La partita resta nella pagina iniziale: «Continua partita» la riapre."
           }
@@ -391,7 +391,7 @@
           },
           "answer": {
             "en": "The scorer's licence number is needed (for someone without a licence, the date of birth). Until it is filled in, “Create match” stays greyed and the warning beside it says so, with anything else that is missing (“Click to see what's missing”).",
-            "de": "Die Lizenznummer des Schreibers fehlt (bei jemandem ohne Lizenz das Geburtsdatum). Bis sie eingetragen ist, bleibt „Spiel erstellen“ grau, und die Warnung daneben sagt es, zusammen mit allem anderen, was fehlt („Klicken, um fehlende Angaben zu sehen“).",
+            "de": "Die Lizenznummer des Schreibers fehlt (bei jemandem ohne Lizenz das Geburtsdatum). Bis sie eingetragen ist, bleibt «Spiel erstellen» grau, und die Warnung daneben sagt es, zusammen mit allem anderen, was fehlt («Klicken, um fehlende Angaben zu sehen»).",
             "fr": "Il manque le numéro de licence du marqueur (pour quelqu'un sans licence, la date de naissance). Tant qu'il manque, « Créer le match » reste grisé et l'avertissement à côté le dit, avec tout ce qui manque encore (« Cliquer pour voir ce qui manque »).",
             "it": "Manca il numero di licenza del segnapunti (per chi non ha licenza, la data di nascita). Finché manca, «Crea partita» resta grigio e l'avviso accanto lo dice, con tutto ciò che manca ancora («Clicca per vedere cosa manca»)."
           }
@@ -406,7 +406,7 @@
           },
           "answer": {
             "en": "“Show rosters” under the team cards lists both rosters with numbers, licences, liberos, captain and bench officials; “Hide rosters” closes them. During the match: Match › “Show rosters” (on a phone “Rosters”).",
-            "de": "„Kader anzeigen“ unter den Teamkarten listet beide Kader mit Nummern, Lizenzen, Liberos, Kapitän und Bankoffiziellen; „Kader ausblenden“ schliesst sie. Während des Spiels: Spiel › „Kader anzeigen“ (auf dem Handy „Kader“).",
+            "de": "«Kader anzeigen» unter den Teamkarten listet beide Kader mit Nummern, Lizenzen, Liberos, Kapitän und Bankoffiziellen; «Kader ausblenden» schliesst sie. Während des Spiels: Spiel › «Kader anzeigen» (auf dem Handy «Kader»).",
             "fr": "« Afficher les effectifs » sous les cartes des équipes liste les deux effectifs avec numéros, licences, libéros, capitaine et officiels de banc ; « Masquer les effectifs » les ferme. Pendant le match : Match › « Afficher les effectifs » (sur un téléphone « Effectifs »).",
             "it": "«Mostra rose» sotto le schede delle squadre elenca le due rose con numeri, licenze, liberi, capitano e ufficiali di panchina; «Nascondi rose» le chiude. Durante la partita: Partita › «Mostra rose» (sul telefono «Rose»)."
           }
@@ -436,7 +436,7 @@
           },
           "answer": {
             "en": "When every card is complete, tap “Coin toss” at the bottom. If it is greyed out, the yellow “!” next to it shows what is missing, for example players without a shirt number: tap it (“Click to see what's missing”) for the list.",
-            "de": "Wenn alle Karten vollständig sind, tippe unten auf „Auslosung“. Ist der Knopf grau, zeigt das gelbe „!“ daneben, was fehlt, zum Beispiel Spieler ohne Trikotnummer: Tippe darauf („Klicken, um fehlende Angaben zu sehen“) für die Liste.",
+            "de": "Wenn alle Karten vollständig sind, tippe unten auf «Auslosung». Ist der Knopf grau, zeigt das gelbe «!» daneben, was fehlt, zum Beispiel Spieler ohne Trikotnummer: Tippe darauf («Klicken, um fehlende Angaben zu sehen») für die Liste.",
             "fr": "Quand toutes les cartes sont complètes, touche « Tirage au sort » en bas. S'il est grisé, le « ! » jaune à côté montre ce qui manque, par exemple des joueurs sans numéro de maillot : touche-le (« Cliquer pour voir ce qui manque ») pour la liste.",
             "it": "Quando tutte le schede sono complete, tocca «Sorteggio» in basso. Se è grigio, il «!» giallo accanto mostra cosa manca, per esempio giocatori senza numero di maglia: toccalo («Clicca per vedere cosa manca») per l'elenco."
           }
@@ -506,7 +506,7 @@
           },
           "answer": {
             "en": "Tap “Edit roster” on the team's card. In the “Add new player” row, enter the number (1-99), last name, first name and the licence number (“Licence/DoB”: for someone without a licence, the date of birth), then tap “Add”. The number can wait until later. A team needs at least 6 players, not counting the liberos, and at most 14.",
-            "de": "Tippe auf der Teamkarte auf „Kader bearbeiten“. In der Zeile „Spieler hinzufügen“ gibst du Nummer (1-99), Nachname, Vorname und Lizenznummer ein („Lizenz/Geb.“: bei jemandem ohne Lizenz das Geburtsdatum), dann tippst du auf „Hinzufügen“. Die Nummer kann warten. Ein Team braucht mindestens 6 Spieler ohne die Liberos und höchstens 14.",
+            "de": "Tippe auf der Teamkarte auf «Kader bearbeiten». In der Zeile «Spieler hinzufügen» gibst du Nummer (1-99), Nachname, Vorname und Lizenznummer ein («Lizenz/Geb.»: bei jemandem ohne Lizenz das Geburtsdatum), dann tippst du auf «Hinzufügen». Die Nummer kann warten. Ein Team braucht mindestens 6 Spieler ohne die Liberos und höchstens 14.",
             "fr": "Touche « Modifier l'effectif » sur la carte de l'équipe. Dans la ligne « Ajouter un joueur », saisis le numéro (1-99), le nom, le prénom et le numéro de licence (« Licence/naiss. » : pour quelqu'un sans licence, la date de naissance), puis touche « Ajouter ». Le numéro peut attendre. Une équipe a besoin d'au moins 6 joueurs sans les libéros et d'au plus 14.",
             "it": "Tocca «Modifica roster» sulla scheda della squadra. Nella riga «Aggiungi giocatore» inserisci numero (1-99), cognome, nome e numero di licenza («Licenza/DDN»: per chi non ha licenza, la data di nascita), poi tocca «Aggiungi». Il numero può aspettare. Una squadra ha bisogno di almeno 6 giocatori senza i liberi e al massimo 14."
           }
@@ -530,13 +530,13 @@
           "id": "choosePlayers",
           "question": {
             "en": "What is “Choose players”?",
-            "de": "Was ist „Spieler wählen“?",
+            "de": "Was ist «Spieler wählen»?",
             "fr": "Qu'est-ce que « Choisir les joueurs » ?",
             "it": "Cos'è «Scegli i giocatori»?"
           },
           "answer": {
             "en": "It lists every player the app knows for this team (its saved team and the players of an imported Einsatzliste). Tick who plays this match (“All” ticks everyone), then tap “Use n players”: they go on the roster with their numbers. Add or change numbers in the roster afterwards.",
-            "de": "Es listet alle Spieler, die die App für dieses Team kennt (sein gespeichertes Team und die Spieler einer importierten Einsatzliste). Kreuze an, wer dieses Spiel spielt („Alle“ kreuzt alle an), dann tippe auf „n Spieler übernehmen“: Sie kommen mit ihren Nummern in den Kader. Nummern ergänzt oder änderst du danach im Kader.",
+            "de": "Es listet alle Spieler, die die App für dieses Team kennt (sein gespeichertes Team und die Spieler einer importierten Einsatzliste). Kreuze an, wer dieses Spiel spielt («Alle» kreuzt alle an), dann tippe auf «n Spieler übernehmen»: Sie kommen mit ihren Nummern in den Kader. Nummern ergänzt oder änderst du danach im Kader.",
             "fr": "Il liste tous les joueurs que l'app connaît pour cette équipe (son équipe enregistrée et les joueurs d'une Einsatzliste importée). Coche qui joue ce match (« Tous » coche tout le monde), puis touche « Utiliser n joueurs » : ils vont dans l'effectif avec leurs numéros. Ajoute ou change les numéros ensuite dans l'effectif.",
             "it": "Elenca tutti i giocatori che l'app conosce per questa squadra (la squadra salvata e i giocatori di un'Einsatzliste importata). Spunta chi gioca questa partita («Tutti» li spunta tutti), poi tocca «Usa n giocatori»: entrano nella rosa con i loro numeri. Aggiungi o cambia i numeri dopo nella rosa."
           }
@@ -825,7 +825,7 @@
           },
           "answer": {
             "en": "Yes: “Show roster” under each team opens it. “+ Add player”, delete a player, add or delete a bench official.",
-            "de": "Ja: „Kader anzeigen“ unter jedem Team öffnet ihn. „+ Spieler hinzufügen“, einen Spieler löschen, einen Bankoffiziellen hinzufügen oder löschen.",
+            "de": "Ja: «Kader anzeigen» unter jedem Team öffnet ihn. «+ Spieler hinzufügen», einen Spieler löschen, einen Bankoffiziellen hinzufügen oder löschen.",
             "fr": "Oui : « Voir la liste de joueurs » sous chaque équipe l'ouvre. « + Ajout de joueur », supprimer un joueur, ajouter ou supprimer un officiel de banc.",
             "it": "Sì: «Mostra rosa» sotto ogni squadra la apre. «+ Aggiungi giocatore», eliminare un giocatore, aggiungere o eliminare un ufficiale di panchina."
           }
@@ -849,13 +849,13 @@
           "id": "connectionChecks",
           "question": {
             "en": "What are the “Connection checks” after the coin toss?",
-            "de": "Was ist die „Verbindungsprüfung“ nach der Auslosung?",
+            "de": "Was ist die «Verbindungsprüfung» nach der Auslosung?",
             "fr": "Qu'est-ce que la « Vérification des connexions » après le tirage au sort ?",
             "it": "Cos'è la «Verifica delle connessioni» dopo il sorteggio?"
           },
           "answer": {
             "en": "Before the first set the app checks that the server, the backups and the connected tablets answer. A warning lists what does not; “Proceed anyway” starts the match: scoring works offline and the changes are sent later.",
-            "de": "Vor dem ersten Satz prüft die App, ob der Server, die Backups und die verbundenen Tablets antworten. Eine Warnung listet, was nicht antwortet; „Trotzdem fortfahren“ startet das Spiel: Schreiben geht offline, die Änderungen werden später gesendet.",
+            "de": "Vor dem ersten Satz prüft die App, ob der Server, die Backups und die verbundenen Tablets antworten. Eine Warnung listet, was nicht antwortet; «Trotzdem fortfahren» startet das Spiel: Schreiben geht offline, die Änderungen werden später gesendet.",
             "fr": "Avant le premier set, l'app vérifie que le serveur, les sauvegardes et les tablettes connectées répondent. Un avertissement liste ce qui ne répond pas ; « Continuer quand même » lance le match : la marque fonctionne hors ligne et les modifications partent plus tard.",
             "it": "Prima del primo set l'app controlla che il server, i backup e i tablet collegati rispondano. Un avviso elenca cosa non risponde; «Procedi comunque» avvia la partita: la segnatura funziona offline e le modifiche partono dopo."
           }
@@ -899,9 +899,9 @@
             "it": "Ho registrato male il sorteggio?"
           },
           "answer": {
-            "en": "Before “Confirm coin toss result”, just switch again. After it, the page is locked: change Team A or the first serve in Match › “Corrections”. Before the first rally of set 1, a new Team A there redoes the coin toss (Team A on the left).",
-            "de": "Vor «Auslosung bestätigen» wechselst du einfach nochmals. Danach ist die Seite gesperrt: Ändere Team A oder den ersten Aufschlag unter Spiel › «Korrekturen». Vor dem ersten Spielzug von Satz 1 wiederholt ein neues Team A dort die Auslosung (Team A links).",
-            "fr": "Avant « Confirmer le tirage au sort », change simplement à nouveau. Après, la page est verrouillée : change l'équipe A ou le premier service dans Match › « Corrections ». Avant le premier échange du set 1, une nouvelle équipe A y refait le tirage au sort (l'équipe A à gauche).",
+            "en": "Before “Confirm coin toss result”, switch again. After it, the page is locked: change Team A or the first serve in Match › “Corrections”. Before the first rally of set 1, a new Team A there redoes the coin toss (Team A on the left).",
+            "de": "Vor «Auslosung bestätigen» wechselst du nochmals. Danach ist die Seite gesperrt: Ändere Team A oder den ersten Aufschlag unter Spiel › «Korrekturen». Vor dem ersten Spielzug von Satz 1 wiederholt ein neues Team A dort die Auslosung (Team A links).",
+            "fr": "Avant « Confirmer le tirage au sort », change à nouveau. Après, la page est verrouillée : change l'équipe A ou le premier service dans Match › « Corrections ». Avant le premier échange du set 1, une nouvelle équipe A y refait le tirage au sort (l'équipe A à gauche).",
             "it": "Prima di «Conferma il sorteggio», basta invertire di nuovo. Dopo, la pagina è bloccata: cambia la squadra A o il primo servizio in Partita › «Correzioni». Prima del primo scambio del set 1, una nuova squadra A lì rifà il sorteggio (squadra A a sinistra)."
           }
         },
@@ -1104,7 +1104,7 @@
           },
           "answer": {
             "en": "During a rally, “Replay rally” (on a phone “Replay”) replays it without a point. After a point, “Decision change” › “Replay the rally” takes it back; the dialog shows the score before and after each choice.",
-            "de": "Während eines Spielzugs wiederholt „Spielzug wiederholen“ (auf dem Handy „Wiederholen“) ihn ohne Punkt. Nach einem Punkt nimmt „Entscheidungsänderung“ › „Spielzug wiederholen“ ihn zurück; das Fenster zeigt den Spielstand vor und nach jeder Wahl.",
+            "de": "Während eines Spielzugs wiederholt «Spielzug wiederholen» (auf dem Handy «Wiederholen») ihn ohne Punkt. Nach einem Punkt nimmt «Entscheidungsänderung» › «Spielzug wiederholen» ihn zurück; das Fenster zeigt den Spielstand vor und nach jeder Wahl.",
             "fr": "Pendant un échange, « Rejouer l'échange » (sur un téléphone « Rejouer ») le rejoue sans point. Après un point, « Changement de décision » › « Rejouer l'échange » le reprend ; la fenêtre montre le score avant et après chaque choix.",
             "it": "Durante uno scambio, «Ripeti scambio» (sul telefono «Ripeti») lo ripete senza punto. Dopo un punto, «Cambio decisione» › «Ripeti lo scambio» lo annulla; la finestra mostra il punteggio prima e dopo ogni scelta."
           }
@@ -1119,7 +1119,7 @@
           },
           "answer": {
             "en": "The points of the set, the sets won and the serving team. Each team's side shows its time-outs and substitutions in this set (“Time-out”, “Substitution”): tap them to record one. Match › Show sanctions and results lists every set. For more room, “Hide header” (the arrow under the header) and “Hide toolbar” fold them away; the arrow brings them back.",
-            "de": "Die Punkte des Satzes, die gewonnenen Sätze und das servierende Team. Die Seite jedes Teams zeigt seine Auszeiten und Auswechslungen in diesem Satz („Auszeit“, „Auswechslung“): Tippe darauf, um einen zu erfassen. Spiel › Sanktionen und Ergebnisse anzeigen listet jeden Satz. Für mehr Platz klappen „Kopfzeile ausblenden“ (der Pfeil unter der Kopfzeile) und „Werkzeugleiste ausblenden“ sie weg; der Pfeil holt sie zurück.",
+            "de": "Die Punkte des Satzes, die gewonnenen Sätze und das servierende Team. Die Seite jedes Teams zeigt seine Auszeiten und Auswechslungen in diesem Satz («Auszeit», «Auswechslung»): Tippe darauf, um einen zu erfassen. Spiel › Sanktionen und Ergebnisse anzeigen listet jeden Satz. Für mehr Platz klappen «Kopfzeile ausblenden» (der Pfeil unter der Kopfzeile) und «Werkzeugleiste ausblenden» sie weg; der Pfeil holt sie zurück.",
             "fr": "Les points du set, les sets gagnés et l'équipe au service. Le côté de chaque équipe montre ses temps-morts et remplacements dans ce set (« Temps-mort », « Remplacement ») : touche-les pour en enregistrer un. Match › Afficher sanctions et résultats liste chaque set. Pour plus de place, « Masquer l'en-tête » (la flèche sous l'en-tête) et « Masquer la barre d'outils » les replient ; la flèche les ramène.",
             "it": "I punti del set, i set vinti e la squadra al servizio. Il lato di ogni squadra mostra i suoi timeout e le sostituzioni in questo set («Timeout», «Sostituzione»): toccali per registrarne uno. Partita › Mostra sanzioni e risultati elenca ogni set. Per più spazio, «Nascondi intestazione» (la freccia sotto l'intestazione) e «Nascondi barra degli strumenti» le ripiegano; la freccia le fa tornare."
           }
@@ -1128,13 +1128,13 @@
           "id": "matchMenu",
           "question": {
             "en": "What is in the Match menu?",
-            "de": "Was ist im Menü „Spiel“?",
+            "de": "Was ist im Menü «Spiel»?",
             "fr": "Qu'y a-t-il dans le menu Match ?",
             "it": "Cosa c'è nel menu Partita?"
           },
           "answer": {
             "en": "“Match” on the scoring screen (on a phone ☰): “Show rosters”, “Show sanctions and results”, “History” (every rally and action), “Set preview” (the set as it prints), “Open remarks recording”, “Show match setup”, “Corrections”, “Go back”, “Options”, “Pair a phone (keyboard)” (type on your phone into this device's text fields), “Show on a scoreboard” (a TV, tablet or LED board follows the score with a code) and “Stop the match” (default, incomplete team or impossibility, with remarks).",
-            "de": "„Spiel“ im Schreibbildschirm (auf dem Handy ☰): „Kader anzeigen“, „Sanktionen und Ergebnisse anzeigen“, „Verlauf“ (jeder Spielzug und jede Aktion), „Satzvorschau“ (der Satz, wie er gedruckt wird), „Bemerkungen erfassen“, „Spieleinrichtung anzeigen“, „Korrekturen“, „Zurück“, „Optionen“, „Handy koppeln (Tastatur)“ (auf dem Handy in die Textfelder dieses Geräts tippen), „Auf einer Anzeigetafel zeigen“ (ein TV, Tablet oder LED-Board folgt dem Spielstand mit einem Code) und „Spiel abbrechen“ (Forfait, unvollständiges Team oder Unmöglichkeit, mit Bemerkungen).",
+            "de": "«Spiel» im Schreibbildschirm (auf dem Handy ☰): «Kader anzeigen», «Sanktionen und Ergebnisse anzeigen», «Verlauf» (jeder Spielzug und jede Aktion), «Satzvorschau» (der Satz, wie er gedruckt wird), «Bemerkungen erfassen», «Spieleinrichtung anzeigen», «Korrekturen», «Zurück», «Optionen», «Handy koppeln (Tastatur)» (auf dem Handy in die Textfelder dieses Geräts tippen), «Auf einer Anzeigetafel zeigen» (ein TV, Tablet oder LED-Board folgt dem Spielstand mit einem Code) und «Spiel abbrechen» (Forfait, unvollständiges Team oder Unmöglichkeit, mit Bemerkungen).",
             "fr": "« Match » dans l'écran de marque (sur un téléphone ☰) : « Afficher les effectifs », « Afficher sanctions et résultats », « Historique » (chaque échange et action), « Aperçu du set » (le set tel qu'il s'imprime), « Ouvrir la saisie des remarques », « Configuration du match », « Corrections », « Revenir en arrière », « Options », « Coupler un téléphone (clavier) » (taper sur ton téléphone dans les champs de cet appareil), « Afficher sur un tableau » (une TV, une tablette ou un tableau LED suit le score avec un code) et « Arrêter le match » (forfait, équipe incomplète ou impossibilité, avec remarques).",
             "it": "«Partita» nella schermata di segnatura (sul telefono ☰): «Mostra rose», «Mostra sanzioni e risultati», «Cronologia» (ogni scambio e azione), «Anteprima del set» (il set come si stampa), «Apri la registrazione delle osservazioni», «Mostra impostazione partita», «Correzioni», «Tornare indietro», «Opzioni», «Collega un telefono (tastiera)» (scrivere sul telefono nei campi di questo dispositivo), «Mostra su un tabellone» (una TV, un tablet o un tabellone LED segue il punteggio con un codice) e «Interrompi partita» (forfait, squadra incompleta o impossibilità, con osservazioni)."
           }
@@ -1149,7 +1149,7 @@
           },
           "answer": {
             "en": "It marks the buttons you can tap right now (scoring screen, Match setup, coin toss). If you find it too busy, switch off “Show tap hints” in Options.",
-            "de": "Er zeigt die Knöpfe, die du gerade antippen kannst (Schreibbildschirm, Spieleinrichtung, Auslosung). Wenn er dich stört, schalte „Tipp-Hinweise anzeigen“ in den Optionen aus.",
+            "de": "Er zeigt die Knöpfe, die du gerade antippen kannst (Schreibbildschirm, Spieleinrichtung, Auslosung). Wenn er dich stört, schalte «Tipp-Hinweise anzeigen» in den Optionen aus.",
             "fr": "Il marque les boutons que tu peux toucher maintenant (écran de marque, préparation du match, tirage au sort). S'il te gêne, désactive « Afficher le doigt sur les boutons » dans les options.",
             "it": "Indica i pulsanti che puoi toccare adesso (schermata di segnatura, impostazione partita, sorteggio). Se ti disturba, disattiva «Mostra il dito sui pulsanti» nelle opzioni."
           }
@@ -1238,7 +1238,7 @@
           },
           "answer": {
             "en": "Tap the team's “Substitution” box (on a phone “SUB”). Tap who comes in, then who goes out: only legal players are shown (a substituted starter only for his substitute, never the libero). The pair goes into the list and the dialog asks for the next one; “Confirm” records them all, “Cancel” none. “Recorded” lists this set's substitutions; at 6 of 6 only “Injury / exceptional” is left. During a rally the box shows only that list.",
-            "de": "Tippe auf das Feld „Auswechslung“ des Teams (auf dem Handy „AUS“). Tippe an, wer reinkommt, dann wer rausgeht: Es erscheinen nur erlaubte Spieler (ein ausgewechselter Stammspieler nur für seinen Auswechselspieler, nie der Libero). Das Paar kommt in die Liste, und das Fenster fragt nach dem nächsten; „Bestätigen“ erfasst alle, „Abbrechen“ keinen. „Erfasst“ listet die Auswechslungen dieses Satzes; bei 6 von 6 bleibt nur „Verletzung / ausnahmsweise“. Während eines Spielzugs zeigt das Feld nur diese Liste.",
+            "de": "Tippe auf das Feld «Auswechslung» des Teams (auf dem Handy «AUS»). Tippe an, wer reinkommt, dann wer rausgeht: Es erscheinen nur erlaubte Spieler (ein ausgewechselter Stammspieler nur für seinen Auswechselspieler, nie der Libero). Das Paar kommt in die Liste, und das Fenster fragt nach dem nächsten; «Bestätigen» erfasst alle, «Abbrechen» keinen. «Erfasst» listet die Auswechslungen dieses Satzes; bei 6 von 6 bleibt nur «Verletzung / ausnahmsweise». Während eines Spielzugs zeigt das Feld nur diese Liste.",
             "fr": "Touche la case « Remplacement » de l'équipe (sur un téléphone « RMP »). Touche qui entre, puis qui sort : seuls les joueurs autorisés s'affichent (un titulaire remplacé seulement pour son remplaçant, jamais le libéro). La paire va dans la liste et la fenêtre demande la suivante ; « Confirmer » les enregistre toutes, « Annuler » aucune. « Enregistrés » liste les remplacements de ce set ; à 6 sur 6, il ne reste que « Blessure / exceptionnel ». Pendant un échange, la case montre seulement cette liste.",
             "it": "Tocca la casella «Sostituzione» della squadra (sul telefono «SOS»). Tocca chi entra, poi chi esce: compaiono solo i giocatori ammessi (un titolare sostituito solo per il suo sostituto, mai il libero). La coppia va nell'elenco e la finestra chiede la prossima; «Conferma» le registra tutte, «Annulla» nessuna. «Registrate» elenca le sostituzioni di questo set; a 6 su 6 resta solo «Infortunio / eccezionale». Durante uno scambio la casella mostra solo quell'elenco."
           }
@@ -1298,7 +1298,7 @@
           },
           "answer": {
             "en": "Tap the libero on court and choose “Libero out”: the replaced player comes back. A rally must be finished first (“After finished rally”). When the libero rotates to the front row, the app takes the libero out and shows “Libero OUT”: tap “OK”. Later it asks “Libero IN?” for the back-row player; “Not now” stops this question for that team until the end of the set. “Exchange libero” swaps the two liberos.",
-            "de": "Tippe auf den Libero auf dem Feld und nimm ihn heraus: Der ersetzte Spieler kommt zurück. Zuerst muss ein Spielzug beendet sein („Nach beendetem Spielzug“). Rotiert der Libero in die vordere Reihe, nimmt ihn die App heraus und zeigt „Libero RAUS“: Tippe auf „OK“. Später fragt sie „Libero REIN?“ für den Spieler der hinteren Reihe; „Nicht jetzt“ stoppt diese Frage für das Team bis zum Satzende. Mit dem Libero-Tausch wechseln die beiden Liberos.",
+            "de": "Tippe auf den Libero auf dem Feld und nimm ihn heraus: Der ersetzte Spieler kommt zurück. Zuerst muss ein Spielzug beendet sein («Nach beendetem Spielzug»). Rotiert der Libero in die vordere Reihe, nimmt ihn die App heraus und zeigt «Libero RAUS»: Tippe auf «OK». Später fragt sie «Libero REIN?» für den Spieler der hinteren Reihe; «Nicht jetzt» stoppt diese Frage für das Team bis zum Satzende. Mit dem Libero-Tausch wechseln die beiden Liberos.",
             "fr": "Appuie sur le libéro sur le terrain et fais-le sortir : le joueur remplacé revient. Un échange doit d'abord être terminé (« Après un échange terminé »). Quand le libéro tourne en ligne avant, l'app le fait sortir et affiche « Libéro SORT » : appuie sur « OK ». Plus tard, elle demande « Libéro ENTRE ? » pour le joueur de la ligne arrière ; « Pas maintenant » arrête cette question pour l'équipe jusqu'à la fin du set. L'échange de libéros fait permuter les deux libéros.",
             "it": "Tocca il libero in campo e fallo uscire: rientra il giocatore sostituito. Prima deve essere concluso uno scambio («Dopo uno scambio concluso»). Quando il libero ruota in prima linea, l'app lo fa uscire e mostra «Libero ESCE»: tocca «OK». Più tardi chiede «Libero ENTRA?» per il giocatore della seconda linea; «Non ora» ferma questa domanda per la squadra fino alla fine del set. Lo scambio dei libero fa cambiare posto ai due libero."
           }
@@ -1925,7 +1925,7 @@
           },
           "answer": {
             "en": "At match end, “Add technical remark” records something for the administration (a device problem, a correction) that is not printed on the scoresheet: it is kept with the match and sent with the final scoresheet, and the signatures stay. “Edit remarks” changes the remarks printed on the sheet.",
-            "de": "Am Spielende erfasst „Technische Bemerkung hinzufügen“ etwas für die Administration (ein Geräteproblem, eine Korrektur), das nicht auf dem Matchblatt steht: Es bleibt beim Spiel und geht mit dem endgültigen Matchblatt mit, die Unterschriften bleiben. „Bemerkungen bearbeiten“ ändert die Bemerkungen auf dem Matchblatt.",
+            "de": "Am Spielende erfasst «Technische Bemerkung hinzufügen» etwas für die Administration (ein Geräteproblem, eine Korrektur), das nicht auf dem Matchblatt steht: Es bleibt beim Spiel und geht mit dem endgültigen Matchblatt mit, die Unterschriften bleiben. «Bemerkungen bearbeiten» ändert die Bemerkungen auf dem Matchblatt.",
             "fr": "À la fin du match, « Ajouter une remarque technique » note quelque chose pour l'administration (un problème d'appareil, une correction) qui n'est pas imprimé sur la feuille : elle reste avec le match et part avec la feuille finale, les signatures restent. « Modifier les remarques » change les remarques imprimées sur la feuille.",
             "it": "A fine partita, «Aggiungi osservazione tecnica» registra qualcosa per l'amministrazione (un problema del dispositivo, una correzione) che non è stampato sul referto: resta con la partita e parte con il referto finale, le firme restano. «Modifica osservazioni» cambia le osservazioni stampate sul referto."
           }
@@ -1934,7 +1934,7 @@
           "id": "downloadLogs",
           "question": {
             "en": "What is “Download logs”?",
-            "de": "Was ist „Protokolle herunterladen“?",
+            "de": "Was ist «Protokolle herunterladen»?",
             "fr": "Qu'est-ce que « Télécharger les logs » ?",
             "it": "Cos'è «Scarica logs»?"
           },
@@ -2383,7 +2383,7 @@
           },
           "answer": {
             "en": "The OpenVolley desktop app runs a server for the tablets on the hall network, with no internet needed. A venue box or the downloadable server does the same. With internet, the match also syncs to the cloud.",
-            "de": "Die OpenVolley-Desktop-App betreibt einen Server für die Tablets im Hallennetz, ganz ohne Internet. Eine Hallenbox oder der herunterladbare Server macht dasselbe. Mit Internet wird das Spiel zusätzlich mit der Cloud synchronisiert.",
+            "de": "Die OpenVolley-Desktop-App betreibt einen Server für die Tablets im Hallennetz, ohne Internet. Eine Hallenbox oder der herunterladbare Server macht dasselbe. Mit Internet wird das Spiel zusätzlich mit der Cloud synchronisiert.",
             "fr": "L'app OpenVolley pour ordinateur fait tourner un serveur pour les tablettes sur le réseau de la salle, sans internet. Un boîtier de salle ou le serveur téléchargeable fait la même chose. Avec internet, le match se synchronise aussi avec le cloud.",
             "it": "L'app desktop di OpenVolley fa girare un server per i tablet sulla rete della palestra, senza bisogno di internet. Un box per la palestra o il server scaricabile fanno lo stesso. Con internet, la partita si sincronizza anche con il cloud."
           }
@@ -3035,10 +3035,10 @@
             "it": "Cosa significano «Il segnapunti l’ha ricevuta», «Concesso» e «Rifiutata»?"
           },
           "answer": {
-            "en": "“Sent – waiting for the scorer”: on its way. “The scorer has it”: the scorer sees it. “Granted” or “Accepted”: recorded. “Declined: …”: the scorer said no, with the reason. “Not sent – no connection”: try again when the tablet is online.",
+            "en": "“Sent, waiting for the scorer”: on its way. “The scorer has it”: the scorer sees it. “Granted” or “Accepted”: recorded. “Declined: …”: the scorer said no, with the reason. “Not sent (no connection)”: try again when the tablet is online.",
             "de": "«Gesendet – wartet auf den Schreiber»: unterwegs. «Der Schreiber hat sie»: Der Schreiber sieht sie. «Gewährt» oder «Angenommen»: erfasst. «Abgelehnt: …»: Der Schreiber hat Nein gesagt, mit dem Grund. «Nicht gesendet – keine Verbindung»: Versuche es nochmals, wenn das Tablet online ist.",
-            "fr": "« Envoyée – en attente du marqueur » : en route. « Le marqueur l’a reçue » : le marqueur la voit. « Accordé » ou « Accepté » : enregistrée. « Refusée : … » : le marqueur a dit non, avec la raison. « Non envoyée – pas de connexion » : réessaie quand la tablette est en ligne.",
-            "it": "«Inviata – in attesa del segnapunti»: in arrivo. «Il segnapunti l’ha ricevuta»: il segnapunti la vede. «Concesso» o «Accettata»: registrata. «Rifiutata: …»: il segnapunti ha detto no, con il motivo. «Non inviata – nessuna connessione»: riprova quando il tablet è online."
+            "fr": "« Envoyée, en attente du marqueur » : en route. « Le marqueur l’a reçue » : le marqueur la voit. « Accordé » ou « Accepté » : enregistrée. « Refusée : … » : le marqueur a dit non, avec la raison. « Non envoyée, pas de connexion » : réessaie quand la tablette est en ligne.",
+            "it": "«Inviata, in attesa del segnapunti»: in arrivo. «Il segnapunti l’ha ricevuta»: il segnapunti la vede. «Concesso» o «Accettata»: registrata. «Rifiutata: …»: il segnapunti ha detto no, con il motivo. «Non inviata (nessuna connessione)»: riprova quando il tablet è online."
           }
         },
         {
@@ -3298,16 +3298,16 @@
         {
           "id": "scoreboardTool",
           "question": {
-            "en": "What is “Scoreboard” on Home?",
-            "de": "Was ist die „Anzeigetafel“ auf Home?",
-            "fr": "Qu'est-ce que le « Tableau de score » sur l'accueil ?",
-            "it": "Cos'è il «Tabellone» nella pagina iniziale?"
+            "en": "Where is the plain “Scoreboard”?",
+            "de": "Wo ist die einfache «Anzeigetafel»?",
+            "fr": "Où est le « Tableau de score » simple ?",
+            "it": "Dov'è il «Tabellone» semplice?"
           },
           "answer": {
-            "en": "A simple scoreboard for any game, without a scoresheet: “Point for Home” and “Point for Away” add a point, “One point off” takes one back, “Swap sides”, “Next set” and “New game”. Nothing is saved as a match. To show a scored match on a TV, use Match › “Show on a scoreboard” on the scoring screen.",
-            "de": "Eine einfache Anzeigetafel für jedes Spiel, ohne Matchblatt: „Punkt für …“ zählt einen Punkt, „Ein Punkt weniger für …“ nimmt einen zurück, dazu „Seiten wechseln“, „Nächster Satz“ und „Neues Spiel“. Nichts wird als Spiel gespeichert. Um ein geschriebenes Spiel auf einem TV zu zeigen, nimm im Schreibbildschirm Spiel › „Auf einer Anzeigetafel zeigen“.",
-            "fr": "Un tableau de score simple pour n'importe quel match, sans feuille de match : « Point pour … » ajoute un point, « Un point de moins pour … » en retire un, plus « Changer de côté », « Set suivant » et « Nouveau match ». Rien n'est enregistré comme match. Pour montrer un match marqué sur une TV, utilise Match › « Afficher sur un tableau » dans l'écran de marque.",
-            "it": "Un tabellone semplice per qualsiasi partita, senza referto: «Punto per …» aggiunge un punto, «Un punto in meno a …» ne toglie uno, più «Cambia campo», «Set successivo» e «Nuova partita». Niente viene salvato come partita. Per mostrare una partita segnata su una TV, usa Partita › «Mostra su un tabellone» nella schermata di segnatura."
+            "en": "On openvolley.app/scoreboard: a simple scoreboard for any game, without a scoresheet: “Point for Home” and “Point for Away” add a point, “One point off” takes one back, “Swap sides”, “Next set” and “New game”. Nothing is saved as a match. To show a scored match on a TV, use Match › “Show on a scoreboard” on the scoring screen.",
+            "de": "Auf openvolley.app/scoreboard: eine einfache Anzeigetafel für jedes Spiel, ohne Matchblatt: «Punkt für …» zählt einen Punkt, «Ein Punkt weniger für …» nimmt einen zurück, dazu «Seiten wechseln», «Nächster Satz» und «Neues Spiel». Nichts wird als Spiel gespeichert. Um ein geschriebenes Spiel auf einem TV zu zeigen, nimm im Schreibbildschirm Spiel › «Auf einer Anzeigetafel zeigen».",
+            "fr": "Sur openvolley.app/scoreboard : un tableau de score simple pour n'importe quel match, sans feuille de match : « Point pour … » ajoute un point, « Un point de moins pour … » en retire un, plus « Changer de côté », « Set suivant » et « Nouveau match ». Rien n'est enregistré comme match. Pour montrer un match marqué sur une TV, utilise Match › « Afficher sur un tableau » dans l'écran de marque.",
+            "it": "Su openvolley.app/scoreboard: un tabellone semplice per qualsiasi partita, senza referto: «Punto per …» aggiunge un punto, «Un punto in meno a …» ne toglie uno, più «Cambia campo», «Set successivo» e «Nuova partita». Niente viene salvato come partita. Per mostrare una partita segnata su una TV, usa Partita › «Mostra su un tabellone» nella schermata di segnatura."
           }
         },
         {
@@ -3320,7 +3320,7 @@
           },
           "answer": {
             "en": "“Start a live screen” shows the score of every court of your event on TVs or a beamer, for any match. Start it on one scorer device and type its “Live screen code” on the other scorer devices (“Join”). Only the score goes online (team names, points, sets). On a smart TV, open its web browser at the address shown.",
-            "de": "„Live-Bildschirm starten“ zeigt den Spielstand aller Felder deines Anlasses auf TVs oder einem Beamer, für jedes Spiel. Starte ihn auf einem Schreibgerät und gib seinen „Live-Bildschirm-Code“ auf den anderen Schreibgeräten ein („Beitreten“). Nur der Spielstand geht online (Teamnamen, Punkte, Sätze). Auf einem Smart-TV öffnest du den Webbrowser mit der angezeigten Adresse.",
+            "de": "«Live-Bildschirm starten» zeigt den Spielstand aller Felder deines Anlasses auf TVs oder einem Beamer, für jedes Spiel. Starte ihn auf einem Schreibgerät und gib seinen «Live-Bildschirm-Code» auf den anderen Schreibgeräten ein («Beitreten»). Nur der Spielstand geht online (Teamnamen, Punkte, Sätze). Auf einem Smart-TV öffnest du den Webbrowser mit der angezeigten Adresse.",
             "fr": "« Lancer un écran en direct » montre le score de chaque terrain de ton événement sur des TV ou un projecteur, pour tout match. Lance-le sur un appareil de marque et saisis son « Code de l’écran en direct » sur les autres (« Rejoindre »). Seul le score va en ligne (noms des équipes, points, sets). Sur une smart TV, ouvre son navigateur à l'adresse affichée.",
             "it": "«Avvia uno schermo live» mostra il punteggio di ogni campo del tuo evento su TV o un proiettore, per qualsiasi partita. Avvialo su un dispositivo di segnatura e inserisci il suo «Codice schermo live» sugli altri («Partecipa»). Va online solo il punteggio (nomi delle squadre, punti, set). Su una smart TV, apri il browser all'indirizzo mostrato."
           }
@@ -3558,13 +3558,13 @@
           "id": "gamePinNotice",
           "question": {
             "en": "What is the game PIN dialog after “Create match”?",
-            "de": "Was ist das Fenster mit der Spiel-PIN nach „Spiel erstellen“?",
+            "de": "Was ist das Fenster mit der Spiel-PIN nach «Spiel erstellen»?",
             "fr": "Qu'est-ce que la fenêtre du PIN du match après « Créer le match » ?",
             "it": "Cos'è la finestra con il PIN della partita dopo «Crea partita»?"
           },
           "answer": {
             "en": "For a new official match the app shows its game PIN. Write it down: you need it to restore the match, to continue it on another device and to reopen it. “Send to my email” mails it to your account's confirmed address; for another address, type it and tap “Open in mail app” (nothing goes through the server then).",
-            "de": "Für ein neues offizielles Spiel zeigt die App seine Spiel-PIN. Schreib sie auf: Du brauchst sie, um das Spiel wiederherzustellen, auf einem anderen Gerät weiterzuschreiben und wieder zu öffnen. „An meine E-Mail senden“ schickt sie an die bestätigte Adresse deines Kontos; für eine andere Adresse gibst du sie ein und tippst auf „In der Mail-App öffnen“ (dann geht nichts über den Server).",
+            "de": "Für ein neues offizielles Spiel zeigt die App seine Spiel-PIN. Schreib sie auf: Du brauchst sie, um das Spiel wiederherzustellen, auf einem anderen Gerät weiterzuschreiben und wieder zu öffnen. «An meine E-Mail senden» schickt sie an die bestätigte Adresse deines Kontos; für eine andere Adresse gibst du sie ein und tippst auf «In der Mail-App öffnen» (dann geht nichts über den Server).",
             "fr": "Pour un nouveau match officiel, l'app montre son PIN de match. Note-le : il te faut pour restaurer le match, le continuer sur un autre appareil et le rouvrir. « Envoyer à mon e-mail » l'envoie à l'adresse confirmée de ton compte ; pour une autre adresse, saisis-la et touche « Ouvrir dans l'app e-mail » (rien ne passe alors par le serveur).",
             "it": "Per una nuova partita ufficiale l'app mostra il suo PIN di partita. Annotalo: ti serve per ripristinare la partita, continuarla su un altro dispositivo e riaprirla. «Invia alla mia email» lo invia all'indirizzo confermato del tuo account; per un altro indirizzo, scrivilo e tocca «Apri nell'app email» (allora non passa niente dal server)."
           }
@@ -3723,7 +3723,7 @@
           },
           "answer": {
             "en": "“Online” is on, but nothing answers: no network, or the server cannot be reached. The changes wait on this device (the status beside it says “Offline (n waiting)”) and are sent once the connection is back; the switch turns green again by itself. Switched off, it is offline mode: the app does not try at all.",
-            "de": "„Online“ ist an, aber nichts antwortet: kein Netz, oder der Server ist nicht erreichbar. Die Änderungen warten auf diesem Gerät (daneben steht „Offline (n ausstehend)“) und werden gesendet, sobald die Verbindung wieder da ist; der Schalter wird von selbst wieder grün. Ausgeschaltet ist es der Offline-Modus: Die App versucht es dann gar nicht.",
+            "de": "«Online» ist an, aber nichts antwortet: kein Netz, oder der Server ist nicht erreichbar. Die Änderungen warten auf diesem Gerät (daneben steht «Offline (n ausstehend)») und werden gesendet, sobald die Verbindung wieder da ist; der Schalter wird von selbst wieder grün. Ausgeschaltet ist es der Offline-Modus: Die App versucht es dann gar nicht.",
             "fr": "« En ligne » est activé, mais rien ne répond : pas de réseau, ou le serveur est injoignable. Les modifications attendent sur cet appareil (à côté s'affiche « Hors ligne (n en attente) ») et partent dès que la connexion revient ; l'interrupteur redevient vert tout seul. Désactivé, c'est le mode hors ligne : l'app n'essaie pas du tout.",
             "it": "«Online» è attivo, ma niente risponde: niente rete, o il server non è raggiungibile. Le modifiche aspettano su questo dispositivo (accanto c'è «Offline (n in attesa)») e partono appena torna la connessione; l'interruttore ridiventa verde da solo. Disattivato è la modalità offline: l'app non ci prova nemmeno."
           }
@@ -4017,7 +4017,7 @@
           },
           "answer": {
             "en": "Options › “Effects and speed”: “Check this device” measures how fast it is (about a second, nothing leaves the device) and recommends lighter settings. You can also switch off “Blur behind dialogs” and “Animations”, turn off “Seconds on the clock”, and turn off “Sharp PDF” for a faster scoresheet preview. Home offers the check once; run it again any time from Options on Home.",
-            "de": "Optionen › „Effekte und Tempo“: „Dieses Gerät testen“ misst, wie schnell es ist (etwa eine Sekunde, nichts verlässt das Gerät), und empfiehlt leichtere Einstellungen. Du kannst auch „Unschärfe hinter Dialogen“ und „Animationen“ ausschalten, „Sekunden auf der Uhr“ ausschalten und „Scharfes PDF“ ausschalten, damit die Matchblatt-Vorschau schneller kommt. Home bietet den Test einmal an; du kannst ihn jederzeit in den Optionen auf Home wiederholen.",
+            "de": "Optionen › «Effekte und Tempo»: «Dieses Gerät testen» misst, wie schnell es ist (etwa eine Sekunde, nichts verlässt das Gerät), und empfiehlt leichtere Einstellungen. Du kannst auch «Unschärfe hinter Dialogen» und «Animationen» ausschalten, «Sekunden auf der Uhr» ausschalten und «Scharfes PDF» ausschalten, damit die Matchblatt-Vorschau schneller kommt. Home bietet den Test einmal an; du kannst ihn jederzeit in den Optionen auf Home wiederholen.",
             "fr": "Options › « Effets et rapidité » : « Tester cet appareil » mesure sa vitesse (environ une seconde, rien ne quitte l'appareil) et recommande des réglages plus légers. Tu peux aussi désactiver « Flou derrière les dialogues » et « Animations », « Secondes sur l'horloge » et « PDF net » pour un aperçu de la feuille plus rapide. L'accueil propose le test une fois ; refais-le quand tu veux depuis les options de l'accueil.",
             "it": "Opzioni › «Effetti e velocità»: «Testa questo dispositivo» misura quanto è veloce (circa un secondo, niente lascia il dispositivo) e consiglia impostazioni più leggere. Puoi anche disattivare «Sfocatura dietro le finestre» e «Animazioni», «Secondi sull'orologio» e «PDF nitido» per un'anteprima del referto più veloce. La pagina iniziale propone il test una volta; ripetilo quando vuoi dalle opzioni della pagina iniziale."
           }
@@ -4032,7 +4032,7 @@
           },
           "answer": {
             "en": "“Download backup now” saves a backup file of this device's matches. “Show activity log” lists what the app did, and “Export diagnostics (.jsonl)” saves it as a file for support. “Check for updates” looks for a new app version. “Clear cache” deletes cached files and reloads the app; your settings stay. “Clear all (includes settings)” also resets your settings: use it only when support asks you to.",
-            "de": "„Backup jetzt herunterladen“ speichert eine Backup-Datei der Spiele dieses Geräts. „Aktivitätsprotokoll anzeigen“ listet, was die App gemacht hat, und „Diagnose exportieren (.jsonl)“ speichert das als Datei für den Support. „Nach Updates suchen“ sucht eine neue App-Version. „Cache leeren“ löscht zwischengespeicherte Dateien und lädt die App neu; deine Einstellungen bleiben. „Alles löschen (inkl. Einstellungen)“ setzt auch deine Einstellungen zurück: nur, wenn der Support dich darum bittet.",
+            "de": "«Backup jetzt herunterladen» speichert eine Backup-Datei der Spiele dieses Geräts. «Aktivitätsprotokoll anzeigen» listet, was die App gemacht hat, und «Diagnose exportieren (.jsonl)» speichert das als Datei für den Support. «Nach Updates suchen» sucht eine neue App-Version. «Cache leeren» löscht zwischengespeicherte Dateien und lädt die App neu; deine Einstellungen bleiben. «Alles löschen (inkl. Einstellungen)» setzt auch deine Einstellungen zurück: nur, wenn der Support dich darum bittet.",
             "fr": "« Télécharger maintenant » enregistre un fichier de sauvegarde des matchs de cet appareil. « Afficher le journal » liste ce que l'app a fait, et « Exporter le diagnostic (.jsonl) » l'enregistre en fichier pour le support. « Vérifier les mises à jour » cherche une nouvelle version. « Effacer le cache » supprime les fichiers en cache et recharge l'app ; tes réglages restent. « Effacer tout (y compris les réglages) » remet aussi tes réglages à zéro : seulement si le support te le demande.",
             "it": "«Scarica backup ora» salva un file di backup delle partite di questo dispositivo. «Mostra il registro» elenca cosa ha fatto l'app, ed «Esporta la diagnostica (.jsonl)» lo salva come file per il supporto. «Verifica degli aggiornamenti» cerca una nuova versione. «Cancella cache» elimina i file in cache e ricarica l'app; le tue impostazioni restano. «Cancella tutto (include le impostazioni)» azzera anche le impostazioni: solo se te lo chiede il supporto."
           }
