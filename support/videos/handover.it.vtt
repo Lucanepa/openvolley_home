@@ -1,7 +1,7 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:01.953
+00:00:00.000 --> 00:00:01.953
 Il dispositivo del segnapunti (a sinistra) si guasta? Continua su un altro (a destra).
 
 2
@@ -9,25 +9,25 @@ Il dispositivo del segnapunti (a sinistra) si guasta? Continua su un altro (a de
 Servono il PIN della partita ("Partita" → "Mostra PIN") e il suo numero (in alto).
 
 3
-00:00:10.601 --> 00:00:16.897
+00:00:10.644 --> 00:00:17.021
 Sull'altro dispositivo: "Ripristina partita", poi numero e PIN della partita.
 
 4
-00:00:16.947 --> 00:00:23.947
+00:00:17.071 --> 00:00:24.071
 "Cerca backup cloud", scegli la partita, controlla, "Conferma ripristino".
 
 5
-00:00:25.900 --> 00:00:31.343
+00:00:26.038 --> 00:00:31.496
 Ora referta il dispositivo di destra. Quello di sinistra viene avvisato: "Tenuta su un altro dispositivo".
 
 6
-00:00:31.393 --> 00:00:33.742
+00:00:31.546 --> 00:00:33.896
 Per refertare di nuovo sul primo dispositivo: "Riprendi la partita qui".
 
 7
-00:00:33.792 --> 00:00:39.043
+00:00:33.946 --> 00:00:39.214
 Prima carica il punteggio dal server. Confronta, poi "Sì, riprendi la partita qui".
 
 8
-00:00:39.093 --> 00:00:46.093
+00:00:39.264 --> 00:00:46.264
 Il dispositivo di sinistra referta di nuovo; quello di destra si ferma alla prossima azione.

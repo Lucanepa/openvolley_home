@@ -1,61 +1,69 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.372
+00:00:00.000 --> 00:00:02.357
 Rosters ready? Tap "Coin toss".
 
 2
-00:00:02.422 --> 00:00:05.020
+00:00:02.407 --> 00:00:04.971
 Put each team on its side: "Switch sides".
 
 3
-00:00:05.070 --> 00:00:09.640
+00:00:05.021 --> 00:00:09.657
 The ball marks the first serve: "Switch serve" moves it.
 
 4
-00:00:09.690 --> 00:00:15.244
+00:00:09.707 --> 00:00:15.262
 Coach and captain of each team sign: "Sign A" → "Coach".
 
 5
-00:00:15.294 --> 00:00:18.588
+00:00:15.312 --> 00:00:18.622
 Sign, then "Save".
 
 6
-00:00:18.638 --> 00:00:24.172
+00:00:18.672 --> 00:00:24.239
 Then the captain.
 
 7
-00:00:24.222 --> 00:00:29.158
+00:00:24.289 --> 00:00:28.148
 Then "Confirm coin toss result". Missing signatures can follow during the warm-up.
 
 8
-00:00:29.208 --> 00:00:31.263
-The starting line-ups: tap "Line-up A".
+00:00:28.198 --> 00:00:31.468
+"Is the coin toss right?" Teams, sides and the first serve, as seen from the scorer's table.
 
 9
-00:00:31.313 --> 00:00:38.313
-Tap the players in order, position I (the server) first, then "Confirm".
+00:00:31.518 --> 00:00:38.073
+Right? "Confirm". Wrong? "Cancel" and fix it.
 
 10
-00:00:41.117 --> 00:00:44.702
-The captain is not on court: tap the "Game captain".
+00:00:38.123 --> 00:00:40.175
+The starting line-ups: tap "Line-up A".
 
 11
-00:00:44.752 --> 00:00:51.752
-The same for team B.
+00:00:40.225 --> 00:00:47.225
+Tap the players in order, position I (the server) first, then "Confirm".
 
 12
-00:00:54.730 --> 00:00:56.481
-Tap "Start set".
+00:00:49.981 --> 00:00:53.598
+The captain is not on court: tap the "Game captain".
 
 13
-00:00:56.531 --> 00:01:00.098
-A reminder: put the libero in if the team has one.
+00:00:53.648 --> 00:01:00.648
+The same for team B.
 
 14
-00:01:00.148 --> 00:01:03.217
-Confirm the start time of the set.
+00:01:03.662 --> 00:01:05.394
+Tap "Start set".
 
 15
-00:01:03.267 --> 00:01:06.352
+00:01:05.444 --> 00:01:09.011
+A reminder: put the libero in if the team has one.
+
+16
+00:01:09.061 --> 00:01:12.131
+Confirm the start time of the set.
+
+17
+00:01:12.181 --> 00:01:15.263
 Set 1 is running.

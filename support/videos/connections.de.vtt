@@ -1,33 +1,37 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:05.058
+00:00:00.001 --> 00:00:05.019
 Der Schreiber (links) lässt das Tablet des Schiedsrichters (rechts) zu: "Menü" → "Tablets verbinden".
 
 2
-00:00:05.108 --> 00:00:07.683
+00:00:05.069 --> 00:00:07.646
 1 "Wie die Tablets verbinden": "Internet" geht überall, wo die Tablets online sind.
 
 3
-00:00:07.733 --> 00:00:10.486
+00:00:07.696 --> 00:00:10.449
 Kein Internet in der Halle? "WLAN der Halle" oder "WLAN von diesem Computer" brauchen die Desktop-App.
 
 4
-00:00:10.536 --> 00:00:14.444
+00:00:10.499 --> 00:00:14.291
 2 "Welches Tablet": Schalte "Schiedsrichter" ein.
 
 5
-00:00:14.494 --> 00:00:16.878
+00:00:14.341 --> 00:00:16.729
 3 "Scannen, dann PIN eingeben": QR-Code und PIN für das Tablet.
 
 6
-00:00:16.928 --> 00:00:23.219
+00:00:16.779 --> 00:00:23.103
 Das Tablet öffnet die Schiedsrichter-Seite: PIN eingeben, dann "Eingeben".
 
 7
-00:00:23.269 --> 00:00:27.927
+00:00:23.153 --> 00:00:27.676
 Verbunden: Das Tablet zeigt das Feld. Dann "Fertig".
 
 8
-00:00:27.977 --> 00:00:34.977
+00:00:27.726 --> 00:00:31.431
 Jeder Spielzug erscheint sofort auf dem Schiedsrichter-Tablet.
+
+9
+00:00:31.481 --> 00:00:36.703
+Spielstand, Aufschlag und Rotation folgen auf dem Tablet.
