@@ -1,31 +1,31 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:04.840
+00:00:00.001 --> 00:00:04.839
 Une erreur ? "Match" → "Corrections".
 
 2
-00:00:04.890 --> 00:00:09.043
+00:00:04.889 --> 00:00:09.041
 Le "Tableau de correction" montre le match comme le tableau de score. Rien n'est enregistré avant "Enregistrer".
 
 3
-00:00:09.093 --> 00:00:12.567
+00:00:09.091 --> 00:00:12.570
 "Le dernier point a été donné à la mauvaise équipe" : le point passe à l'autre équipe.
 
 4
-00:00:12.617 --> 00:00:16.355
+00:00:12.620 --> 00:00:16.333
 Un échange n'a pas été saisi : "+" à côté du score de l'équipe ("−" en retire un).
 
 5
-00:00:16.405 --> 00:00:22.390
+00:00:16.383 --> 00:00:22.372
 Formation, temps-morts et remplacements : touche-les sur le tableau. Sanctions, libéro, remarques, tirage au sort et numéros : les boutons en dessous.
 
 6
-00:00:22.440 --> 00:00:25.806
+00:00:22.422 --> 00:00:25.787
 Les modifications sont listées en bas. "Défaire" annule la dernière.
 
 7
-00:00:25.856 --> 00:00:32.727
+00:00:25.837 --> 00:00:32.727
 "Enregistrer" : vérifie les modifications, puis enregistre-les. L'arbitre les voit dans le journal des corrections.
 
 8
@@ -33,9 +33,9 @@ Les modifications sont listées en bas. "Défaire" annule la dernière.
 Un set fermé trop tôt ? Sur le tableau, choisis le set, puis "Rouvrir le set". Les sets suivants sont supprimés.
 
 9
-00:00:44.120 --> 00:00:46.688
+00:00:44.051 --> 00:00:46.620
 Le set 1 est rouvert à 25-20 : "Changement de décision" corrige son dernier point.
 
 10
-00:00:46.738 --> 00:00:49.107
+00:00:46.670 --> 00:00:49.037
 Ou "Confirmer" le termine à nouveau.

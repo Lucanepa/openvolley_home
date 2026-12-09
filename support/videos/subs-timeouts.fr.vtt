@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:03.226
+00:00:00.000 --> 00:00:03.224
 Temps-mort : appuie sur la case "TM" de l'équipe.
 
 2
-00:00:03.276 --> 00:00:07.562
+00:00:03.274 --> 00:00:07.323
 "Confirmer" lance les 30 secondes.
 
 3
-00:00:07.612 --> 00:00:09.852
+00:00:07.373 --> 00:00:09.597
 "Arrêter le temps-mort" l'arrête plus tôt.
 
 4
-00:00:09.902 --> 00:00:12.140
+00:00:09.647 --> 00:00:11.907
 Remplacement : appuie sur la case "Remplacement" de l'équipe.
 
 5
-00:00:12.190 --> 00:00:16.565
+00:00:11.957 --> 00:00:16.344
 D'abord le joueur qui entre (banc), puis celui qui sort (terrain).
 
 6
-00:00:16.615 --> 00:00:19.341
+00:00:16.394 --> 00:00:19.117
 Vérifie la paire, puis "Confirmer".
 
 7
-00:00:19.391 --> 00:00:22.607
+00:00:19.167 --> 00:00:22.386
 Le numéro 9 est sur le terrain, la case "Remplacement" indique 1.
 
 8
-00:00:22.657 --> 00:00:26.394
+00:00:22.436 --> 00:00:26.174
 Échange suivant : B le gagne, A est en réception.
 
 9
-00:00:26.444 --> 00:00:32.561
+00:00:26.224 --> 00:00:32.356
 Libéro : appuie sur un joueur de la ligne arrière, puis "Libéro" et le libéro.
 
 10
-00:00:32.611 --> 00:00:34.971
+00:00:32.406 --> 00:00:34.773
 Le libéro est sur le terrain, sans remplacement.
 
 11
-00:00:35.021 --> 00:00:37.574
+00:00:34.823 --> 00:00:37.375
 À la rotation vers l'avant, le libéro sort automatiquement.

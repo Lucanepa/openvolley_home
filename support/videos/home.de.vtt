@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:04.969
+00:00:00.000 --> 00:00:04.882
 Die App wählt "Schweiz" oder "Global" nach deinem Standort. Kann sie es nicht erkennen, fragt sie.
 
 2
-00:00:05.019 --> 00:00:06.778
+00:00:04.932 --> 00:00:06.692
 Jedes Spiel beginnt auf der Startseite.
 
 3
-00:00:06.828 --> 00:00:09.997
+00:00:06.742 --> 00:00:09.907
 "SV-Spiel": das heutige Heimspiel deines Vereins, oder du gibst das Spiel selbst ein. Auf dem Server gespeichert.
 
 4
-00:00:10.047 --> 00:00:16.414
+00:00:09.957 --> 00:00:16.325
 "Für offline vorbereiten" speichert vor einem Spieltag, solange du online bist, die App, die heutigen Spiele und die Kader auf dem Gerät.
 
 5
-00:00:16.464 --> 00:00:19.130
+00:00:16.375 --> 00:00:19.040
 "Testspiel": Üben mit Beispielteams. Nie auf dem Server gespeichert.
 
 6
-00:00:19.180 --> 00:00:21.846
+00:00:19.090 --> 00:00:21.757
 "Einfaches Spiel": Inoffiziell · ohne Kader und Unterschriften.
 
 7
-00:00:21.896 --> 00:00:25.002
+00:00:21.807 --> 00:00:24.914
 Hier: "Testspiel".
 
 8
-00:00:25.052 --> 00:00:28.457
+00:00:24.964 --> 00:00:28.383
 "Menü" → "Startseite" führt zurück. Das Spiel bleibt auf dem Gerät.
 
 9
-00:00:28.507 --> 00:00:31.080
+00:00:28.433 --> 00:00:31.008
 "Spiel fortsetzen" öffnet es wieder.
 
 10
-00:00:31.130 --> 00:00:36.300
+00:00:31.058 --> 00:00:36.227
 "Spiel löschen" darunter entfernt es von diesem Gerät.
 
 11
-00:00:36.350 --> 00:00:39.124
+00:00:36.277 --> 00:00:39.051
 Ein offizielles Spiel: Teams, Spielstand, zuletzt gespeichert und sein Status.
 
 12
-00:00:39.174 --> 00:00:41.940
+00:00:39.101 --> 00:00:41.866
 "Wird hier geführt": Der Server weiss, dass dieses Gerät das Spiel führt.
 
 13
-00:00:41.990 --> 00:00:48.990
+00:00:41.916 --> 00:00:48.916
 Keine Verbindung? Die Punkte werden auf diesem Gerät weiter erfasst.
 
 14
-00:00:51.508 --> 00:00:54.353
+00:00:51.454 --> 00:00:54.313
 "Nicht gesendete Änderungen": noch nicht auf dem Server. Sie gehen weg, sobald das Gerät online ist.
 
 15
-00:00:54.403 --> 00:00:56.357
+00:00:54.363 --> 00:00:56.318
 Wieder online: gesendet.
 
 16
-00:00:56.407 --> 00:00:59.075
+00:00:56.368 --> 00:00:59.032
 Mit der "Spiel-PIN" kann ein anderes Gerät dieses Spiel fortsetzen.
 
 17
-00:00:59.125 --> 00:01:05.079
+00:00:59.082 --> 00:01:05.036
 "Spiel wiederherstellen" lädt ein Spiel vom Server oder aus einer Backup-Datei.
