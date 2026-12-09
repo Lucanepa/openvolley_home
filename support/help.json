@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:20:02.045Z",
-  "appVersion": "26.12.3",
+  "generatedAt": "2026-12-09T21:49:21.537Z",
+  "appVersion": "26.12.4",
   "languages": [
     "en",
     "de",
@@ -27,7 +27,7 @@
           "fr": "Accueil",
           "it": "Home"
         },
-        "durationSec": 59.9,
+        "durationSec": 65.1,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/home.mp4",
@@ -181,10 +181,10 @@
             "it": "Come cambio la lingua o le impostazioni?"
           },
           "answer": {
-            "en": "The language is in the menu (☰) of the header. The other settings are in “Options”: on Home, in Match setup, or on the scoring screen under Match › Options. There you find “Tool” (Swiss or Global, on Home), “Theme” (“Light”, “Dark” for a dim hall, “E-ink” in black and white for bright light), “Show tap hints” (the small finger on the buttons you can tap now) and “Set 2-3 interval duration” (the break between sets 2 and 3; when it is extended to 10 minutes, switch on “10-minute interval after set 2” in Match info instead).",
-            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in «Optionen»: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du «Werkzeug» (Swiss oder Global, auf Home), «Farbschema» («Hell», «Dunkel» für eine dunkle Halle, «E-Ink» schwarz-weiss für helles Licht), «Tipp-Hinweise anzeigen» (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und «Pause zwischen Satz 2-3» (die Pause zwischen Satz 2 und 3; wird sie auf 10 Minuten verlängert, schalte stattdessen «10-Minuten-Pause nach Satz 2» in den Spielinfos ein).",
-            "fr": "La langue est dans le menu (☰) de l'en-tête. Les autres réglages sont dans « Options » : sur l'accueil, dans la préparation du match ou dans l'écran de marque sous Match › Options. Tu y trouves « Outil » (Swiss ou Global, sur l'accueil), « Thème » (« Clair », « Sombre » pour une salle sombre, « E-ink » en noir et blanc pour une lumière vive), « Afficher le doigt sur les boutons » (le petit doigt sur les boutons que tu peux toucher maintenant) et « Pause entre les sets » (la pause entre les sets 2 et 3 ; si elle est prolongée à 10 minutes, active plutôt « Pause de 10 minutes après le set 2 » dans les infos du match).",
-            "it": "La lingua è nel menu (☰) dell'intestazione. Le altre impostazioni sono in «Opzioni»: nella pagina iniziale, nell'impostazione partita o nella schermata di segnatura sotto Partita › Opzioni. Lì trovi «Strumento» (Swiss o Global, nella pagina iniziale), «Tema» («Chiaro», «Scuro» per una palestra buia, «E-ink» in bianco e nero per la luce forte), «Mostra il dito sui pulsanti» (il piccolo dito sui pulsanti che puoi toccare adesso) e «Durata pausa set 2-3» (la pausa tra il set 2 e il 3; se viene prolungata a 10 minuti, attiva invece «Intervallo di 10 minuti dopo il set 2» nelle info della partita)."
+            "en": "The language is in the menu (☰) of the header. The other settings are in “Options”: on Home, in Match setup, or on the scoring screen under Match › Options. There you find “Tool” (Swiss or Global, on Home), “Theme” (“Light”, “Dark” for a dim hall, “E-ink” in black and white for bright light), “Show tap hints” (the small finger on the buttons you can tap now) and “Interval between sets” (the countdown of each break between sets; when the break after set 2 is extended to 10 minutes, switch on “10-minute interval after set 2” in Match info instead).",
+            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in «Optionen»: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du «Werkzeug» (Swiss oder Global, auf Home), «Farbschema» («Hell», «Dunkel» für eine dunkle Halle, «E-Ink» schwarz-weiss für helles Licht), «Tipp-Hinweise anzeigen» (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und «Pause zwischen den Sätzen» (der Countdown jeder Pause zwischen zwei Sätzen; wird die Pause nach Satz 2 auf 10 Minuten verlängert, schalte stattdessen «10-Minuten-Pause nach Satz 2» in den Spielinfos ein).",
+            "fr": "La langue est dans le menu (☰) de l'en-tête. Les autres réglages sont dans « Options » : sur l'accueil, dans la préparation du match ou dans l'écran de marque sous Match › Options. Tu y trouves « Outil » (Swiss ou Global, sur l'accueil), « Thème » (« Clair », « Sombre » pour une salle sombre, « E-ink » en noir et blanc pour une lumière vive), « Afficher le doigt sur les boutons » (le petit doigt sur les boutons que tu peux toucher maintenant) et « Pause entre les sets » (le compte à rebours de chaque pause entre deux sets ; si la pause après le set 2 est prolongée à 10 minutes, active plutôt « Pause de 10 minutes après le set 2 » dans les infos du match).",
+            "it": "La lingua è nel menu (☰) dell'intestazione. Le altre impostazioni sono in «Opzioni»: nella pagina iniziale, nell'impostazione partita o nella schermata di segnatura sotto Partita › Opzioni. Lì trovi «Strumento» (Swiss o Global, nella pagina iniziale), «Tema» («Chiaro», «Scuro» per una palestra buia, «E-ink» in bianco e nero per la luce forte), «Mostra il dito sui pulsanti» (il piccolo dito sui pulsanti che puoi toccare adesso) e «Pausa tra i set» (il conto alla rovescia di ogni pausa tra due set; se la pausa dopo il set 2 viene prolungata a 10 minuti, attiva invece «Intervallo di 10 minuti dopo il set 2» nelle info della partita)."
           }
         },
         {
@@ -251,7 +251,7 @@
           "fr": "Préparer le match",
           "it": "Preparare la partita"
         },
-        "durationSec": 52.1,
+        "durationSec": 65.2,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/setup.mp4",
@@ -720,7 +720,7 @@
           "fr": "Tirage au sort et formations de départ",
           "it": "Sorteggio e formazioni"
         },
-        "durationSec": 67.9,
+        "durationSec": 75.4,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/coin-toss.mp4",
@@ -954,7 +954,7 @@
           "fr": "Marquer les points",
           "it": "Segnare i punti"
         },
-        "durationSec": 49.3,
+        "durationSec": 49.6,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/scoring.mp4",
@@ -1173,7 +1173,7 @@
           "fr": "Remplacements, temps-morts et libéros",
           "it": "Sostituzioni, timeout e libero"
         },
-        "durationSec": 38,
+        "durationSec": 37.4,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/subs-timeouts.mp4",
@@ -1397,7 +1397,7 @@
           "fr": "Sanctions",
           "it": "Sanzioni"
         },
-        "durationSec": 58.3,
+        "durationSec": 58.2,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/sanctions.mp4",
@@ -1571,7 +1571,7 @@
           "fr": "Fin de set, pause et set décisif",
           "it": "Fine set, intervallo e tie-break"
         },
-        "durationSec": 36.3,
+        "durationSec": 35.7,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/set-end.mp4",
@@ -1630,10 +1630,10 @@
             "it": "Come funziona l'intervallo tra i set?"
           },
           "answer": {
-            "en": "The countdown starts when you confirm the set end. It lasts 3 minutes: change it in the options under “Set 2-3 interval duration”. “End set interval” ends it early. The referee tablet shows the same countdown.",
-            "de": "Der Countdown startet, wenn du das Satzende bestätigst. Er dauert 3 Minuten; ändere das in den Optionen unter «Pause zwischen Satz 2-3». «Satzpause beenden» beendet ihn früher. Das Schiedsrichter-Tablet zeigt denselben Countdown.",
+            "en": "The countdown starts when you confirm the set end. It lasts 3 minutes: change it in the options under “Interval between sets”. “End set interval” ends it early. The referee tablet shows the same countdown.",
+            "de": "Der Countdown startet, wenn du das Satzende bestätigst. Er dauert 3 Minuten; ändere das in den Optionen unter «Pause zwischen den Sätzen». «Satzpause beenden» beendet ihn früher. Das Schiedsrichter-Tablet zeigt denselben Countdown.",
             "fr": "Le compte à rebours démarre quand tu confirmes la fin du set. Il dure 3 minutes ; change-le dans les options sous « Pause entre les sets ». « Terminer la pause » l'arrête plus tôt. La tablette de l'arbitre montre le même compte à rebours.",
-            "it": "Il conto alla rovescia parte quando confermi la fine del set. Dura 3 minuti; cambialo nelle opzioni in «Durata pausa set 2-3». «Termina intervallo» lo chiude prima. Il tablet dell'arbitro mostra lo stesso conto alla rovescia."
+            "it": "Il conto alla rovescia parte quando confermi la fine del set. Dura 3 minuti; cambialo nelle opzioni in «Pausa tra i set». «Termina intervallo» lo chiude prima. Il tablet dell'arbitro mostra lo stesso conto alla rovescia."
           }
         },
         {
@@ -1745,7 +1745,7 @@
           "fr": "Fin du match",
           "it": "Fine partita"
         },
-        "durationSec": 58.6,
+        "durationSec": 37.4,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/match-end.mp4",
@@ -1964,7 +1964,7 @@
           "fr": "Corrections",
           "it": "Correzioni"
         },
-        "durationSec": 53.6,
+        "durationSec": 49.1,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/corrections.mp4",
@@ -2218,7 +2218,7 @@
           "fr": "Connecter les tablettes",
           "it": "Collegare i tablet"
         },
-        "durationSec": 36.7,
+        "durationSec": 36.8,
         "width": 1920,
         "height": 672,
         "mp4": "https://openvolley.app/support/videos/connections.mp4",
@@ -2687,7 +2687,7 @@
           "fr": "La tablette de l'arbitre",
           "it": "Il tablet dell'arbitro"
         },
-        "durationSec": 46.2,
+        "durationSec": 47.8,
         "width": 1606,
         "height": 792,
         "mp4": "https://openvolley.app/support/videos/referee.mp4",
@@ -2921,7 +2921,7 @@
           "fr": "La tablette du banc",
           "it": "Il tablet della panchina"
         },
-        "durationSec": 48.7,
+        "durationSec": 48.4,
         "width": 1606,
         "height": 792,
         "mp4": "https://openvolley.app/support/videos/bench.mp4",
@@ -3852,7 +3852,7 @@
           "fr": "Installer et mettre à jour",
           "it": "Installare e aggiornare"
         },
-        "durationSec": 35.2,
+        "durationSec": 35.3,
         "width": 1280,
         "height": 872,
         "mp4": "https://openvolley.app/support/videos/install-updates.mp4",
