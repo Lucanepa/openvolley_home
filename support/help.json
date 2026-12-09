@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T13:29:23.522Z",
-  "appVersion": "26.12.0",
+  "generatedAt": "2026-12-09T00:20:02.045Z",
+  "appVersion": "26.12.3",
   "languages": [
     "en",
     "de",
@@ -839,10 +839,10 @@
             "it": "Come avvio la partita?"
           },
           "answer": {
-            "en": "When the sides and the service are done, tap “Confirm coin toss result”. Signatures still missing can follow on the scoring screen. The app checks the connection and opens the scoring screen.",
-            "de": "Wenn Seiten und Aufschlag stimmen, tippe auf «Auslosung bestätigen». Fehlende Unterschriften können auf dem Erfassungsbildschirm folgen. Die App prüft die Verbindung und öffnet den Erfassungsbildschirm.",
-            "fr": "Quand les côtés et le service sont faits, appuie sur « Confirmer le tirage au sort ». Les signatures manquantes peuvent suivre sur l'écran de saisie. L'app vérifie la connexion et ouvre l'écran de saisie.",
-            "it": "Quando lati e servizio sono a posto, tocca «Conferma il sorteggio». Le firme mancanti possono seguire nella schermata del punteggio. L'app controlla la connessione e apre la schermata del punteggio."
+            "en": "When the sides and the service are done, tap “Confirm coin toss result”, check the teams, their sides and the first serve, and tap “Confirm”. Signatures still missing can follow on the scoring screen. The app checks the connection and opens the scoring screen.",
+            "de": "Wenn Seiten und Aufschlag stimmen, tippe auf «Auslosung bestätigen», prüfe die Teams, ihre Seiten und den ersten Aufschlag und tippe auf «Bestätigen». Fehlende Unterschriften können auf dem Erfassungsbildschirm folgen. Die App prüft die Verbindung und öffnet den Erfassungsbildschirm.",
+            "fr": "Quand les côtés et le service sont faits, appuie sur « Confirmer le tirage au sort », vérifie les équipes, leurs côtés et le premier service, puis appuie sur « Confirmer ». Les signatures manquantes peuvent suivre sur l'écran de saisie. L'app vérifie la connexion et ouvre l'écran de saisie.",
+            "it": "Quando lati e servizio sono a posto, tocca «Conferma il sorteggio», controlla le squadre, i loro lati e il primo servizio e tocca «Conferma». Le firme mancanti possono seguire nella schermata del punteggio. L'app controlla la connessione e apre la schermata del punteggio."
           }
         },
         {
