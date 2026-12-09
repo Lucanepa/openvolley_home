@@ -1,11 +1,11 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.756
+00:00:00.000 --> 00:00:02.757
 Préparation : les informations du match, les deux équipes, puis le tirage au sort.
 
 2
-00:00:02.806 --> 00:00:05.395
+00:00:02.807 --> 00:00:05.395
 Match officiel : "Charger match depuis le calendrier" remplit tout.
 
 3
@@ -13,49 +13,49 @@ Match officiel : "Charger match depuis le calendrier" remplit tout.
 "Modifier" : date, salle, arbitres, marqueur, juges de ligne et format du match.
 
 4
-00:00:14.470 --> 00:00:16.825
+00:00:14.499 --> 00:00:16.856
 "Modifier l'effectif" : joueurs, libéros, capitaine et officiels de banc.
 
 5
-00:00:16.875 --> 00:00:23.875
+00:00:16.906 --> 00:00:23.906
 Nouveau joueur : numéro, nom, numéro de licence (ou date de naissance), puis "Ajouter".
 
 6
-00:00:26.240 --> 00:00:29.655
+00:00:26.303 --> 00:00:29.756
 La colonne libéro indique L1 et L2, "C" désigne le capitaine.
 
 7
-00:00:29.705 --> 00:00:32.694
+00:00:29.806 --> 00:00:32.793
 "Import de l'effectif" : un seul sélecteur, "Distant", "PDF" ou "Photo". Seule la façon choisie s'affiche.
 
 8
-00:00:32.744 --> 00:00:36.943
+00:00:32.843 --> 00:00:37.047
 "PDF" : Le PDF de l'effectif de l'équipe ou l'Einsatzliste, depuis cet appareil.
 
 9
-00:00:36.993 --> 00:00:41.864
+00:00:37.097 --> 00:00:41.929
 "Photo" : d'abord la "Langue de la liste", puis "Prendre une photo" ou "Choisir une image".
 
 10
-00:00:41.914 --> 00:00:46.196
+00:00:41.979 --> 00:00:46.245
 Les joueurs vont directement dans l'effectif, les champs à vérifier sont marqués.
 
 11
-00:00:46.246 --> 00:00:50.677
+00:00:46.295 --> 00:00:50.711
 Les coachs peuvent envoyer leur effectif : "Distant" affiche le Code PIN.
 
 12
-00:00:50.727 --> 00:00:54.008
+00:00:50.761 --> 00:00:54.043
 Sous les joueurs : les officiels de banc.
 
 13
-00:00:54.058 --> 00:00:56.296
+00:00:54.093 --> 00:00:56.328
 "Confirmer" enregistre l'effectif.
 
 14
-00:00:56.346 --> 00:01:00.948
+00:00:56.378 --> 00:01:01.036
 Appuie sur un maillot pour changer la couleur de l'équipe.
 
 15
-00:01:00.998 --> 00:01:04.980
+00:01:01.086 --> 00:01:05.117
 Tout est prêt : "Tirage au sort".

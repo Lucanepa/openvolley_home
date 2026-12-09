@@ -5,21 +5,21 @@ WEBVTT
 The referee tablet (right) follows the scoresheet (left): score, serve, line-ups.
 
 2
-00:00:09.850 --> 00:00:15.304
+00:00:09.851 --> 00:00:15.319
 "1 REF" / "2 REF" turns the court to the referee's side of the net.
 
 3
-00:00:15.354 --> 00:00:22.354
+00:00:15.369 --> 00:00:22.369
 A time-out on the scoresheet: the tablet shows "Recorded by the scorer" with the countdown.
 
 4
-00:00:23.962 --> 00:00:30.962
+00:00:24.316 --> 00:00:31.316
 A substitution in the same break joins the popup (one column per team), and the new player appears on the court.
 
 5
-00:00:36.070 --> 00:00:41.911
+00:00:36.404 --> 00:00:42.249
 "Scoresheet" shows the live scoresheet, read only.
 
 6
-00:00:41.961 --> 00:00:47.461
+00:00:42.299 --> 00:00:47.796
 The tablet's menu: "Keep screen on" so it never turns off.

@@ -1,31 +1,31 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:04.840
+00:00:00.001 --> 00:00:04.839
 Un errore? "Partita" → "Correzioni".
 
 2
-00:00:04.890 --> 00:00:09.043
+00:00:04.889 --> 00:00:09.041
 La "Tabellone delle correzioni" mostra la partita come il tabellone. Nulla viene salvato prima di "Salva".
 
 3
-00:00:09.093 --> 00:00:12.567
+00:00:09.091 --> 00:00:12.570
 "L'ultimo punto è andato alla squadra sbagliata": il punto passa all'altra squadra.
 
 4
-00:00:12.617 --> 00:00:16.355
+00:00:12.620 --> 00:00:16.333
 Uno scambio non è stato inserito: "+" accanto al punteggio della squadra ("−" ne toglie uno).
 
 5
-00:00:16.405 --> 00:00:22.390
+00:00:16.383 --> 00:00:22.372
 Formazione, timeout e sostituzioni: toccali sulla tavola. Sanzioni, libero, osservazioni, sorteggio e numeri: i pulsanti sotto.
 
 6
-00:00:22.440 --> 00:00:25.806
+00:00:22.422 --> 00:00:25.787
 Le modifiche sono elencate in basso. "Annulla ultima" annulla l'ultima.
 
 7
-00:00:25.856 --> 00:00:32.727
+00:00:25.837 --> 00:00:32.727
 "Salva": controlla le modifiche, poi salvale. L'arbitro le vede nel registro delle correzioni.
 
 8
@@ -33,9 +33,9 @@ Le modifiche sono elencate in basso. "Annulla ultima" annulla l'ultima.
 Un set chiuso troppo presto? Sulla tavola scegli il set, poi "Riapri set". I set successivi vengono eliminati.
 
 9
-00:00:44.120 --> 00:00:46.688
+00:00:44.051 --> 00:00:46.620
 Il set 1 è di nuovo aperto sul 25-20: "Cambio decisione" corregge l'ultimo punto.
 
 10
-00:00:46.738 --> 00:00:49.107
+00:00:46.670 --> 00:00:49.037
 Oppure "Conferma" lo chiude di nuovo.

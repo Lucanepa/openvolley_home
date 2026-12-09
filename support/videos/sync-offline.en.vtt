@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.584
+00:00:00.000 --> 00:00:02.563
 Top left: the connection. Green "Connected": everything is on the server.
 
 2
-00:00:02.634 --> 00:00:08.430
+00:00:02.613 --> 00:00:08.360
 Tap it for the details: server, database, cloud sync and what is still waiting.
 
 3
-00:00:08.480 --> 00:00:15.480
+00:00:08.410 --> 00:00:15.410
 The connection drops? Keep scoring. Every change is saved on this device.
 
 4
-00:00:17.104 --> 00:00:22.809
+00:00:16.969 --> 00:00:22.642
 "waiting": changes not on the server yet.
 
 5
-00:00:22.859 --> 00:00:25.416
+00:00:22.692 --> 00:00:25.249
 The connection is back: they are sent by themselves.
 
 6
-00:00:25.466 --> 00:00:31.767
+00:00:25.299 --> 00:00:31.619
 On Home, the match shows its state: "Scoring here".
 
 7
-00:00:31.817 --> 00:00:34.599
+00:00:31.669 --> 00:00:34.448
 "On another device": another device scores this match now.
 
 8
-00:00:34.649 --> 00:00:39.773
+00:00:34.498 --> 00:00:39.608
 "Continue match" opens it read-only, with "Take back scoring here".

@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.584
+00:00:00.000 --> 00:00:02.563
 In alto a sinistra: la connessione. Verde "Connesso": è tutto sul server.
 
 2
-00:00:02.634 --> 00:00:08.430
+00:00:02.613 --> 00:00:08.360
 Toccalo per i dettagli: server, database, sincronizzazione e cosa è ancora in attesa.
 
 3
-00:00:08.480 --> 00:00:15.480
+00:00:08.410 --> 00:00:15.410
 Cade la connessione? Continua a refertare. Ogni modifica viene salvata sul dispositivo.
 
 4
-00:00:17.104 --> 00:00:22.809
+00:00:16.969 --> 00:00:22.642
 "in attesa": modifiche non ancora sul server.
 
 5
-00:00:22.859 --> 00:00:25.416
+00:00:22.692 --> 00:00:25.249
 La connessione torna: vengono inviate da sole.
 
 6
-00:00:25.466 --> 00:00:31.767
+00:00:25.299 --> 00:00:31.619
 Nella home la partita mostra il suo stato: "Refertata qui".
 
 7
-00:00:31.817 --> 00:00:34.599
+00:00:31.669 --> 00:00:34.448
 "Su un altro dispositivo": ora un altro dispositivo referta questa partita.
 
 8
-00:00:34.649 --> 00:00:39.773
+00:00:34.498 --> 00:00:39.608
 "Continua partita" la apre in sola lettura, con "Riprendi la partita qui".

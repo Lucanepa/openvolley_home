@@ -1,11 +1,11 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.756
+00:00:00.000 --> 00:00:02.757
 Spiel einrichten: Spielinfo, beide Teams, dann die Auslosung.
 
 2
-00:00:02.806 --> 00:00:05.395
+00:00:02.807 --> 00:00:05.395
 Offizielles Spiel: "Spiel aus dem Spielplan laden" füllt alles aus.
 
 3
@@ -13,49 +13,49 @@ Offizielles Spiel: "Spiel aus dem Spielplan laden" füllt alles aus.
 "Bearbeiten": Datum, Halle, Schiedsrichter, Schreiber, Linienrichter und Spielmodus.
 
 4
-00:00:14.470 --> 00:00:16.825
+00:00:14.499 --> 00:00:16.856
 "Kader bearbeiten": Spieler, Liberos, Kapitän und Bankoffizielle.
 
 5
-00:00:16.875 --> 00:00:23.875
+00:00:16.906 --> 00:00:23.906
 Neuer Spieler: Nummer, Name, Lizenznummer (oder Geburtsdatum), dann "Hinzufügen".
 
 6
-00:00:26.240 --> 00:00:29.655
+00:00:26.303 --> 00:00:29.756
 In der Libero-Spalte stehen L1 und L2, "C" markiert den Kapitän.
 
 7
-00:00:29.705 --> 00:00:32.694
+00:00:29.806 --> 00:00:32.793
 "Kader-Import": ein Schalter, "Remote", "PDF" oder "Foto". Nur der gewählte Weg wird angezeigt.
 
 8
-00:00:32.744 --> 00:00:36.943
+00:00:32.843 --> 00:00:37.047
 "PDF": Das Kader-PDF des Teams oder die Einsatzliste, von diesem Gerät.
 
 9
-00:00:36.993 --> 00:00:41.864
+00:00:37.097 --> 00:00:41.929
 "Foto": zuerst die "Sprache der Liste", dann "Foto aufnehmen" oder "Bild wählen".
 
 10
-00:00:41.914 --> 00:00:46.196
+00:00:41.979 --> 00:00:46.245
 Die Spieler kommen direkt in den Kader, zu prüfende Felder sind markiert.
 
 11
-00:00:46.246 --> 00:00:50.677
+00:00:46.295 --> 00:00:50.711
 Trainer können ihren Kader selbst senden: "Remote" zeigt die Upload-PIN.
 
 12
-00:00:50.727 --> 00:00:54.008
+00:00:50.761 --> 00:00:54.043
 Unter den Spielern: die Bankoffiziellen.
 
 13
-00:00:54.058 --> 00:00:56.296
+00:00:54.093 --> 00:00:56.328
 "Bestätigen" speichert den Kader.
 
 14
-00:00:56.346 --> 00:01:00.948
+00:00:56.378 --> 00:01:01.036
 Tippe auf ein Trikot, um die Teamfarbe zu ändern.
 
 15
-00:01:00.998 --> 00:01:04.980
+00:01:01.086 --> 00:01:05.117
 Alles bereit: "Auslosung".
