@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:03.334
-The first time, choose "Swiss" or "Global".
+00:00:00.000 --> 00:00:04.969
+The app picks "Swiss" or "Global" from where you are. If it cannot tell, it asks.
 
 2
-00:00:03.384 --> 00:00:05.143
+00:00:05.019 --> 00:00:06.778
 Every match starts on Home.
 
 3
-00:00:05.193 --> 00:00:08.355
+00:00:06.828 --> 00:00:09.997
 "SV match": today's home game of your club, or enter the game yourself. Saved on the server.
 
 4
-00:00:08.405 --> 00:00:11.073
-"Test match": practice with sample teams. Never saved on the server.
+00:00:10.047 --> 00:00:16.414
+"Prepare for offline": before a match day, while online, keeps the app, today's games and rosters on this device.
 
 5
-00:00:11.123 --> 00:00:13.790
-"Easy match": Unofficial · no rosters or signatures.
+00:00:16.464 --> 00:00:19.130
+"Test match": practice with sample teams. Never saved on the server.
 
 6
-00:00:13.840 --> 00:00:16.506
-"Scoreboard": points and sets only, no match.
+00:00:19.180 --> 00:00:21.846
+"Easy match": Unofficial · no rosters or signatures.
 
 7
-00:00:16.556 --> 00:00:19.586
+00:00:21.896 --> 00:00:25.002
 Here: "Test match".
 
 8
-00:00:19.636 --> 00:00:23.029
+00:00:25.052 --> 00:00:28.457
 "Menu" → "Home" goes back. The match stays on this device.
 
 9
-00:00:23.079 --> 00:00:25.637
+00:00:28.507 --> 00:00:31.080
 "Continue match" opens it again.
 
 10
-00:00:25.687 --> 00:00:30.895
+00:00:31.130 --> 00:00:36.300
 "Delete match", under it, removes it from this device.
 
 11
-00:00:30.945 --> 00:00:33.721
+00:00:36.350 --> 00:00:39.124
 An official match: teams, score, last saved and its state.
 
 12
-00:00:33.771 --> 00:00:36.537
+00:00:39.174 --> 00:00:41.940
 "Scoring here": the server knows this device scores it.
 
 13
-00:00:36.587 --> 00:00:43.587
+00:00:41.990 --> 00:00:48.990
 No connection? Scoring goes on, on this device.
 
 14
-00:00:46.169 --> 00:00:49.017
+00:00:51.508 --> 00:00:54.353
 "Unsent changes": not on the server yet. They are sent once online.
 
 15
-00:00:49.067 --> 00:00:51.021
+00:00:54.403 --> 00:00:56.357
 Back online: sent.
 
 16
-00:00:51.071 --> 00:00:53.735
+00:00:56.407 --> 00:00:59.075
 The "Game PIN" lets another device continue this match.
 
 17
-00:00:53.785 --> 00:00:59.705
+00:00:59.125 --> 00:01:05.079
 "Restore match" loads a match from the server or from a backup file.

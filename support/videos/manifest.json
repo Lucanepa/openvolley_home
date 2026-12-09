@@ -7,8 +7,8 @@
       "fr": "Accueil",
       "it": "Home"
     },
-    "durationSec": 59.8,
-    "sizeBytes": 1133091,
+    "durationSec": 65.1,
+    "sizeBytes": 1217278,
     "file": "home.mp4",
     "poster": "home.jpg",
     "tracks": {
@@ -17,8 +17,8 @@
       "fr": "home.fr.vtt",
       "it": "home.it.vtt"
     },
-    "appVersion": "26.11.6",
-    "recordedAt": "2026-11-24T14:32:59.864Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:56:24.158Z"
   },
   {
     "id": "setup",
@@ -28,8 +28,8 @@
       "fr": "Préparer le match",
       "it": "Preparare la partita"
     },
-    "durationSec": 66.6,
-    "sizeBytes": 1528607,
+    "durationSec": 65,
+    "sizeBytes": 1514078,
     "file": "setup.mp4",
     "poster": "setup.jpg",
     "tracks": {
@@ -38,19 +38,19 @@
       "fr": "setup.fr.vtt",
       "it": "setup.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:24:23.092Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:01:52.622Z"
   },
   {
     "id": "coin-toss",
     "title": {
       "en": "Coin toss and line-ups",
       "de": "Auslosung und Aufstellung",
-      "fr": "Tirage au sort et compositions",
+      "fr": "Tirage au sort et formations de départ",
       "it": "Sorteggio e formazioni"
     },
-    "durationSec": 66.4,
-    "sizeBytes": 1674870,
+    "durationSec": 75.3,
+    "sizeBytes": 1808268,
     "file": "coin-toss.mp4",
     "poster": "coin-toss.jpg",
     "tracks": {
@@ -59,8 +59,8 @@
       "fr": "coin-toss.fr.vtt",
       "it": "coin-toss.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T20:53:07.688Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:03:33.753Z"
   },
   {
     "id": "scoring",
@@ -71,7 +71,7 @@
       "it": "Segnare i punti"
     },
     "durationSec": 49.6,
-    "sizeBytes": 1774142,
+    "sizeBytes": 1787987,
     "file": "scoring.mp4",
     "poster": "scoring.jpg",
     "tracks": {
@@ -80,19 +80,19 @@
       "fr": "scoring.fr.vtt",
       "it": "scoring.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T20:54:06.426Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:04:32.993Z"
   },
   {
     "id": "subs-timeouts",
     "title": {
       "en": "Substitutions, time-outs and liberos",
-      "de": "Wechsel, Auszeiten und Libero",
-      "fr": "Remplacements, temps morts et libéros",
+      "de": "Auswechslungen, Auszeiten und Libero",
+      "fr": "Remplacements, temps-morts et libéros",
       "it": "Sostituzioni, timeout e libero"
     },
-    "durationSec": 37.3,
-    "sizeBytes": 1281840,
+    "durationSec": 37.6,
+    "sizeBytes": 1284689,
     "file": "subs-timeouts.mp4",
     "poster": "subs-timeouts.jpg",
     "tracks": {
@@ -101,8 +101,8 @@
       "fr": "subs-timeouts.fr.vtt",
       "it": "subs-timeouts.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T20:54:55.094Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:05:22.592Z"
   },
   {
     "id": "sanctions",
@@ -130,7 +130,7 @@
     "title": {
       "en": "Set end, interval and tie-break",
       "de": "Satzende, Satzpause und Entscheidungssatz",
-      "fr": "Fin de set, pause et tie-break",
+      "fr": "Fin de set, pause et set décisif",
       "it": "Fine set, intervallo e tie-break"
     },
     "durationSec": 38.1,
@@ -196,8 +196,8 @@
       "fr": "Connecter les tablettes",
       "it": "Collegare i tablet"
     },
-    "durationSec": 37,
-    "sizeBytes": 1253151,
+    "durationSec": 36.8,
+    "sizeBytes": 1300787,
     "file": "connections.mp4",
     "poster": "connections.jpg",
     "tracks": {
@@ -206,8 +206,8 @@
       "fr": "connections.fr.vtt",
       "it": "connections.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:07:09.519Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:43:10.145Z"
   },
   {
     "id": "referee",
@@ -217,8 +217,8 @@
       "fr": "La tablette de l'arbitre",
       "it": "Il tablet dell'arbitro"
     },
-    "durationSec": 46.3,
-    "sizeBytes": 2315753,
+    "durationSec": 47.5,
+    "sizeBytes": 2358622,
     "file": "referee.mp4",
     "poster": "referee.jpg",
     "tracks": {
@@ -227,8 +227,8 @@
       "fr": "referee.fr.vtt",
       "it": "referee.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:08:30.976Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:44:32.931Z"
   },
   {
     "id": "bench",
@@ -238,8 +238,8 @@
       "fr": "La tablette du banc",
       "it": "Il tablet della panchina"
     },
-    "durationSec": 48.6,
-    "sizeBytes": 2156851,
+    "durationSec": 48.7,
+    "sizeBytes": 2168088,
     "file": "bench.mp4",
     "poster": "bench.jpg",
     "tracks": {
@@ -248,8 +248,8 @@
       "fr": "bench.fr.vtt",
       "it": "bench.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:09:54.112Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:22:35.539Z"
   },
   {
     "id": "livescore",
@@ -259,8 +259,8 @@
       "fr": "Livescore et tableau d'affichage",
       "it": "Livescore e tabellone"
     },
-    "durationSec": 33.2,
-    "sizeBytes": 1002008,
+    "durationSec": 33.1,
+    "sizeBytes": 1005533,
     "file": "livescore.mp4",
     "poster": "livescore.jpg",
     "tracks": {
@@ -269,8 +269,8 @@
       "fr": "livescore.fr.vtt",
       "it": "livescore.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:11:02.469Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:23:44.383Z"
   },
   {
     "id": "handover",
@@ -280,8 +280,8 @@
       "fr": "Continuer sur un autre appareil",
       "it": "Continuare su un altro dispositivo"
     },
-    "durationSec": 61.5,
-    "sizeBytes": 2148696,
+    "durationSec": 61.7,
+    "sizeBytes": 2197654,
     "file": "handover.mp4",
     "poster": "handover.jpg",
     "tracks": {
@@ -290,8 +290,8 @@
       "fr": "handover.fr.vtt",
       "it": "handover.it.vtt"
     },
-    "appVersion": "26.11.6",
-    "recordedAt": "2026-11-24T14:29:15.276Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:25:40.803Z"
   },
   {
     "id": "sync-offline",
@@ -302,7 +302,7 @@
       "it": "Online, offline e sincronizzazione"
     },
     "durationSec": 39.8,
-    "sizeBytes": 1206840,
+    "sizeBytes": 1227646,
     "file": "sync-offline.mp4",
     "poster": "sync-offline.jpg",
     "tracks": {
@@ -311,8 +311,8 @@
       "fr": "sync-offline.fr.vtt",
       "it": "sync-offline.it.vtt"
     },
-    "appVersion": "26.11.6",
-    "recordedAt": "2026-11-24T14:30:43.461Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:27:09.599Z"
   },
   {
     "id": "install-updates",
@@ -323,7 +323,7 @@
       "it": "Installare e aggiornare"
     },
     "durationSec": 35.3,
-    "sizeBytes": 748030,
+    "sizeBytes": 790971,
     "file": "install-updates.mp4",
     "poster": "install-updates.jpg",
     "tracks": {
@@ -332,8 +332,8 @@
       "fr": "install-updates.fr.vtt",
       "it": "install-updates.it.vtt"
     },
-    "appVersion": "26.11.6",
-    "recordedAt": "2026-11-24T12:30:51.431Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T01:27:48.609Z"
   },
   {
     "id": "first-match",
@@ -343,8 +343,8 @@
       "fr": "Ton premier match",
       "it": "La tua prima partita"
     },
-    "durationSec": 472.8,
-    "sizeBytes": 10813579,
+    "durationSec": 479.5,
+    "sizeBytes": 10681872,
     "file": "first-match.mp4",
     "poster": "first-match.jpg",
     "tracks": {
@@ -359,7 +359,7 @@
       "fr": "first-match.chapters.fr.vtt",
       "it": "first-match.chapters.it.vtt"
     },
-    "appVersion": "26.11.9",
-    "recordedAt": "2026-11-27T21:20:44.123Z"
+    "appVersion": "26.12.3",
+    "recordedAt": "2026-12-09T02:05:40.269Z"
   }
 ]

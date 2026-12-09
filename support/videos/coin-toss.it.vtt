@@ -1,61 +1,69 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.372
+00:00:00.000 --> 00:00:02.357
 Rose pronte? Tocca "Sorteggio".
 
 2
-00:00:02.422 --> 00:00:05.020
+00:00:02.407 --> 00:00:04.971
 Ogni squadra dal suo lato: "Inverti squadre".
 
 3
-00:00:05.070 --> 00:00:09.640
+00:00:05.021 --> 00:00:09.657
 Il pallone indica il primo servizio: "Inverti servizio" lo sposta.
 
 4
-00:00:09.690 --> 00:00:15.244
+00:00:09.707 --> 00:00:15.262
 Coach e capitano di ogni squadra firmano: "Firma A" → "Coach".
 
 5
-00:00:15.294 --> 00:00:18.588
+00:00:15.312 --> 00:00:18.622
 Firmare, poi "Salva".
 
 6
-00:00:18.638 --> 00:00:24.172
+00:00:18.672 --> 00:00:24.239
 Poi il capitano.
 
 7
-00:00:24.222 --> 00:00:29.158
+00:00:24.289 --> 00:00:28.148
 Poi "Conferma il sorteggio". Le firme mancanti possono arrivare durante il riscaldamento.
 
 8
-00:00:29.208 --> 00:00:31.263
-Le formazioni iniziali: tocca "Formazione A".
+00:00:28.198 --> 00:00:31.468
+"Il sorteggio è corretto?" Squadre, lati e primo servizio, visti dal tavolo del segnapunti.
 
 9
-00:00:31.313 --> 00:00:38.313
-Tocca i giocatori in ordine, prima la posizione I (chi serve), poi "Conferma".
+00:00:31.518 --> 00:00:38.073
+È giusto? "Conferma". Sbagliato? "Annulla" e correggi.
 
 10
-00:00:41.117 --> 00:00:44.702
-Il capitano non è in campo: tocca il "Capitano in gioco".
+00:00:38.123 --> 00:00:40.175
+Le formazioni iniziali: tocca "Formazione A".
 
 11
-00:00:44.752 --> 00:00:51.752
-Lo stesso per la squadra B.
+00:00:40.225 --> 00:00:47.225
+Tocca i giocatori in ordine, prima la posizione I (chi serve), poi "Conferma".
 
 12
-00:00:54.730 --> 00:00:56.481
-Tocca "Inizia set".
+00:00:49.981 --> 00:00:53.598
+Il capitano non è in campo: tocca il "Capitano in gioco".
 
 13
-00:00:56.531 --> 00:01:00.098
-Un promemoria: far entrare il libero se la squadra ne ha uno.
+00:00:53.648 --> 00:01:00.648
+Lo stesso per la squadra B.
 
 14
-00:01:00.148 --> 00:01:03.217
-Conferma l'ora d'inizio del set.
+00:01:03.662 --> 00:01:05.394
+Tocca "Inizia set".
 
 15
-00:01:03.267 --> 00:01:06.352
+00:01:05.444 --> 00:01:09.011
+Un promemoria: far entrare il libero se la squadra ne ha uno.
+
+16
+00:01:09.061 --> 00:01:12.131
+Conferma l'ora d'inizio del set.
+
+17
+00:01:12.181 --> 00:01:15.263
 Il set 1 è iniziato.

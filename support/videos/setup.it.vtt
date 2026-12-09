@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:02.807
+00:00:00.000 --> 00:00:02.756
 Preparazione: info partita, le due squadre, poi il sorteggio.
 
 2
-00:00:02.857 --> 00:00:05.477
+00:00:02.806 --> 00:00:05.395
 Partita ufficiale: "Carica partita dal calendario" compila tutto.
 
 3
-00:00:05.527 --> 00:00:12.527
+00:00:05.445 --> 00:00:12.445
 "Modifica": data, palestra, arbitri, segnapunti, giudici di linea e formula.
 
 4
-00:00:14.702 --> 00:00:17.123
+00:00:14.470 --> 00:00:16.825
 "Modifica roster": giocatori, libero, capitano e ufficiali in panchina.
 
 5
-00:00:17.173 --> 00:00:24.173
+00:00:16.875 --> 00:00:23.875
 Nuovo giocatore: numero, nome, numero di licenza (o data di nascita), poi "Aggiungi".
 
 6
-00:00:26.876 --> 00:00:30.346
+00:00:26.240 --> 00:00:29.655
 La colonna libero indica L1 e L2, "C" indica il capitano.
 
 7
-00:00:30.396 --> 00:00:33.383
+00:00:29.705 --> 00:00:32.694
 "Importazione rosa": un solo selettore, "Remoto", "PDF" o "Foto". Si vede solo il modo scelto.
 
 8
-00:00:33.433 --> 00:00:37.633
+00:00:32.744 --> 00:00:36.943
 "PDF": Il PDF della rosa della squadra o l'Einsatzliste, da questo dispositivo.
 
 9
-00:00:37.683 --> 00:00:42.691
+00:00:36.993 --> 00:00:41.864
 "Foto": prima la "Lingua della lista", poi "Scatta una foto" o "Scegli un’immagine".
 
 10
-00:00:42.741 --> 00:00:47.044
+00:00:41.914 --> 00:00:46.196
 I giocatori vanno direttamente nella rosa, i campi da controllare sono segnati.
 
 11
-00:00:47.094 --> 00:00:51.603
+00:00:46.246 --> 00:00:50.677
 Gli allenatori possono inviare la propria rosa: "Remoto" mostra il PIN per upload.
 
 12
-00:00:51.653 --> 00:00:54.979
+00:00:50.727 --> 00:00:54.008
 Sotto i giocatori: gli ufficiali in panchina.
 
 13
-00:00:55.029 --> 00:00:57.327
+00:00:54.058 --> 00:00:56.296
 "Conferma" salva la rosa.
 
 14
-00:00:57.377 --> 00:01:02.259
+00:00:56.346 --> 00:01:00.948
 Tocca una maglia per cambiare il colore della squadra.
 
 15
-00:01:02.309 --> 00:01:06.507
+00:01:00.998 --> 00:01:04.980
 Tutto pronto: "Sorteggio".
