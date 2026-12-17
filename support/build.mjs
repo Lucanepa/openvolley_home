@@ -35,6 +35,7 @@ const LANGS = ['de', 'en', 'fr', 'it'];
 export const ROUTES = { de: '/support', en: '/en/support', fr: '/fr/support', it: '/it/support' };
 const VIDEO_URL = '/support/videos';
 const GUIDE_URL = '/support/guides';
+const DICTATION_URL = 'https://app.openvolley.app/dictate/';
 // The list of the files the app saves for offline use (offlineManifest)
 const OFFLINE_URL = '/support/offline.json';
 const CONTACT_API = 'https://backend.openvolley.app/api/contact';
@@ -167,6 +168,7 @@ const UI = {
       localServer: { title: 'Tablets in der Halle mit der Desktop-App', desc: 'Die Desktop-App als lokaler Server: Tablets im WLAN der Halle oder im WLAN des Laptops verbinden, was ohne Internet passiert und was hilft, wenn etwas nicht geht.' },
       quick: { title: 'Kurzanleitung', desc: 'Das eScoresheet Schritt für Schritt, vom ersten Öffnen bis zum Spielende (OpenVolley 26.11.9).' },
       rollout: { title: 'Roll-out-Info', desc: 'Was das eScoresheet bietet und die nächsten Schritte der Einführung.' },
+      dictation: { title: 'Diktat zum Testspiel', desc: 'Video und Schritte zum Mitschreiben im Testspiel, mit Endresultat und Druckversion.' },
     },
     docLang: { en: 'Englisch', de: 'Deutsch', fr: 'Französisch', it: 'Italienisch' },
     downloadsTitle: 'Apps installieren',
@@ -277,6 +279,7 @@ const UI = {
       localServer: { title: 'Tablets in the hall with the desktop app', desc: 'The desktop app as the local server: connect the tablets on the hall Wi-Fi or the laptop’s own Wi-Fi, what happens without internet, and what helps when something does not work.' },
       quick: { title: 'Quick guide', desc: 'The eScoresheet step by step, from the first open to the match end (OpenVolley 26.11.9).' },
       rollout: { title: 'Roll-out info', desc: 'What the eScoresheet offers and the next steps of the roll-out.' },
+      dictation: { title: 'Test match dictation', desc: 'Video and steps to score along in the test match, with the end result and a printable list.' },
     },
     docLang: { en: 'English', de: 'German', fr: 'French', it: 'Italian' },
     downloadsTitle: 'Install the apps',
@@ -383,6 +386,7 @@ const UI = {
     guides: {
       quick: { title: 'Guide rapide', desc: 'L’eScoresheet pas à pas, de la première ouverture à la fin du match (OpenVolley 26.11.9).' },
       rollout: { title: 'Infos sur le déploiement', desc: 'Ce que propose l’eScoresheet et les prochaines étapes du déploiement.' },
+      dictation: { title: 'Dictée du match test', desc: 'Vidéo et étapes pour scorer en même temps dans le match test, avec le résultat final et une version imprimable.' },
     },
     docLang: { en: 'anglais', de: 'allemand', fr: 'français', it: 'italien' },
     downloadsTitle: 'Installer les applications',
@@ -488,6 +492,7 @@ const UI = {
     guides: {
       quick: { title: 'Guida rapida', desc: 'L’eScoresheet passo per passo, dalla prima apertura alla fine della partita (OpenVolley 26.11.9).' },
       rollout: { title: 'Info sull’introduzione', desc: 'Cosa offre l’eScoresheet e i prossimi passi dell’introduzione.' },
+      dictation: { title: 'Dettato della partita test', desc: 'Video e passaggi per segnare insieme nella partita test, con il risultato finale e una versione stampabile.' },
     },
     docLang: { en: 'inglese', de: 'tedesco', fr: 'francese', it: 'italiano' },
     downloadsTitle: 'Installare le app',
@@ -809,6 +814,17 @@ function guidesHtml(lang, ui) {
               </a>
             </li>`;
   }).join('\n            ');
+  // The test match dictation lives in the app (app.openvolley.app/dictate): video + step list in DE/EN
+  const dictation = `<li>
+              <a class="row" href="${DICTATION_URL}">
+                <span class="row-icon">${icon('list-video')}</span>
+                <span class="row-body">
+                  <span class="row-title">${t(ui.guides.dictation.title, lang)} <span class="row-host">app.openvolley.app</span></span>
+                  <span class="row-desc">${t(ui.guides.dictation.desc, lang)}</span>
+                </span>
+                ${icon('external-link', 'row-go')}
+              </a>
+            </li>`;
   const downloads = DOWNLOADS.map((d) => `<a class="btn btn-ghost btn-sm" href="${d.href}">${icon(d.icon)}${d.label}</a>`).join('\n            ');
   const apps = APPS.map((a) => {
     const app = ui.apps[a.key];
@@ -831,11 +847,12 @@ function guidesHtml(lang, ui) {
           <h2 id="guides-title">${t(ui.guidesTitle, lang)}</h2>
           <p class="section-lead">${t(ui.guidesLead, lang)}</p>
         </div>
-        ${guideRows ? `<div class="card guide-list">
+        <div class="card guide-list">
           <ul class="rows">
             ${guideRows}
+            ${dictation}
           </ul>
-        </div>` : ''}
+        </div>
         <div class="card downloads-card">
           <h3>${t(ui.downloadsTitle, lang)}</h3>
           <p>${prose(ui.downloadsLead, lang).replace('get.openvolley.app', '<a href="https://get.openvolley.app">get.openvolley.app</a>')}</p>
