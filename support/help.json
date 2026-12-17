@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T15:09:29.127Z",
-  "appVersion": "26.12.5",
+  "generatedAt": "2026-12-17T20:27:26.797Z",
+  "appVersion": "26.12.6",
   "languages": [
     "en",
     "de",
@@ -3244,10 +3244,10 @@
             "it": "La mia partita non è nell'elenco?"
           },
           "answer": {
-            "en": "The scorer must be online and signed in, with the match started and synced. Test matches never appear on the online livescore. On the hall network, open the livescore address shown in “Connect tablets”.",
-            "de": "Der Schreiber muss online und angemeldet sein, das Spiel gestartet und synchronisiert. Testspiele erscheinen nie im Online-Livescore. Im Hallennetz öffnest du die Livescore-Adresse aus «Tablets verbinden».",
-            "fr": "Le marqueur doit être en ligne et connecté, avec le match commencé et synchronisé. Les matchs test n'apparaissent jamais dans le livescore en ligne. Sur le réseau de la salle, ouvre l'adresse du livescore indiquée dans « Connecter des tablettes ».",
-            "it": "Il segnapunti deve essere online e aver effettuato l'accesso, con la partita iniziata e sincronizzata. Le partite test non compaiono mai nel livescore online. Sulla rete della palestra, apri l'indirizzo del livescore mostrato in «Collega tablet»."
+            "en": "The scorer must be online, with the match started and synced. Test matches never appear on the online livescore. A league match shows there by itself. A Global or guest match shows only when its scorer turned on “Show Global and guest matches on livescore” under Options › Live screen. On the hall network, open the livescore address shown in “Connect tablets”.",
+            "de": "Der Schreiber muss online sein, das Spiel gestartet und synchronisiert. Testspiele erscheinen nie im Online-Livescore. Ligaspiele erscheinen von selbst. Global- und Gastspiele erscheinen nur, wenn der Schreiber unter Optionen › Live-Bildschirm «Global- und Gastspiele auf livescore.openvolley.app zeigen» aktiviert hat. Im Hallennetz öffnest du die Livescore-Adresse aus «Tablets verbinden».",
+            "fr": "Le marqueur doit être en ligne, avec le match commencé et synchronisé. Les matchs test n'apparaissent jamais dans le livescore en ligne. Un match de championnat apparaît tout seul. Un match Global ou invité n'apparaît que si le marqueur a activé « Afficher les matchs Global et invités sur livescore.openvolley.app » dans Options › Écran live. Sur le réseau de la salle, ouvre l'adresse du livescore indiquée dans « Connecter des tablettes ».",
+            "it": "Il segnapunti deve essere online, con la partita iniziata e sincronizzata. Le partite test non compaiono mai nel livescore online. Una partita di campionato compare da sola. Una partita Global o ospite compare solo se il segnapunti ha attivato «Mostra le partite Global e ospiti su livescore.openvolley.app» in Opzioni › Schermo live. Sulla rete della palestra, apri l'indirizzo del livescore mostrato in «Collega tablet»."
           }
         },
         {
