@@ -7,8 +7,8 @@
       "fr": "Accueil",
       "it": "Home"
     },
-    "durationSec": 65.2,
-    "sizeBytes": 1247790,
+    "durationSec": 72.3,
+    "sizeBytes": 1307386,
     "file": "home.mp4",
     "poster": "home.jpg",
     "tracks": {
@@ -18,7 +18,7 @@
       "it": "home.it.vtt"
     },
     "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:13:30.476Z"
+    "recordedAt": "2026-12-18T21:58:27.019Z"
   },
   {
     "id": "setup",
@@ -343,8 +343,8 @@
       "fr": "Ton premier match",
       "it": "La tua prima partita"
     },
-    "durationSec": 486.5,
-    "sizeBytes": 10706775,
+    "durationSec": 484,
+    "sizeBytes": 10739289,
     "file": "first-match.mp4",
     "poster": "first-match.jpg",
     "tracks": {
@@ -360,6 +360,6 @@
       "it": "first-match.chapters.it.vtt"
     },
     "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T20:40:53.895Z"
+    "recordedAt": "2026-12-18T21:55:13.589Z"
   }
 ]

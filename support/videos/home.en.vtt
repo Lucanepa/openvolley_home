@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:04.949
+00:00:00.001 --> 00:00:05.038
 The app picks "Swiss" or "Global" from where you are. If it cannot tell, it asks.
 
 2
-00:00:04.999 --> 00:00:06.757
+00:00:05.088 --> 00:00:06.846
 Every match starts on Home.
 
 3
-00:00:06.807 --> 00:00:09.977
+00:00:06.896 --> 00:00:10.066
 "SV match": today's home game of your club, or enter the game yourself. Saved on the server.
 
 4
-00:00:10.027 --> 00:00:16.393
+00:00:10.116 --> 00:00:16.484
 "Prepare for offline": before a match day, while online, keeps the app, today's games and rosters on this device.
 
 5
-00:00:16.443 --> 00:00:19.114
+00:00:16.534 --> 00:00:19.200
 "Test match": practice with sample teams. Never saved on the server.
 
 6
-00:00:19.164 --> 00:00:21.826
+00:00:19.250 --> 00:00:21.915
 "Easy match": Unofficial · no rosters or signatures.
 
 7
-00:00:21.876 --> 00:00:24.951
+00:00:21.965 --> 00:00:25.062
 Here: "Test match".
 
 8
-00:00:25.001 --> 00:00:28.401
+00:00:25.112 --> 00:00:29.347
 "Menu" → "Home" goes back. The match stays on this device.
 
 9
-00:00:28.451 --> 00:00:31.026
+00:00:29.397 --> 00:00:31.975
 "Continue match" opens it again.
 
 10
-00:00:31.076 --> 00:00:36.262
+00:00:32.025 --> 00:00:39.025
 "Delete match", under it, removes it from this device.
 
 11
-00:00:36.312 --> 00:00:39.099
+00:00:39.949 --> 00:00:42.742
 An official match: teams, score, last saved and its state.
 
 12
-00:00:39.149 --> 00:00:41.918
+00:00:42.792 --> 00:00:45.599
 "Scoring here": the server knows this device scores it.
 
 13
-00:00:41.968 --> 00:00:48.968
+00:00:45.649 --> 00:00:52.649
 No connection? Scoring goes on, on this device.
 
 14
-00:00:51.469 --> 00:00:54.316
+00:00:56.304 --> 00:00:59.394
 "Unsent changes": not on the server yet. They are sent once online.
 
 15
-00:00:54.366 --> 00:00:56.319
+00:00:59.444 --> 00:01:01.400
 Back online: sent.
 
 16
-00:00:56.369 --> 00:00:59.032
+00:01:01.450 --> 00:01:04.221
 The "Game PIN" lets another device continue this match.
 
 17
-00:00:59.082 --> 00:01:05.103
+00:01:04.271 --> 00:01:11.271
 "Restore match" loads a match from the server or from a backup file.
