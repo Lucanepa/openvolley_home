@@ -24,7 +24,7 @@ function fakeDoc({ lang = 'en', mode = 'always', alternates = {} } = {}) {
 }
 
 const ALT = {
-  de: 'https://openvolley.app/support',
+  de: 'https://openvolley.app/de/support',
   en: 'https://openvolley.app/en/support',
   fr: 'https://openvolley.app/fr/support',
   it: 'https://openvolley.app/it/support',
@@ -46,7 +46,7 @@ test('first visit: a German browser goes to the German alternate of an entry pag
   const doc = fakeDoc({ lang: 'en', mode: 'always', alternates: ALT });
   const loc = new URL('https://openvolley.app/');
   const target = redirectTarget({ doc, loc, storage, languages: ['de-CH', 'en'] });
-  assert.equal(target, '/support');
+  assert.equal(target, '/de/support');
   assert.equal(stored(storage), 'de', 'the first visit choice is remembered');
 });
 
@@ -92,14 +92,14 @@ test('?lang with an unknown code is ignored', () => {
   assert.equal(stored(storage), 'en');
 });
 
-test('hash mode (the app help links /support#id): the hash is kept, no hash and no ?lang stays', () => {
-  const storage = fakeStorage();
-  const doc = fakeDoc({ lang: 'de', mode: 'hash', alternates: ALT });
-  assert.equal(redirectTarget({ doc, loc: new URL('https://openvolley.app/support'), storage, languages: ['fr'] }), '');
+test('/support (the entry, a copy of the German page): a plain visit is sent on too, a #hash is kept, a German reader stays', () => {
+  const doc = fakeDoc({ lang: 'de', mode: 'always', alternates: ALT });
+  assert.equal(redirectTarget({ doc, loc: new URL('https://openvolley.app/support'), storage: fakeStorage(), languages: ['fr'] }), '/fr/support');
   assert.equal(
-    redirectTarget({ doc, loc: new URL('https://openvolley.app/support#scoring'), storage, languages: ['fr'] }),
-    '/fr/support#scoring',
+    redirectTarget({ doc, loc: new URL('https://openvolley.app/support#scoring'), storage: fakeStorage(), languages: ['it-CH', 'de'] }),
+    '/it/support#scoring',
   );
+  assert.equal(redirectTarget({ doc, loc: new URL('https://openvolley.app/support#scoring'), storage: fakeStorage(), languages: ['de-CH'] }), '');
 });
 
 test('pages without data-lang-entry never redirect (explicit URLs are kept)', () => {
