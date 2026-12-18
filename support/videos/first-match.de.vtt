@@ -1,401 +1,405 @@
 WEBVTT
 
 1
-00:00:00.770 --> 00:00:08.740
+00:00:00.768 --> 00:00:08.735
 <b>Dein erstes Spiel</b> – Ein geführter Rundgang an einem Testspiel, von der Startseite bis zum Spielende. Nichts zählt, und nichts wird gesendet.
 
 2
-00:00:08.790 --> 00:00:15.429
+00:00:08.785 --> 00:00:15.430
 Auf der Startseite, beim ersten Mal: «Neu hier? Mach den Rundgang». Tippe auf «Rundgang starten».
 
 3
-00:00:15.479 --> 00:00:23.049
-<b>Neues Spiel</b> – Ein offizielles Spiel. Angemeldet heisst der Knopf «SV-Spiel»,
+00:00:15.480 --> 00:00:20.542
+<b>Neues Spiel</b> – Ein offizielles Spiel. «SV-Spiel» lädt ein Spiel aus dem offiziellen Spielplan:
 
 4
-00:00:23.099 --> 00:00:29.362
-und du lädst das Spiel aus dem Spielplan von Swiss Volley; ohne Konto bleibt das Spiel auf diesem Gerät.
+00:00:20.592 --> 00:00:26.546
+angemeldet die Spiele deines Vereins, ohne Konto jedes Spiel, und das Spiel bleibt auf diesem Gerät.
 
 5
-00:00:29.412 --> 00:00:34.428
-<b>Testspiel</b> – Alles funktioniert, nichts zählt. Dieser Rundgang läuft auf einem Testspiel.
+00:00:26.596 --> 00:00:32.228
+«Neues Spiel» (abgemeldet) startet ein leeres.
 
 6
-00:00:34.478 --> 00:00:39.862
-<b>Einfaches Spiel</b> – Nur der Spielstand und die Trikotnummern: keine Kader, keine Unterschriften.
+00:00:32.278 --> 00:00:37.313
+<b>Testspiel</b> – Alles funktioniert, nichts zählt. Dieser Rundgang läuft auf einem Testspiel.
 
 7
-00:00:39.912 --> 00:00:43.064
-<b>Spiel wiederherstellen</b> – Spielnummer + Spiel-PIN:
+00:00:37.363 --> 00:00:42.745
+<b>Einfaches Spiel</b> – Nur der Spielstand und die Trikotnummern: keine Kader, keine Unterschriften.
 
 8
-00:00:43.114 --> 00:00:47.445
-ein Spiel von einem anderen Gerät weiterführen oder eines zurückholen.
+00:00:42.795 --> 00:00:48.162
+<b>Spiel wiederherstellen</b> – Spielnummer + Spiel-PIN (oder der Sicherungscode eines Spiels ohne Konto):
 
 9
-00:00:47.495 --> 00:00:52.306
-<b>Optionen</b> – Farbschema, die Tipp-Hinweise, die Punkteingabe (Spielzüge oder fortlaufend),
+00:00:48.212 --> 00:00:52.194
+ein Spiel von einem anderen Gerät weiterführen oder zurückholen.
 
 10
-00:00:52.356 --> 00:00:55.877
-Effekte und Tempo, die Pause zwischen Satz 2-3.
+00:00:52.244 --> 00:00:57.054
+<b>Optionen</b> – Farbschema, die Tipp-Hinweise, die Punkteingabe (Spielzüge oder fortlaufend),
 
 11
-00:00:55.927 --> 00:01:00.044
-<b>? auf jedem Bildschirm</b> – Die Hilfe zu diesem Bildschirm:
+00:00:57.104 --> 00:01:00.633
+Effekte und Tempo, die Pause zwischen den Sätzen.
 
 12
-00:01:00.094 --> 00:01:04.914
-kurze Videos, Antworten und «Zeig mir». Auch dieser Rundgang startet dort.
+00:01:00.683 --> 00:01:04.801
+<b>? auf jedem Bildschirm</b> – Die Hilfe zu diesem Bildschirm:
 
 13
-00:01:04.964 --> 00:01:07.126
-Kapitel 2 von 8 · Spieleinrichtung
+00:01:04.851 --> 00:01:09.679
+kurze Videos, Antworten und «Zeig mir». Auch dieser Rundgang startet dort.
 
 14
-00:01:07.176 --> 00:01:11.004
-<b>Zurück / eScoresheet / Optionen</b> – Zurück zur Startseite (das Spiel bleibt dort),
+00:01:09.729 --> 00:01:11.885
+Kapitel 2 von 8 · Spieleinrichtung
 
 15
-00:01:11.054 --> 00:01:14.701
-die Vorschau des Matchblatts, die Optionen.
+00:01:11.935 --> 00:01:15.764
+<b>Zurück / eScoresheet / Optionen</b> – Zurück zur Startseite (das Spiel bleibt dort),
 
 16
-00:01:14.751 --> 00:01:20.489
-<b>Spielinfo</b> – «Spiel aus dem Spielplan laden» füllt sie aus dem Spielplan von Swiss Volley;
+00:01:15.814 --> 00:01:19.424
+die Vorschau des Matchblatts, die Optionen.
 
 17
-00:01:20.539 --> 00:01:24.133
-«Bearbeiten» ändert sie von Hand.
+00:01:19.474 --> 00:01:25.189
+<b>Spielinfo</b> – «Spiel aus dem Spielplan laden» füllt sie aus dem Spielplan von Swiss Volley;
 
 18
-00:01:24.183 --> 00:01:27.336
-<b>Die Teams</b> – Jedes Team: sein Name,
+00:01:25.239 --> 00:01:28.850
+«Bearbeiten» ändert sie von Hand.
 
 19
-00:01:27.386 --> 00:01:32.415
-die Trikotfarbe und die Zahl der Spieler, Liberos und Bankoffiziellen.
+00:01:28.900 --> 00:01:32.062
+<b>Die Teams</b> – Jedes Team: sein Name,
 
 20
-00:01:32.465 --> 00:01:35.620
-<b>Auslosung</b> – Leuchtet auf, wenn alles vollständig ist.
+00:01:32.112 --> 00:01:37.150
+die Trikotfarbe und die Zahl der Spieler, Liberos und Bankoffiziellen.
 
 21
-00:01:35.670 --> 00:01:39.182
-Ist der Knopf grau, sagt dir das gelbe «!», was fehlt.
+00:01:37.200 --> 00:01:40.354
+<b>Auslosung</b> – Leuchtet auf, wenn alles vollständig ist.
 
 22
-00:01:39.232 --> 00:01:42.518
-<b>Kader bearbeiten</b> – Öffnet den Kader des Teams. Tippe darauf:
+00:01:40.404 --> 00:01:44.018
+Ist der Knopf grau, sagt dir das gelbe «!», was fehlt.
 
 23
-00:01:42.568 --> 00:01:47.562
-Das nächste Kapitel zeigt alle Wege, den Kader einzugeben.
+00:01:44.068 --> 00:01:47.362
+<b>Kader bearbeiten</b> – Öffnet den Kader des Teams. Tippe darauf:
 
 24
-00:01:47.612 --> 00:01:49.870
-Kapitel 3 von 8 · Kader: alle Wege
+00:01:47.412 --> 00:01:52.510
+Das nächste Kapitel zeigt alle Wege, den Kader einzugeben.
 
 25
-00:01:49.920 --> 00:01:54.397
-<b>Spieler eintippen</b> – Nummer, Nachname, Vorname, Lizenz/Geb., Libero, C, dann Hinzufügen.
+00:01:52.560 --> 00:01:54.766
+Kapitel 3 von 8 · Kader: alle Wege
 
 26
-00:01:54.447 --> 00:01:58.068
-Die Nummer kann warten: Die Auslosung wartet auf sie.
+00:01:54.816 --> 00:01:59.277
+<b>Spieler eintippen</b> – Nummer, Nachname, Vorname, Lizenz/Geb., Libero, C, dann Hinzufügen.
 
 27
-00:01:58.118 --> 00:02:01.276
-<b>PDF hochladen</b> – Kader-Import › «PDF»:
+00:01:59.327 --> 00:02:02.951
+Die Nummer kann warten: Die Auslosung wartet auf sie.
 
 28
-00:02:01.326 --> 00:02:06.050
-das Kader-PDF des Teams oder die Einsatzliste, von diesem Gerät.
+00:02:03.001 --> 00:02:06.162
+<b>PDF hochladen</b> – Kader-Import › «PDF»:
 
 29
-00:02:06.100 --> 00:02:10.691
-<b>Foto der Liste</b> – Ein Foto der ausgedruckten Einsatzliste: zuerst die Sprache der Liste,
+00:02:06.212 --> 00:02:10.949
+das Kader-PDF des Teams oder die Einsatzliste, von diesem Gerät.
 
 30
-00:02:10.741 --> 00:02:15.733
-dann «Foto aufnehmen» oder «Bild wählen», die Ecken setzen, «Liste lesen».
+00:02:10.999 --> 00:02:15.574
+<b>Foto der Liste</b> – Ein Foto der ausgedruckten Einsatzliste: zuerst die Sprache der Liste,
 
 31
-00:02:15.783 --> 00:02:20.591
-Die Spieler kommen direkt in den Kader; die zu prüfenden Felder sind dort markiert,
+00:02:15.624 --> 00:02:20.626
+dann «Foto aufnehmen» oder «Bild wählen», die Ecken setzen, «Liste lesen».
 
 32
-00:02:20.641 --> 00:02:25.799
-und «Import rückgängig» stellt den Kader wieder her. Hier wird nichts fotografiert.
+00:02:20.676 --> 00:02:25.485
+Die Spieler kommen direkt in den Kader; die zu prüfenden Felder sind dort markiert,
 
 33
-00:02:25.849 --> 00:02:30.560
-<b>Remote</b> – Der Trainer lädt den Kader mit deiner Upload-PIN auf
+00:02:25.535 --> 00:02:30.700
+und «Import rückgängig» stellt den Kader wieder her. Hier wird nichts fotografiert.
 
 34
-00:02:30.610 --> 00:02:34.291
-roster.openvolley.app hoch oder schickt ihn aus der Managerseite.
+00:02:30.750 --> 00:02:35.474
+<b>Remote</b> – Der Trainer lädt den Kader mit deiner Upload-PIN auf
 
 35
-00:02:34.341 --> 00:02:40.114
-Tippe unter «Kader-Import» auf «Remote»: Ein Demo-Upload wartet.
+00:02:35.524 --> 00:02:39.205
+roster.openvolley.app hoch oder schickt ihn aus der Managerseite.
 
 36
-00:02:40.164 --> 00:02:45.000
-<b>Kader hochgeladen</b> – Der hochgeladene Kader mit seinen Spielern und Bankoffiziellen.
+00:02:39.255 --> 00:02:44.998
+Tippe unter «Kader-Import» auf «Remote»: Ein Demo-Upload wartet.
 
 37
-00:02:45.050 --> 00:02:53.963
-«Vorschau» zeigt ihn, «Akzeptieren» übernimmt ihn, «Ablehnen» legt ihn beiseite. Tippe auf «Akzeptieren».
+00:02:45.048 --> 00:02:49.886
+<b>Kader hochgeladen</b> – Der hochgeladene Kader mit seinen Spielern und Bankoffiziellen.
 
 38
-00:02:54.013 --> 00:02:57.312
-<b>Gespeichertes Team laden</b> – Angemeldet: ein Team aus deinem Konto,
+00:02:49.936 --> 00:02:58.780
+«Vorschau» zeigt ihn, «Akzeptieren» übernimmt ihn, «Ablehnen» legt ihn beiseite. Tippe auf «Akzeptieren».
 
 39
-00:02:57.362 --> 00:03:02.227
-mit seinen Spielern und ihren Nummern.
+00:02:58.830 --> 00:03:02.122
+<b>Gespeichertes Team laden</b> – Angemeldet: ein Team aus deinem Konto,
 
 40
-00:03:02.277 --> 00:03:08.496
-Hier ein Demo-Team, nichts kommt von einem Server. Tippe auf «Gespeichertes Team laden».
+00:03:02.172 --> 00:03:07.046
+mit seinen Spielern und ihren Nummern.
 
 41
-00:03:08.546 --> 00:03:16.512
-<b>Team wählen</b> – Tippe auf das Demo-Team: Es ersetzt den Kader (die App fragt vorher).
+00:03:07.096 --> 00:03:13.330
+Hier ein Demo-Team, nichts kommt von einem Server. Tippe auf «Gespeichertes Team laden».
 
 42
-00:03:16.562 --> 00:03:20.250
-<b>Aus dem Verein hinzufügen</b> – Angemeldet: die Lizenzlisten deines Vereins.
+00:03:13.380 --> 00:03:21.331
+<b>Team wählen</b> – Tippe auf das Demo-Team: Es ersetzt den Kader (die App fragt vorher).
 
 43
-00:03:20.300 --> 00:03:24.535
-Tippe auf «Aus dem Verein hinzufügen».
+00:03:21.381 --> 00:03:25.070
+<b>Aus dem Verein hinzufügen</b> – Angemeldet: die Lizenzlisten deines Vereins.
 
 44
-00:03:24.585 --> 00:03:27.988
-<b>Die Spieler deines Vereins</b> – Kreuze an, wer spielt, und füge sie hinzu.
+00:03:25.120 --> 00:03:29.353
+Tippe auf «Aus dem Verein hinzufügen».
 
 45
-00:03:28.038 --> 00:03:34.508
-Ein Spieler, den das gespeicherte Team kennt, kommt mit seiner Nummer; die anderen brauchen eine im Feld #.
+00:03:29.403 --> 00:03:32.806
+<b>Die Spieler deines Vereins</b> – Kreuze an, wer spielt, und füge sie hinzu.
 
 46
-00:03:34.558 --> 00:03:41.818
-Das Schild auf einer Zeile zeigt, wer auf den Listen des Vereins steht.
+00:03:32.856 --> 00:03:39.334
+Ein Spieler, den das gespeicherte Team kennt, kommt mit seiner Nummer; die anderen brauchen eine im Feld #.
 
 47
-00:03:41.868 --> 00:03:47.857
-<b>Spieler wählen</b> – Aus den Spielern, die die App für dieses Team kennt,
+00:03:39.384 --> 00:03:46.622
+Das Schild auf einer Zeile zeigt, wer auf den Listen des Vereins steht.
 
 48
-00:03:47.907 --> 00:03:53.703
-kreuzt du an, wer spielt, dann «n Spieler übernehmen». Tippe auf «Spieler wählen».
+00:03:46.672 --> 00:03:52.659
+<b>Spieler wählen</b> – Aus den Spielern, die die App für dieses Team kennt,
 
 49
-00:03:53.753 --> 00:04:00.375
-<b>Die bekannten Spieler</b> – Die Liste der bekannten Spieler: an- und abkreuzen, «Alle».
+00:03:52.709 --> 00:03:58.478
+kreuzt du an, wer spielt, dann «n Spieler übernehmen». Tippe auf «Spieler wählen».
 
 50
-00:04:00.425 --> 00:04:03.575
-<b>TEST Kader laden / Kader löschen</b> – In einem Testspiel:
+00:03:58.528 --> 00:04:05.130
+<b>Die bekannten Spieler</b> – Die Liste der bekannten Spieler: an- und abkreuzen, «Alle».
 
 51
-00:04:03.625 --> 00:04:08.256
-erfundene Spieler, um alles auszuprobieren. Kader löschen leert die Liste.
+00:04:05.180 --> 00:04:08.331
+<b>TEST Kader laden / Kader löschen</b> – In einem Testspiel:
 
 52
-00:04:08.306 --> 00:04:11.461
-<b>Weitere Wege</b> – Im Global-Modus kommen die Kader aus Excel.
+00:04:08.381 --> 00:04:13.028
+erfundene Spieler, um alles auszuprobieren. Kader löschen leert die Liste.
 
 53
-00:04:11.511 --> 00:04:17.424
-Ein wiederhergestelltes Spiel bringt seine Kader mit, und während des Spiels ändert «Kader» sie.
+00:04:13.078 --> 00:04:16.233
+<b>Weitere Wege</b> – Im Global-Modus kommen die Kader aus Excel.
 
 54
-00:04:17.474 --> 00:04:21.270
-<b>Bestätigen</b> – Speichert den Kader und geht zurück zur Spieleinrichtung.
+00:04:16.283 --> 00:04:22.196
+Ein wiederhergestelltes Spiel bringt seine Kader mit, und während des Spiels ändert «Kader» sie.
 
 55
-00:04:21.320 --> 00:04:26.536
-«Zurück» lässt den Kader, wie er war. Tippe auf «Bestätigen».
+00:04:22.246 --> 00:04:26.042
+<b>Bestätigen</b> – Speichert den Kader und geht zurück zur Spieleinrichtung.
 
 56
-00:04:26.586 --> 00:04:28.771
-Kapitel 4 von 8 · Auslosung
+00:04:26.092 --> 00:04:31.304
+«Zurück» lässt den Kader, wie er war. Tippe auf «Bestätigen».
 
 57
-00:04:28.821 --> 00:04:32.891
-<b>Auslosung eintragen</b> – Welches Team A ist (links) und wer zuerst aufschlägt:
+00:04:31.354 --> 00:04:33.552
+Kapitel 4 von 8 · Auslosung
 
 58
-00:04:32.941 --> 00:04:36.783
-«Seiten wechseln» und «Aufschlag wechseln».
+00:04:33.602 --> 00:04:37.672
+<b>Auslosung eintragen</b> – Welches Team A ist (links) und wer zuerst aufschlägt:
 
 59
-00:04:36.833 --> 00:04:39.996
-<b>Kader anzeigen</b> – Letzte Änderungen:
+00:04:37.722 --> 00:04:41.671
+«Seiten wechseln» und «Aufschlag wechseln».
 
 60
-00:04:40.046 --> 00:04:44.182
-einen Spieler oder einen Bankoffiziellen hinzufügen oder löschen.
+00:04:41.721 --> 00:04:44.880
+<b>Kader anzeigen</b> – Letzte Änderungen:
 
 61
-00:04:44.232 --> 00:04:47.871
-<b>Unterschrift A / Unterschrift B</b> – Kapitän und Trainer
+00:04:44.930 --> 00:04:48.951
+einen Spieler oder einen Bankoffiziellen hinzufügen oder löschen.
 
 62
-00:04:47.921 --> 00:04:51.549
-unterschreiben hier oder später während des Einspielens.
+00:04:49.001 --> 00:04:52.640
+<b>Unterschrift A / Unterschrift B</b> – Kapitän und Trainer
 
 63
-00:04:51.599 --> 00:04:57.513
-<b>Auslosung bestätigen</b> – Tippe darauf, prüfe die Teams, ihre Seiten und den ersten Aufschlag und bestätige.
+00:04:52.690 --> 00:04:56.296
+unterschreiben hier oder später während des Einspielens.
 
 64
-00:04:57.563 --> 00:05:06.902
-Danach kommen die Verbindungsprüfungen und der Erfassungsbildschirm.
+00:04:56.346 --> 00:05:02.234
+<b>Auslosung bestätigen</b> – Tippe darauf, prüfe die Teams, ihre Seiten und den ersten Aufschlag und bestätige.
 
 65
-00:05:06.952 --> 00:05:09.412
-Kapitel 5 von 8 · Satz 1
+00:05:02.284 --> 00:05:11.637
+Danach kommen die Verbindungsprüfungen und der Erfassungsbildschirm.
 
 66
-00:05:09.462 --> 00:05:17.240
-<b>Aufstellungen</b> – Gib beide Aufstellungen mit den Knöpfen «Aufstellung A» und «Aufstellung B» ein und wähle den Spielkapitän.
+00:05:11.687 --> 00:05:14.152
+Kapitel 5 von 8 · Satz 1
 
 67
-00:05:17.290 --> 00:05:21.070
-Sonst trägt der Rundgang Demo-Aufstellungen ein.
+00:05:14.202 --> 00:05:21.980
+<b>Aufstellungen</b> – Gib beide Aufstellungen mit den Knöpfen «Aufstellung A» und «Aufstellung B» ein und wähle den Spielkapitän.
 
 68
-00:05:21.120 --> 00:05:24.271
-<b>Satz starten / Spielzug starten</b> – Beim Aufschlagpfiff.
+00:05:22.030 --> 00:05:25.805
+Sonst trägt der Rundgang Demo-Aufstellungen ein.
 
 69
-00:05:24.321 --> 00:05:31.420
-Der erste eines Satzes heisst «Satz starten» und fragt nach der Startzeit des Satzes. Tippe darauf.
+00:05:25.855 --> 00:05:29.005
+<b>Satz starten / Spielzug starten</b> – Beim Aufschlagpfiff.
 
 70
-00:05:31.470 --> 00:05:37.151
-<b>Der Punkt</b> – Tippe auf die Punkt-Schaltfläche des Teams, das den Spielzug gewonnen hat.
+00:05:29.055 --> 00:05:36.188
+Der erste eines Satzes heisst «Satz starten» und fragt nach der Startzeit des Satzes. Tippe darauf.
 
 71
-00:05:37.201 --> 00:05:42.952
-<b>Auszeit / Auswechslung</b> – Tippe auf das Feld, um eines zu erfassen.
+00:05:36.238 --> 00:05:41.923
+<b>Der Punkt</b> – Tippe auf die Punkt-Schaltfläche des Teams, das den Spielzug gewonnen hat.
 
 72
-00:05:43.002 --> 00:05:46.157
-<b>Der Auswechslungsdialog</b> – Wer reinkommt, dann wer rausgeht:
+00:05:41.973 --> 00:05:47.739
+<b>Auszeit / Auswechslung</b> – Tippe auf das Feld, um eines zu erfassen.
 
 73
-00:05:46.207 --> 00:05:51.933
-nur erlaubte Spieler; mehrere auf einmal, dann Bestätigen.
+00:05:47.789 --> 00:05:50.944
+<b>Der Auswechslungsdialog</b> – Wer reinkommt, dann wer rausgeht:
 
 74
-00:05:51.983 --> 00:05:55.418
-<b>Nicht ordnungsgemässe Anträge / Verwarnung wegen Verzögerung</b> – Die Teamsanktionen;
+00:05:50.994 --> 00:05:56.719
+nur erlaubte Spieler; mehrere auf einmal, dann Bestätigen.
 
 75
-00:05:55.468 --> 00:05:59.082
-die nächsten erscheinen auch hier.
+00:05:56.769 --> 00:06:00.205
+<b>Nicht ordnungsgemässe Anträge / Verwarnung wegen Verzögerung</b> – Die Teamsanktionen;
 
 76
-00:05:59.132 --> 00:06:04.649
-<b>Ein Spieler</b> – Tippe auf einen Spieler auf dem Feld: Auswechslung, Libero, Sanktion, Verletzung.
+00:06:00.255 --> 00:06:03.871
+die nächsten erscheinen auch hier.
 
 77
-00:06:04.699 --> 00:06:08.868
-<b>Entscheidungsänderung / Rückgängig</b> – Den Punkt dem anderen Team geben oder den Spielzug
+00:06:03.921 --> 00:06:09.422
+<b>Ein Spieler</b> – Tippe auf einen Spieler auf dem Feld: Auswechslung, Libero, Sanktion, Verletzung.
 
 78
-00:06:08.918 --> 00:06:14.248
-wiederholen (der Spielstand vorher und nachher wird angezeigt) oder rückgängig machen.
+00:06:09.472 --> 00:06:13.641
+<b>Entscheidungsänderung / Rückgängig</b> – Den Punkt dem anderen Team geben oder den Spielzug
 
 79
-00:06:14.298 --> 00:06:17.449
-<b>Spiel</b> – Kader, Verlauf, Satzvorschau, Korrekturen,
+00:06:13.691 --> 00:06:19.017
+wiederholen (der Spielstand vorher und nachher wird angezeigt) oder rückgängig machen.
 
 80
-00:06:17.499 --> 00:06:21.183
-auf einer Anzeigetafel zeigen, Spiel abbrechen…
+00:06:19.067 --> 00:06:22.218
+<b>Spiel</b> – Kader, Verlauf, Satzvorschau, Korrekturen,
 
 81
-00:06:21.233 --> 00:06:23.288
-Kapitel 6 von 8 · Satzende · Beginn von Satz 2
+00:06:22.268 --> 00:06:25.950
+auf einer Anzeigetafel zeigen, Spiel abbrechen…
 
 82
-00:06:23.338 --> 00:06:26.981
-<b>Satzende</b> – Bei 25 mit zwei Punkten Vorsprung beendet die App den Satz:
+00:06:26.000 --> 00:06:28.044
+Kapitel 6 von 8 · Satzende · Beginn von Satz 2
 
 83
-00:06:27.031 --> 00:06:32.410
-Bestätige die Endzeit oder tippe auf «Entscheidungsänderung», wenn der letzte Punkt falsch war.
+00:06:28.094 --> 00:06:31.737
+<b>Satzende</b> – Bei 25 mit zwei Punkten Vorsprung beendet die App den Satz:
 
 84
-00:06:32.460 --> 00:06:38.859
-Der Rest des Satzes wurde mit Demo-Spielzügen gefüllt. Tippe auf «Bestätigen».
+00:06:31.787 --> 00:06:37.165
+Bestätige die Endzeit oder tippe auf «Entscheidungsänderung», wenn der letzte Punkt falsch war.
 
 85
-00:06:38.909 --> 00:06:42.059
-<b>Beginn von Satz 2</b> – Die Teams wechseln die Seiten:
+00:06:37.215 --> 00:06:43.595
+Der Rest des Satzes wurde mit Demo-Spielzügen gefüllt. Tippe auf «Bestätigen».
 
 86
-00:06:42.109 --> 00:06:47.359
-Gib die neuen Aufstellungen ein, dann Satz starten. Die Pause läuft auf dem Bildschirm.
+00:06:43.645 --> 00:06:46.795
+<b>Beginn von Satz 2</b> – Die Teams wechseln die Seiten:
 
 87
-00:06:47.409 --> 00:06:48.909
-Kapitel 7 von 8 · Satz 5
+00:06:46.845 --> 00:06:52.095
+Gib die neuen Aufstellungen ein, dann Satz starten. Die Pause läuft auf dem Bildschirm.
 
 88
-00:06:48.959 --> 00:06:55.354
-<b>Zu Satz 5 springen</b> – Die Sätze 2 bis 4 bekommen Demo-Spielzüge,
+00:06:52.145 --> 00:06:53.649
+Kapitel 7 von 8 · Satz 5
 
 89
-00:06:55.404 --> 00:07:05.164
-als wären sie gespielt worden (das Matchblatt druckt sie), bis es 2:2 steht. Dann geht Satz 5 live weiter.
+00:06:53.699 --> 00:07:00.094
+<b>Zu Satz 5 springen</b> – Die Sätze 2 bis 4 bekommen Demo-Spielzüge,
 
 90
-00:07:05.214 --> 00:07:09.279
-<b>Vor Satz 5</b> – Eine neue Auslosung für den Entscheidungssatz: «Seiten wechseln»,
+00:07:00.144 --> 00:07:09.923
+als wären sie gespielt worden (das Matchblatt druckt sie), bis es 2:2 steht. Dann geht Satz 5 live weiter.
 
 91
-00:07:09.329 --> 00:07:16.652
-«Aufschlag wechseln», dann «Satz 5 Einrichtung bestätigen». Tippe auf diesen Knopf.
+00:07:09.973 --> 00:07:14.037
+<b>Vor Satz 5</b> – Eine neue Auslosung für den Entscheidungssatz: «Seiten wechseln»,
 
 92
-00:07:16.702 --> 00:07:20.736
-<b>Seitenwechsel bei 8</b> – In Satz 5 wechseln die Teams bei 8 Punkten das Feld:
+00:07:14.087 --> 00:07:21.365
+«Aufschlag wechseln», dann «Satz 5 Einrichtung bestätigen». Tippe auf diesen Knopf.
 
 93
-00:07:20.786 --> 00:07:26.695
-Die App fragt, die Aufstellungen bleiben. Tippe auf «Feld wechseln».
+00:07:21.415 --> 00:07:25.449
+<b>Seitenwechsel bei 8</b> – In Satz 5 wechseln die Teams bei 8 Punkten das Feld:
 
 94
-00:07:26.745 --> 00:07:28.790
-Kapitel 8 von 8 · Spielende
+00:07:25.499 --> 00:07:31.379
+Die App fragt, die Aufstellungen bleiben. Tippe auf «Feld wechseln».
 
 95
-00:07:28.840 --> 00:07:34.006
-<b>Spiel beendet</b> – Der Sieger, die Ergebnisse und die Sanktionen, wie auf dem Matchblatt.
+00:07:31.429 --> 00:07:33.500
+Kapitel 8 von 8 · Spielende
 
 96
-00:07:34.056 --> 00:07:38.643
-<b>Unterschriften</b> – Die Kapitäne unterschreiben, dann die Schreiber und die Schiedsrichter.
+00:07:33.550 --> 00:07:38.727
+<b>Spiel beendet</b> – Der Sieger, die Ergebnisse und die Sanktionen, wie auf dem Matchblatt.
 
 97
-00:07:38.693 --> 00:07:43.174
-Für die Administration lässt sich eine technische Bemerkung hinzufügen.
+00:07:38.777 --> 00:07:43.357
+<b>Unterschriften</b> – Die Kapitäne unterschreiben, dann die Schreiber und die Schiedsrichter.
 
 98
-00:07:43.224 --> 00:07:49.414
-<b>Unterschreiben</b> – Auf dem Bildschirm oder auf dem eigenen Handy der Person.
+00:07:43.407 --> 00:07:47.896
+Für die Administration lässt sich eine technische Bemerkung hinzufügen.
 
 99
-00:07:49.464 --> 00:07:53.167
-<b>eScoresheet</b> – Matchblatt ansehen, drucken oder als PDF speichern.
+00:07:47.946 --> 00:07:54.116
+<b>Unterschreiben</b> – Auf dem Bildschirm oder auf dem eigenen Handy der Person.
 
 100
-00:07:53.217 --> 00:07:59.246
+00:07:54.166 --> 00:07:57.870
+<b>eScoresheet</b> – Matchblatt ansehen, drucken oder als PDF speichern.
+
+101
+00:07:57.920 --> 00:08:03.934
 Das war das ganze Spiel: gut gemacht.

@@ -1,401 +1,405 @@
 WEBVTT
 
 1
-00:00:00.770 --> 00:00:08.740
+00:00:00.768 --> 00:00:08.735
 <b>Ton premier match</b> – Une visite guidée sur un match test, de l'accueil à la fin du match. Rien ne compte et rien n'est envoyé.
 
 2
-00:00:08.790 --> 00:00:15.429
+00:00:08.785 --> 00:00:15.430
 Sur l'accueil, la première fois : « Première fois ici ? Fais la visite ». Appuie sur « Démarrer la visite ».
 
 3
-00:00:15.479 --> 00:00:23.049
-<b>Nouveau match</b> – Un match officiel. Connecté, le bouton s'appelle « Match SV » et tu charges
+00:00:15.480 --> 00:00:20.542
+<b>Nouveau match</b> – Un match officiel. « Match SV » charge un match du calendrier officiel :
 
 4
-00:00:23.099 --> 00:00:29.362
-le match depuis le calendrier de Swiss Volley ; sans compte, le match reste sur cet appareil.
+00:00:20.592 --> 00:00:26.546
+connecté, les matchs de ton club ; sans compte, n'importe quel match, et le match reste sur cet appareil.
 
 5
-00:00:29.412 --> 00:00:34.428
-<b>Match test</b> – Tout fonctionne, rien ne compte. Cette visite se fait sur un match test.
+00:00:26.596 --> 00:00:32.228
+« Nouveau match » (déconnecté) en démarre un vide.
 
 6
-00:00:34.478 --> 00:00:39.862
-<b>Match simplifié</b> – Juste le score et les numéros de maillot : pas d'effectifs, pas de signatures.
+00:00:32.278 --> 00:00:37.313
+<b>Match test</b> – Tout fonctionne, rien ne compte. Cette visite se fait sur un match test.
 
 7
-00:00:39.912 --> 00:00:43.064
-<b>Restaurer le match</b> – Numéro du match + PIN du match :
+00:00:37.363 --> 00:00:42.745
+<b>Match simplifié</b> – Juste le score et les numéros de maillot : pas d'effectifs, pas de signatures.
 
 8
-00:00:43.114 --> 00:00:47.445
-reprends un match d'un autre appareil, ou récupère-en un.
+00:00:42.795 --> 00:00:48.162
+<b>Restaurer le match</b> – Numéro du match + PIN du match (ou le code de sauvegarde d'un match sans compte) :
 
 9
-00:00:47.495 --> 00:00:52.306
-<b>Options</b> – Thème, le doigt sur les boutons, la saisie des points (échanges ou jeu continu),
+00:00:48.212 --> 00:00:52.194
+continuer un match d'un autre appareil, ou le récupérer.
 
 10
-00:00:52.356 --> 00:00:55.877
-effets et rapidité, la pause entre les sets 2 et 3.
+00:00:52.244 --> 00:00:57.054
+<b>Options</b> – Thème, le doigt sur les boutons, la saisie des points (échanges ou jeu continu),
 
 11
-00:00:55.927 --> 00:01:00.044
-<b>? sur chaque écran</b> – L'aide de cet écran : de courtes vidéos,
+00:00:57.104 --> 00:01:00.633
+effets et rapidité, la pause entre les sets.
 
 12
-00:01:00.094 --> 00:01:04.914
-des réponses et « Montrer ». Cette visite démarre aussi de là.
+00:01:00.683 --> 00:01:04.801
+<b>? sur chaque écran</b> – L'aide de cet écran : de courtes vidéos,
 
 13
-00:01:04.964 --> 00:01:07.126
-Chapitre 2 sur 8 · Configuration du match
+00:01:04.851 --> 00:01:09.679
+des réponses et « Montrer ». Cette visite démarre aussi de là.
 
 14
-00:01:07.176 --> 00:01:11.004
-<b>Retour / Fiche d'évaluation / Options</b> – Retour à l'accueil (le match y reste),
+00:01:09.729 --> 00:01:11.885
+Chapitre 2 sur 8 · Configuration du match
 
 15
-00:01:11.054 --> 00:01:14.701
-l'aperçu de la feuille de match, les options.
+00:01:11.935 --> 00:01:15.764
+<b>Retour / Fiche d'évaluation / Options</b> – Retour à l'accueil (le match y reste),
 
 16
-00:01:14.751 --> 00:01:20.489
-<b>Information match</b> – « Charger match depuis le calendrier » les remplit depuis le calendrier de Swiss Volley ;
+00:01:15.814 --> 00:01:19.424
+l'aperçu de la feuille de match, les options.
 
 17
-00:01:20.539 --> 00:01:24.133
-« Modifier » les change à la main.
+00:01:19.474 --> 00:01:25.189
+<b>Information match</b> – « Charger match depuis le calendrier » les remplit depuis le calendrier de Swiss Volley ;
 
 18
-00:01:24.183 --> 00:01:27.336
-<b>Les équipes</b> – Chaque équipe : son nom,
+00:01:25.239 --> 00:01:28.850
+« Modifier » les change à la main.
 
 19
-00:01:27.386 --> 00:01:32.415
-la couleur du maillot et le nombre de joueurs, de libéros et d'officiels de banc.
+00:01:28.900 --> 00:01:32.062
+<b>Les équipes</b> – Chaque équipe : son nom,
 
 20
-00:01:32.465 --> 00:01:35.620
-<b>Tirage au sort</b> – S'allume quand tout est complet.
+00:01:32.112 --> 00:01:37.150
+la couleur du maillot et le nombre de joueurs, de libéros et d'officiels de banc.
 
 21
-00:01:35.670 --> 00:01:39.182
-S'il est grisé, le « ! » jaune te dit ce qui manque.
+00:01:37.200 --> 00:01:40.354
+<b>Tirage au sort</b> – S'allume quand tout est complet.
 
 22
-00:01:39.232 --> 00:01:42.518
-<b>Modifier l'effectif</b> – Ouvre l'effectif de l'équipe. Appuie dessus :
+00:01:40.404 --> 00:01:44.018
+S'il est grisé, le « ! » jaune te dit ce qui manque.
 
 23
-00:01:42.568 --> 00:01:47.562
-le chapitre suivant montre toutes les façons d'entrer l'effectif.
+00:01:44.068 --> 00:01:47.362
+<b>Modifier l'effectif</b> – Ouvre l'effectif de l'équipe. Appuie dessus :
 
 24
-00:01:47.612 --> 00:01:49.870
-Chapitre 3 sur 8 · Effectifs : toutes les façons
+00:01:47.412 --> 00:01:52.510
+le chapitre suivant montre toutes les façons d'entrer l'effectif.
 
 25
-00:01:49.920 --> 00:01:54.397
-<b>Saisis les joueurs</b> – Numéro, nom, prénom, Licence/naiss., libéro, C, puis Ajouter.
+00:01:52.560 --> 00:01:54.766
+Chapitre 3 sur 8 · Effectifs : toutes les façons
 
 26
-00:01:54.447 --> 00:01:58.068
-Le numéro peut attendre : le tirage au sort l'attend.
+00:01:54.816 --> 00:01:59.277
+<b>Saisis les joueurs</b> – Numéro, nom, prénom, Licence/naiss., libéro, C, puis Ajouter.
 
 27
-00:01:58.118 --> 00:02:01.276
-<b>Importer PDF</b> – Import de l'effectif › « PDF » :
+00:01:59.327 --> 00:02:02.951
+Le numéro peut attendre : le tirage au sort l'attend.
 
 28
-00:02:01.326 --> 00:02:06.050
-le PDF de l'effectif de l'équipe ou l'Einsatzliste, depuis cet appareil.
+00:02:03.001 --> 00:02:06.162
+<b>Importer PDF</b> – Import de l'effectif › « PDF » :
 
 29
-00:02:06.100 --> 00:02:10.691
-<b>Photo de la liste</b> – Une photo de l'Einsatzliste imprimée : d'abord la langue de la liste,
+00:02:06.212 --> 00:02:10.949
+le PDF de l'effectif de l'équipe ou l'Einsatzliste, depuis cet appareil.
 
 30
-00:02:10.741 --> 00:02:15.733
-puis « Prendre une photo » ou « Choisir une image », place les coins, « Lire la liste ».
+00:02:10.999 --> 00:02:15.574
+<b>Photo de la liste</b> – Une photo de l'Einsatzliste imprimée : d'abord la langue de la liste,
 
 31
-00:02:15.783 --> 00:02:20.591
-Les joueurs vont directement dans l'effectif ; les champs à vérifier y sont signalés,
+00:02:15.624 --> 00:02:20.626
+puis « Prendre une photo » ou « Choisir une image », place les coins, « Lire la liste ».
 
 32
-00:02:20.641 --> 00:02:25.799
-et « Annuler l'import » remet l'effectif comme avant. Ici, rien n'est photographié.
+00:02:20.676 --> 00:02:25.485
+Les joueurs vont directement dans l'effectif ; les champs à vérifier y sont signalés,
 
 33
-00:02:25.849 --> 00:02:30.560
-<b>Distant</b> – Le coach importe l'effectif sur roster.openvolley.app avec ton PIN d'upload,
+00:02:25.535 --> 00:02:30.700
+et « Annuler l'import » remet l'effectif comme avant. Ici, rien n'est photographié.
 
 34
-00:02:30.610 --> 00:02:34.291
-ou l'envoie depuis la page manager.
+00:02:30.750 --> 00:02:35.474
+<b>Distant</b> – Le coach importe l'effectif sur roster.openvolley.app avec ton PIN d'upload,
 
 35
-00:02:34.341 --> 00:02:40.114
-Appuie sur « Distant » sous « Import de l'effectif » : un envoi de démo t'attend.
+00:02:35.524 --> 00:02:39.205
+ou l'envoie depuis la page manager.
 
 36
-00:02:40.164 --> 00:02:45.000
-<b>Téléchargement de l'effectif réussi</b> – L'effectif envoyé, avec ses joueurs et ses officiels de banc.
+00:02:39.255 --> 00:02:44.998
+Appuie sur « Distant » sous « Import de l'effectif » : un envoi de démo t'attend.
 
 37
-00:02:45.050 --> 00:02:53.963
-« Aperçu » le montre, « Accepter » le prend, « Refuser » le met de côté. Appuie sur « Accepter ».
+00:02:45.048 --> 00:02:49.886
+<b>Téléchargement de l'effectif réussi</b> – L'effectif envoyé, avec ses joueurs et ses officiels de banc.
 
 38
-00:02:54.013 --> 00:02:57.312
-<b>Charger une équipe enregistrée</b> – Connecté : une équipe de ton compte,
+00:02:49.936 --> 00:02:58.780
+« Aperçu » le montre, « Accepter » le prend, « Refuser » le met de côté. Appuie sur « Accepter ».
 
 39
-00:02:57.362 --> 00:03:02.227
-avec ses joueurs et leurs numéros. Ici une équipe de démo, rien ne vient d'un serveur.
+00:02:58.830 --> 00:03:02.122
+<b>Charger une équipe enregistrée</b> – Connecté : une équipe de ton compte,
 
 40
-00:03:02.277 --> 00:03:08.496
-Appuie sur « Charger une équipe enregistrée ».
+00:03:02.172 --> 00:03:07.046
+avec ses joueurs et leurs numéros. Ici une équipe de démo, rien ne vient d'un serveur.
 
 41
-00:03:08.546 --> 00:03:16.512
-<b>Choisis l'équipe</b> – Appuie sur l'équipe de démo : elle remplace l'effectif (l'app demande d'abord).
+00:03:07.096 --> 00:03:13.330
+Appuie sur « Charger une équipe enregistrée ».
 
 42
-00:03:16.562 --> 00:03:20.250
-<b>Ajouter du club</b> – Connecté : les listes de licences de ton club.
+00:03:13.380 --> 00:03:21.331
+<b>Choisis l'équipe</b> – Appuie sur l'équipe de démo : elle remplace l'effectif (l'app demande d'abord).
 
 43
-00:03:20.300 --> 00:03:24.535
-Appuie sur « Ajouter du club ».
+00:03:21.381 --> 00:03:25.070
+<b>Ajouter du club</b> – Connecté : les listes de licences de ton club.
 
 44
-00:03:24.585 --> 00:03:27.988
-<b>Les joueurs de ton club</b> – Coche qui joue, puis ajoute-les.
+00:03:25.120 --> 00:03:29.353
+Appuie sur « Ajouter du club ».
 
 45
-00:03:28.038 --> 00:03:34.508
-Un joueur que l'équipe enregistrée connaît arrive avec son numéro ; les autres en ont besoin d'un dans le champ #.
+00:03:29.403 --> 00:03:32.806
+<b>Les joueurs de ton club</b> – Coche qui joue, puis ajoute-les.
 
 46
-00:03:34.558 --> 00:03:41.818
-L'écusson sur une ligne montre qui figure sur les listes du club.
+00:03:32.856 --> 00:03:39.334
+Un joueur que l'équipe enregistrée connaît arrive avec son numéro ; les autres en ont besoin d'un dans le champ #.
 
 47
-00:03:41.868 --> 00:03:47.857
-<b>Choisir les joueurs</b> – Coche qui joue parmi les joueurs que l'app connaît pour cette équipe,
+00:03:39.384 --> 00:03:46.622
+L'écusson sur une ligne montre qui figure sur les listes du club.
 
 48
-00:03:47.907 --> 00:03:53.703
-puis « Utiliser n joueurs ». Appuie sur « Choisir les joueurs ».
+00:03:46.672 --> 00:03:52.659
+<b>Choisir les joueurs</b> – Coche qui joue parmi les joueurs que l'app connaît pour cette équipe,
 
 49
-00:03:53.753 --> 00:04:00.375
-<b>Les joueurs connus</b> – La liste des joueurs connus : cocher, décocher, « Tous ».
+00:03:52.709 --> 00:03:58.478
+puis « Utiliser n joueurs ». Appuie sur « Choisir les joueurs ».
 
 50
-00:04:00.425 --> 00:04:03.575
-<b>Charger effectif TEST / Supprimer effectif</b> – Dans un match test :
+00:03:58.528 --> 00:04:05.130
+<b>Les joueurs connus</b> – La liste des joueurs connus : cocher, décocher, « Tous ».
 
 51
-00:04:03.625 --> 00:04:08.256
-des joueurs inventés pour tout essayer. Supprimer effectif vide la liste.
+00:04:05.180 --> 00:04:08.331
+<b>Charger effectif TEST / Supprimer effectif</b> – Dans un match test :
 
 52
-00:04:08.306 --> 00:04:11.461
-<b>Autres façons</b> – En mode Global, les effectifs viennent d'Excel.
+00:04:08.381 --> 00:04:13.028
+des joueurs inventés pour tout essayer. Supprimer effectif vide la liste.
 
 53
-00:04:11.511 --> 00:04:17.424
-Un match restauré apporte ses effectifs, et pendant le match « Effectifs » les modifie.
+00:04:13.078 --> 00:04:16.233
+<b>Autres façons</b> – En mode Global, les effectifs viennent d'Excel.
 
 54
-00:04:17.474 --> 00:04:21.270
-<b>Confirmer</b> – Enregistre l'effectif et revient à la configuration du match.
+00:04:16.283 --> 00:04:22.196
+Un match restauré apporte ses effectifs, et pendant le match « Effectifs » les modifie.
 
 55
-00:04:21.320 --> 00:04:26.536
-« Retour » laisse l'effectif tel qu'il était. Appuie sur « Confirmer ».
+00:04:22.246 --> 00:04:26.042
+<b>Confirmer</b> – Enregistre l'effectif et revient à la configuration du match.
 
 56
-00:04:26.586 --> 00:04:28.771
-Chapitre 4 sur 8 · Tirage au sort
+00:04:26.092 --> 00:04:31.304
+« Retour » laisse l'effectif tel qu'il était. Appuie sur « Confirmer ».
 
 57
-00:04:28.821 --> 00:04:32.891
-<b>Saisis le tirage au sort</b> – Quelle équipe est A (à gauche) et qui sert en premier :
+00:04:31.354 --> 00:04:33.552
+Chapitre 4 sur 8 · Tirage au sort
 
 58
-00:04:32.941 --> 00:04:36.783
-« Changer de côté » et « Changer de service ».
+00:04:33.602 --> 00:04:37.672
+<b>Saisis le tirage au sort</b> – Quelle équipe est A (à gauche) et qui sert en premier :
 
 59
-00:04:36.833 --> 00:04:39.996
-<b>Voir la liste de joueurs</b> – Dernières modifications :
+00:04:37.722 --> 00:04:41.671
+« Changer de côté » et « Changer de service ».
 
 60
-00:04:40.046 --> 00:04:44.182
-ajouter ou supprimer un joueur ou un officiel de banc.
+00:04:41.721 --> 00:04:44.880
+<b>Voir la liste de joueurs</b> – Dernières modifications :
 
 61
-00:04:44.232 --> 00:04:47.871
-<b>Signature équipe A / Signature équipe B</b> – Le capitaine et le coach signent ici,
+00:04:44.930 --> 00:04:48.951
+ajouter ou supprimer un joueur ou un officiel de banc.
 
 62
-00:04:47.921 --> 00:04:51.549
-ou plus tard pendant l'échauffement.
+00:04:49.001 --> 00:04:52.640
+<b>Signature équipe A / Signature équipe B</b> – Le capitaine et le coach signent ici,
 
 63
-00:04:51.599 --> 00:04:57.513
-<b>Confirmer le tirage au sort</b> – Appuie dessus, vérifie les équipes, leurs côtés et le premier service, puis confirme.
+00:04:52.690 --> 00:04:56.296
+ou plus tard pendant l'échauffement.
 
 64
-00:04:57.563 --> 00:05:06.902
-Ensuite viennent les vérifications de connexion et l'écran de saisie.
+00:04:56.346 --> 00:05:02.234
+<b>Confirmer le tirage au sort</b> – Appuie dessus, vérifie les équipes, leurs côtés et le premier service, puis confirme.
 
 65
-00:05:06.952 --> 00:05:09.412
-Chapitre 5 sur 8 · Set 1
+00:05:02.284 --> 00:05:11.637
+Ensuite viennent les vérifications de connexion et l'écran de saisie.
 
 66
-00:05:09.462 --> 00:05:17.240
-<b>Formations</b> – Saisis les deux formations avec les boutons « Formation de départ A » et « Formation de départ B » et choisis le capitaine de jeu.
+00:05:11.687 --> 00:05:14.152
+Chapitre 5 sur 8 · Set 1
 
 67
-00:05:17.290 --> 00:05:21.070
-Sinon, la visite saisit des formations de démo.
+00:05:14.202 --> 00:05:21.980
+<b>Formations</b> – Saisis les deux formations avec les boutons « Formation de départ A » et « Formation de départ B » et choisis le capitaine de jeu.
 
 68
-00:05:21.120 --> 00:05:24.271
-<b>Démarrer le set / Lancer l'échange</b> – Au coup de sifflet du service.
+00:05:22.030 --> 00:05:25.805
+Sinon, la visite saisit des formations de démo.
 
 69
-00:05:24.321 --> 00:05:31.420
-Le premier d'un set s'appelle « Démarrer le set » et demande l'heure de début du set. Appuie dessus.
+00:05:25.855 --> 00:05:29.005
+<b>Démarrer le set / Lancer l'échange</b> – Au coup de sifflet du service.
 
 70
-00:05:31.470 --> 00:05:37.151
-<b>Le point</b> – Appuie sur le bouton de point de l'équipe qui a gagné l'échange.
+00:05:29.055 --> 00:05:36.188
+Le premier d'un set s'appelle « Démarrer le set » et demande l'heure de début du set. Appuie dessus.
 
 71
-00:05:37.201 --> 00:05:42.952
-<b>Temps-mort / Remplacement</b> – Appuie sur la case pour en enregistrer un.
+00:05:36.238 --> 00:05:41.923
+<b>Le point</b> – Appuie sur le bouton de point de l'équipe qui a gagné l'échange.
 
 72
-00:05:43.002 --> 00:05:46.157
-<b>La fenêtre de remplacement</b> – Qui entre, puis qui sort :
+00:05:41.973 --> 00:05:47.739
+<b>Temps-mort / Remplacement</b> – Appuie sur la case pour en enregistrer un.
 
 73
-00:05:46.207 --> 00:05:51.933
-seulement les joueurs autorisés ; plusieurs à la fois, puis Confirmer.
+00:05:47.789 --> 00:05:50.944
+<b>La fenêtre de remplacement</b> – Qui entre, puis qui sort :
 
 74
-00:05:51.983 --> 00:05:55.418
-<b>Demande non fondée / Avertissement pour retard</b> – Les sanctions d'équipe ;
+00:05:50.994 --> 00:05:56.719
+seulement les joueurs autorisés ; plusieurs à la fois, puis Confirmer.
 
 75
-00:05:55.468 --> 00:05:59.082
-les suivantes s'affichent aussi ici.
+00:05:56.769 --> 00:06:00.205
+<b>Demande non fondée / Avertissement pour retard</b> – Les sanctions d'équipe ;
 
 76
-00:05:59.132 --> 00:06:04.649
-<b>Un joueur</b> – Appuie sur un joueur sur le terrain : remplacement, libéro, sanction, blessure.
+00:06:00.255 --> 00:06:03.871
+les suivantes s'affichent aussi ici.
 
 77
-00:06:04.699 --> 00:06:08.868
-<b>Changement de décision / Annuler</b> – Donne le point à l'autre équipe ou
+00:06:03.921 --> 00:06:09.422
+<b>Un joueur</b> – Appuie sur un joueur sur le terrain : remplacement, libéro, sanction, blessure.
 
 78
-00:06:08.918 --> 00:06:14.248
-fais rejouer l'échange (le score avant et après est affiché), ou annule.
+00:06:09.472 --> 00:06:13.641
+<b>Changement de décision / Annuler</b> – Donne le point à l'autre équipe ou
 
 79
-00:06:14.298 --> 00:06:17.449
-<b>Match</b> – Effectifs, historique, aperçu du set,
+00:06:13.691 --> 00:06:19.017
+fais rejouer l'échange (le score avant et après est affiché), ou annule.
 
 80
-00:06:17.499 --> 00:06:21.183
-corrections, afficher sur un tableau, arrêter le match…
+00:06:19.067 --> 00:06:22.218
+<b>Match</b> – Effectifs, historique, aperçu du set,
 
 81
-00:06:21.233 --> 00:06:23.288
-Chapitre 6 sur 8 · Fin du set · début du set 2
+00:06:22.268 --> 00:06:25.950
+corrections, afficher sur un tableau, arrêter le match…
 
 82
-00:06:23.338 --> 00:06:26.981
-<b>Fin du set</b> – À 25 avec deux points d'avance, l'app termine le set :
+00:06:26.000 --> 00:06:28.044
+Chapitre 6 sur 8 · Fin du set · début du set 2
 
 83
-00:06:27.031 --> 00:06:32.410
-confirme l'heure de fin, ou « Changement de décision » si le dernier point était faux.
+00:06:28.094 --> 00:06:31.737
+<b>Fin du set</b> – À 25 avec deux points d'avance, l'app termine le set :
 
 84
-00:06:32.460 --> 00:06:38.859
-Le reste du set a été rempli d'échanges de démo. Appuie sur « Confirmer ».
+00:06:31.787 --> 00:06:37.165
+confirme l'heure de fin, ou « Changement de décision » si le dernier point était faux.
 
 85
-00:06:38.909 --> 00:06:42.059
-<b>Début du set 2</b> – Les équipes changent de camp :
+00:06:37.215 --> 00:06:43.595
+Le reste du set a été rempli d'échanges de démo. Appuie sur « Confirmer ».
 
 86
-00:06:42.109 --> 00:06:47.359
-saisis les nouvelles formations, puis Démarrer le set. La pause s'affiche à l'écran.
+00:06:43.645 --> 00:06:46.795
+<b>Début du set 2</b> – Les équipes changent de camp :
 
 87
-00:06:47.409 --> 00:06:48.909
-Chapitre 7 sur 8 · Set 5
+00:06:46.845 --> 00:06:52.095
+saisis les nouvelles formations, puis Démarrer le set. La pause s'affiche à l'écran.
 
 88
-00:06:48.959 --> 00:06:55.354
-<b>Passer au set 5</b> – Les sets 2 à 4 reçoivent des échanges de démo,
+00:06:52.145 --> 00:06:53.649
+Chapitre 7 sur 8 · Set 5
 
 89
-00:06:55.404 --> 00:07:05.164
-comme s'ils avaient été joués (la feuille de match les imprime), jusqu'à 2:2. Ensuite le set 5 continue en direct.
+00:06:53.699 --> 00:07:00.094
+<b>Passer au set 5</b> – Les sets 2 à 4 reçoivent des échanges de démo,
 
 90
-00:07:05.214 --> 00:07:09.279
-<b>Avant le set 5</b> – Un nouveau tirage au sort pour le set décisif :
+00:07:00.144 --> 00:07:09.923
+comme s'ils avaient été joués (la feuille de match les imprime), jusqu'à 2:2. Ensuite le set 5 continue en direct.
 
 91
-00:07:09.329 --> 00:07:16.652
-« Changer de côté », « Changer de service », puis « Confirmer le set 5 ». Appuie sur ce bouton.
+00:07:09.973 --> 00:07:14.037
+<b>Avant le set 5</b> – Un nouveau tirage au sort pour le set décisif :
 
 92
-00:07:16.702 --> 00:07:20.736
-<b>Changement de camp à 8</b> – Dans le set 5, les équipes changent de camp à 8 points :
+00:07:14.087 --> 00:07:21.365
+« Changer de côté », « Changer de service », puis « Confirmer le set 5 ». Appuie sur ce bouton.
 
 93
-00:07:20.786 --> 00:07:26.695
-l'app demande, les formations restent. Appuie sur « Changer de camp ».
+00:07:21.415 --> 00:07:25.449
+<b>Changement de camp à 8</b> – Dans le set 5, les équipes changent de camp à 8 points :
 
 94
-00:07:26.745 --> 00:07:28.790
-Chapitre 8 sur 8 · Fin du match
+00:07:25.499 --> 00:07:31.379
+l'app demande, les formations restent. Appuie sur « Changer de camp ».
 
 95
-00:07:28.840 --> 00:07:34.006
-<b>Match terminé</b> – Le vainqueur, les résultats et les sanctions, comme sur la feuille de match.
+00:07:31.429 --> 00:07:33.500
+Chapitre 8 sur 8 · Fin du match
 
 96
-00:07:34.056 --> 00:07:38.643
-<b>Signatures</b> – Les capitaines signent, puis les marqueurs et les arbitres.
+00:07:33.550 --> 00:07:38.727
+<b>Match terminé</b> – Le vainqueur, les résultats et les sanctions, comme sur la feuille de match.
 
 97
-00:07:38.693 --> 00:07:43.174
-Une remarque technique peut être ajoutée pour l'administration.
+00:07:38.777 --> 00:07:43.357
+<b>Signatures</b> – Les capitaines signent, puis les marqueurs et les arbitres.
 
 98
-00:07:43.224 --> 00:07:49.414
-<b>Signer</b> – Sur l'écran, ou sur le propre téléphone de la personne.
+00:07:43.407 --> 00:07:47.896
+Une remarque technique peut être ajoutée pour l'administration.
 
 99
-00:07:49.464 --> 00:07:53.167
-<b>eScoresheet</b> – Affiche, imprime ou enregistre la feuille de match en PDF.
+00:07:47.946 --> 00:07:54.116
+<b>Signer</b> – Sur l'écran, ou sur le propre téléphone de la personne.
 
 100
-00:07:53.217 --> 00:07:59.246
+00:07:54.166 --> 00:07:57.870
+<b>eScoresheet</b> – Affiche, imprime ou enregistre la feuille de match en PDF.
+
+101
+00:07:57.920 --> 00:08:03.934
 C'est tout le match : bravo.

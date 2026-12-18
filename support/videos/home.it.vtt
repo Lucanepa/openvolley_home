@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:04.882
+00:00:00.001 --> 00:00:05.038
 L'app sceglie "Svizzera" o "Globale" in base a dove ti trovi. Se non riesce a capirlo, chiede.
 
 2
-00:00:04.932 --> 00:00:06.692
+00:00:05.088 --> 00:00:06.846
 Ogni partita inizia dalla home.
 
 3
-00:00:06.742 --> 00:00:09.907
+00:00:06.896 --> 00:00:10.066
 "Partita SV": la partita in casa di oggi del tuo club, oppure inserisci tu la partita. Salvata sul server.
 
 4
-00:00:09.957 --> 00:00:16.325
+00:00:10.116 --> 00:00:16.484
 "Prepara per offline": prima di una giornata di gare, online, salva sul dispositivo l'app, le partite di oggi e le rose.
 
 5
-00:00:16.375 --> 00:00:19.040
+00:00:16.534 --> 00:00:19.200
 "Partita test": per esercitarsi con squadre di esempio. Mai salvata sul server.
 
 6
-00:00:19.090 --> 00:00:21.757
+00:00:19.250 --> 00:00:21.915
 "Partita semplice": Non ufficiale · senza elenchi né firme.
 
 7
-00:00:21.807 --> 00:00:24.914
+00:00:21.965 --> 00:00:25.062
 Qui: "Partita test".
 
 8
-00:00:24.964 --> 00:00:28.383
+00:00:25.112 --> 00:00:29.347
 "Menu" → "Home" per tornare. La partita resta sul dispositivo.
 
 9
-00:00:28.433 --> 00:00:31.008
+00:00:29.397 --> 00:00:31.975
 "Continua partita" la riapre.
 
 10
-00:00:31.058 --> 00:00:36.227
+00:00:32.025 --> 00:00:39.025
 "Elimina partita", sotto, la toglie da questo dispositivo.
 
 11
-00:00:36.277 --> 00:00:39.051
+00:00:39.949 --> 00:00:42.742
 Una partita ufficiale: squadre, punteggio, ultimo salvataggio e stato.
 
 12
-00:00:39.101 --> 00:00:41.866
+00:00:42.792 --> 00:00:45.599
 "Refertata qui": il server sa che questo dispositivo referta la partita.
 
 13
-00:00:41.916 --> 00:00:48.916
+00:00:45.649 --> 00:00:52.649
 Nessuna connessione? Il referto continua su questo dispositivo.
 
 14
-00:00:51.454 --> 00:00:54.313
+00:00:56.304 --> 00:00:59.394
 "Modifiche non inviate": non ancora sul server. Partono appena il dispositivo è online.
 
 15
-00:00:54.363 --> 00:00:56.318
+00:00:59.444 --> 00:01:01.400
 Di nuovo online: inviate.
 
 16
-00:00:56.368 --> 00:00:59.032
+00:01:01.450 --> 00:01:04.221
 Il "PIN partita" permette a un altro dispositivo di continuare la partita.
 
 17
-00:00:59.082 --> 00:01:05.036
+00:01:04.271 --> 00:01:11.271
 "Ripristina partita" carica una partita dal server o da un file di backup.

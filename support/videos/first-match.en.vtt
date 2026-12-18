@@ -1,401 +1,405 @@
 WEBVTT
 
 1
-00:00:00.770 --> 00:00:08.740
+00:00:00.768 --> 00:00:08.735
 <b>Your first match</b> – A guided tour on a test match, from Home to the match end. Nothing counts and nothing is sent.
 
 2
-00:00:08.790 --> 00:00:15.429
+00:00:08.785 --> 00:00:15.430
 Home, the first time: “New here? Take the tour”. Tap “Start the tour”.
 
 3
-00:00:15.479 --> 00:00:23.049
-<b>New match</b> – An official game. Signed in, the button reads “SV match” and you load the game from the Swiss Volley schedule;
+00:00:15.480 --> 00:00:20.542
+<b>New match</b> – An official game. “SV match” loads a game from the official schedule:
 
 4
-00:00:23.099 --> 00:00:29.362
-without an account the match stays on this device.
+00:00:20.592 --> 00:00:26.546
+signed in, your club's games; without an account, any game, and the match stays on this device.
 
 5
-00:00:29.412 --> 00:00:34.428
-<b>Test match</b> – Everything works, nothing counts. This walkthrough runs on a test match.
+00:00:26.596 --> 00:00:32.228
+“New match” (signed out) starts a blank one.
 
 6
-00:00:34.478 --> 00:00:39.862
-<b>Easy match</b> – Just the score and shirt numbers: no rosters, no signatures.
+00:00:32.278 --> 00:00:37.313
+<b>Test match</b> – Everything works, nothing counts. This walkthrough runs on a test match.
 
 7
-00:00:39.912 --> 00:00:43.064
-<b>Restore match</b> – Game number + game PIN:
+00:00:37.363 --> 00:00:42.745
+<b>Easy match</b> – Just the score and shirt numbers: no rosters, no signatures.
 
 8
-00:00:43.114 --> 00:00:47.445
-continue a match from another device, or bring one back.
+00:00:42.795 --> 00:00:48.162
+<b>Restore match</b> – Game number + game PIN (or the backup code of a match without an account):
 
 9
-00:00:47.495 --> 00:00:52.306
-<b>Options</b> – Theme, the tap hints, point entry (rallies or continuous),
+00:00:48.212 --> 00:00:52.194
+continue a match from another device, or bring one back.
 
 10
-00:00:52.356 --> 00:00:55.877
-effects and speed, the set 2-3 break.
+00:00:52.244 --> 00:00:57.054
+<b>Options</b> – Theme, the tap hints, point entry (rallies or continuous),
 
 11
-00:00:55.927 --> 00:01:00.044
-<b>? on every screen</b> – The help of that screen: short videos, answers and “Show me”.
+00:00:57.104 --> 00:01:00.633
+effects and speed, the interval between sets.
 
 12
-00:01:00.094 --> 00:01:04.914
-This walkthrough starts from there too.
+00:01:00.683 --> 00:01:04.801
+<b>? on every screen</b> – The help of that screen: short videos, answers and “Show me”.
 
 13
-00:01:04.964 --> 00:01:07.126
-Chapter 2 of 8 · Match setup
+00:01:04.851 --> 00:01:09.679
+This walkthrough starts from there too.
 
 14
-00:01:07.176 --> 00:01:11.004
-<b>Back / Scoresheet / Options</b> – Back to Home (the match stays there),
+00:01:09.729 --> 00:01:11.885
+Chapter 2 of 8 · Match setup
 
 15
-00:01:11.054 --> 00:01:14.701
-the scoresheet preview, Options.
+00:01:11.935 --> 00:01:15.764
+<b>Back / Scoresheet / Options</b> – Back to Home (the match stays there),
 
 16
-00:01:14.751 --> 00:01:20.489
-<b>Match info</b> – “Load match from schedule” fills it from the Swiss Volley schedule;
+00:01:15.814 --> 00:01:19.424
+the scoresheet preview, Options.
 
 17
-00:01:20.539 --> 00:01:24.133
-“Edit” changes it by hand.
+00:01:19.474 --> 00:01:25.189
+<b>Match info</b> – “Load match from schedule” fills it from the Swiss Volley schedule;
 
 18
-00:01:24.183 --> 00:01:27.336
-<b>The teams</b> – Each team: its name,
+00:01:25.239 --> 00:01:28.850
+“Edit” changes it by hand.
 
 19
-00:01:27.386 --> 00:01:32.415
-shirt colour and the count of players, liberos and bench officials.
+00:01:28.900 --> 00:01:32.062
+<b>The teams</b> – Each team: its name,
 
 20
-00:01:32.465 --> 00:01:35.620
-<b>Coin toss</b> – Lights up when everything is complete.
+00:01:32.112 --> 00:01:37.150
+shirt colour and the count of players, liberos and bench officials.
 
 21
-00:01:35.670 --> 00:01:39.182
-If it is grey, the yellow “!” tells you what is missing.
+00:01:37.200 --> 00:01:40.354
+<b>Coin toss</b> – Lights up when everything is complete.
 
 22
-00:01:39.232 --> 00:01:42.518
-<b>Edit roster</b> – Opens the team's roster.
+00:01:40.404 --> 00:01:44.018
+If it is grey, the yellow “!” tells you what is missing.
 
 23
-00:01:42.568 --> 00:01:47.562
-Tap it: the next chapter shows every way to get the roster in.
+00:01:44.068 --> 00:01:47.362
+<b>Edit roster</b> – Opens the team's roster.
 
 24
-00:01:47.612 --> 00:01:49.870
-Chapter 3 of 8 · Rosters: every way
+00:01:47.412 --> 00:01:52.510
+Tap it: the next chapter shows every way to get the roster in.
 
 25
-00:01:49.920 --> 00:01:54.397
-<b>Type the players</b> – Number, last name, first name, Licence/DoB, libero, C, then Add.
+00:01:52.560 --> 00:01:54.766
+Chapter 3 of 8 · Rosters: every way
 
 26
-00:01:54.447 --> 00:01:58.068
-The number can wait: the coin toss waits for it.
+00:01:54.816 --> 00:01:59.277
+<b>Type the players</b> – Number, last name, first name, Licence/DoB, libero, C, then Add.
 
 27
-00:01:58.118 --> 00:02:01.276
-<b>Upload PDF</b> – Roster import › “PDF”:
+00:01:59.327 --> 00:02:02.951
+The number can wait: the coin toss waits for it.
 
 28
-00:02:01.326 --> 00:02:06.050
-the team's roster PDF or the Einsatzliste, from this device.
+00:02:03.001 --> 00:02:06.162
+<b>Upload PDF</b> – Roster import › “PDF”:
 
 29
-00:02:06.100 --> 00:02:10.691
-<b>Photo of the list</b> – A photo of the printed Einsatzliste: the list's language first,
+00:02:06.212 --> 00:02:10.949
+the team's roster PDF or the Einsatzliste, from this device.
 
 30
-00:02:10.741 --> 00:02:15.733
-then “Take a photo” or “Choose a picture”, set the corners, “Read the list”.
+00:02:10.999 --> 00:02:15.574
+<b>Photo of the list</b> – A photo of the printed Einsatzliste: the list's language first,
 
 31
-00:02:15.783 --> 00:02:20.591
-The players go straight into the roster; the fields to check are marked there,
+00:02:15.624 --> 00:02:20.626
+then “Take a photo” or “Choose a picture”, set the corners, “Read the list”.
 
 32
-00:02:20.641 --> 00:02:25.799
-and “Undo import” puts the roster back. Here nothing is photographed.
+00:02:20.676 --> 00:02:25.485
+The players go straight into the roster; the fields to check are marked there,
 
 33
-00:02:25.849 --> 00:02:30.560
-<b>Remote</b> – The coach uploads the roster on roster.openvolley.app with your upload PIN,
+00:02:25.535 --> 00:02:30.700
+and “Undo import” puts the roster back. Here nothing is photographed.
 
 34
-00:02:30.610 --> 00:02:34.291
-or sends it from the manager page.
+00:02:30.750 --> 00:02:35.474
+<b>Remote</b> – The coach uploads the roster on roster.openvolley.app with your upload PIN,
 
 35
-00:02:34.341 --> 00:02:40.114
-Tap “Remote” in “Roster import”: a demo upload is waiting.
+00:02:35.524 --> 00:02:39.205
+or sends it from the manager page.
 
 36
-00:02:40.164 --> 00:02:45.000
-<b>Roster uploaded</b> – The uploaded roster with its players and bench officials.
+00:02:39.255 --> 00:02:44.998
+Tap “Remote” in “Roster import”: a demo upload is waiting.
 
 37
-00:02:45.050 --> 00:02:53.963
-“Preview” shows it, “Accept” takes it, “Reject” puts it aside. Tap “Accept”.
+00:02:45.048 --> 00:02:49.886
+<b>Roster uploaded</b> – The uploaded roster with its players and bench officials.
 
 38
-00:02:54.013 --> 00:02:57.312
-<b>Load saved team</b> – Signed in: a team of your account,
+00:02:49.936 --> 00:02:58.780
+“Preview” shows it, “Accept” takes it, “Reject” puts it aside. Tap “Accept”.
 
 39
-00:02:57.362 --> 00:03:02.227
-with its players and their numbers.
+00:02:58.830 --> 00:03:02.122
+<b>Load saved team</b> – Signed in: a team of your account,
 
 40
-00:03:02.277 --> 00:03:08.496
-Here a demo team, nothing comes from a server. Tap “Load saved team”.
+00:03:02.172 --> 00:03:07.046
+with its players and their numbers.
 
 41
-00:03:08.546 --> 00:03:16.512
-<b>Pick the team</b> – Tap the demo team: it replaces the roster (the app asks first).
+00:03:07.096 --> 00:03:13.330
+Here a demo team, nothing comes from a server. Tap “Load saved team”.
 
 42
-00:03:16.562 --> 00:03:20.250
-<b>Add from club</b> – Signed in: your club's licence lists.
+00:03:13.380 --> 00:03:21.331
+<b>Pick the team</b> – Tap the demo team: it replaces the roster (the app asks first).
 
 43
-00:03:20.300 --> 00:03:24.535
-Tap “Add from club”.
+00:03:21.381 --> 00:03:25.070
+<b>Add from club</b> – Signed in: your club's licence lists.
 
 44
-00:03:24.585 --> 00:03:27.988
-<b>Your club's players</b> – Tick who plays, then add them.
+00:03:25.120 --> 00:03:29.353
+Tap “Add from club”.
 
 45
-00:03:28.038 --> 00:03:34.508
-A player the saved team knows comes with the number; the others need one in the # field.
+00:03:29.403 --> 00:03:32.806
+<b>Your club's players</b> – Tick who plays, then add them.
 
 46
-00:03:34.558 --> 00:03:41.818
-The shield on a row shows who is on the club's lists.
+00:03:32.856 --> 00:03:39.334
+A player the saved team knows comes with the number; the others need one in the # field.
 
 47
-00:03:41.868 --> 00:03:47.857
-<b>Choose players</b> – Tick who plays from the players the app knows for this team, then “Use n players”.
+00:03:39.384 --> 00:03:46.622
+The shield on a row shows who is on the club's lists.
 
 48
-00:03:47.907 --> 00:03:53.703
-Tap “Choose players”.
+00:03:46.672 --> 00:03:52.659
+<b>Choose players</b> – Tick who plays from the players the app knows for this team, then “Use n players”.
 
 49
-00:03:53.753 --> 00:04:00.375
-<b>The known players</b> – The list of known players: tick, untick, “All”.
+00:03:52.709 --> 00:03:58.478
+Tap “Choose players”.
 
 50
-00:04:00.425 --> 00:04:03.575
-<b>Load TEST roster / Delete roster</b> – In a test match:
+00:03:58.528 --> 00:04:05.130
+<b>The known players</b> – The list of known players: tick, untick, “All”.
 
 51
-00:04:03.625 --> 00:04:08.256
-made-up players to try everything. Delete roster empties the list.
+00:04:05.180 --> 00:04:08.331
+<b>Load TEST roster / Delete roster</b> – In a test match:
 
 52
-00:04:08.306 --> 00:04:11.461
-<b>More ways</b> – In Global mode the rosters come from Excel.
+00:04:08.381 --> 00:04:13.028
+made-up players to try everything. Delete roster empties the list.
 
 53
-00:04:11.511 --> 00:04:17.424
-A restored match brings its rosters, and during the match “Rosters” changes them.
+00:04:13.078 --> 00:04:16.233
+<b>More ways</b> – In Global mode the rosters come from Excel.
 
 54
-00:04:17.474 --> 00:04:21.270
-<b>Confirm</b> – Saves the roster and goes back to Match setup.
+00:04:16.283 --> 00:04:22.196
+A restored match brings its rosters, and during the match “Rosters” changes them.
 
 55
-00:04:21.320 --> 00:04:26.536
-“Back” leaves the roster as it was. Tap “Confirm”.
+00:04:22.246 --> 00:04:26.042
+<b>Confirm</b> – Saves the roster and goes back to Match setup.
 
 56
-00:04:26.586 --> 00:04:28.771
-Chapter 4 of 8 · Coin toss
+00:04:26.092 --> 00:04:31.304
+“Back” leaves the roster as it was. Tap “Confirm”.
 
 57
-00:04:28.821 --> 00:04:32.891
-<b>Record the toss</b> – Which team is A (left) and who serves first:
+00:04:31.354 --> 00:04:33.552
+Chapter 4 of 8 · Coin toss
 
 58
-00:04:32.941 --> 00:04:36.783
-“Switch sides” and “Switch serve”.
+00:04:33.602 --> 00:04:37.672
+<b>Record the toss</b> – Which team is A (left) and who serves first:
 
 59
-00:04:36.833 --> 00:04:39.996
-<b>Show roster</b> – Last changes: add or
+00:04:37.722 --> 00:04:41.671
+“Switch sides” and “Switch serve”.
 
 60
-00:04:40.046 --> 00:04:44.182
-delete a player or a bench official.
+00:04:41.721 --> 00:04:44.880
+<b>Show roster</b> – Last changes: add or
 
 61
-00:04:44.232 --> 00:04:47.871
-<b>Sign A / Sign B</b> – Captain and coach sign here,
+00:04:44.930 --> 00:04:48.951
+delete a player or a bench official.
 
 62
-00:04:47.921 --> 00:04:51.549
-or later during the warm-up.
+00:04:49.001 --> 00:04:52.640
+<b>Sign A / Sign B</b> – Captain and coach sign here,
 
 63
-00:04:51.599 --> 00:04:57.513
-<b>Confirm coin toss result</b> – Tap it, check the teams, their sides and the first serve, and confirm.
+00:04:52.690 --> 00:04:56.296
+or later during the warm-up.
 
 64
-00:04:57.563 --> 00:05:06.902
-Then the connection checks and the scoring screen.
+00:04:56.346 --> 00:05:02.234
+<b>Confirm coin toss result</b> – Tap it, check the teams, their sides and the first serve, and confirm.
 
 65
-00:05:06.952 --> 00:05:09.412
-Chapter 5 of 8 · Set 1
+00:05:02.284 --> 00:05:11.637
+Then the connection checks and the scoring screen.
 
 66
-00:05:09.462 --> 00:05:17.240
-<b>Line-ups</b> – Enter both line-ups with the “Line-up A” and “Line-up B” buttons and choose the game captain.
+00:05:11.687 --> 00:05:14.152
+Chapter 5 of 8 · Set 1
 
 67
-00:05:17.290 --> 00:05:21.070
-If you skip them, the walkthrough enters demo line-ups.
+00:05:14.202 --> 00:05:21.980
+<b>Line-ups</b> – Enter both line-ups with the “Line-up A” and “Line-up B” buttons and choose the game captain.
 
 68
-00:05:21.120 --> 00:05:24.271
-<b>Start set / Start rally</b> – At the service whistle.
+00:05:22.030 --> 00:05:25.805
+If you skip them, the walkthrough enters demo line-ups.
 
 69
-00:05:24.321 --> 00:05:31.420
-The first one of a set reads “Start set” and asks for the set's start time. Tap it.
+00:05:25.855 --> 00:05:29.005
+<b>Start set / Start rally</b> – At the service whistle.
 
 70
-00:05:31.470 --> 00:05:37.151
-<b>The point</b> – Tap the point button of the team that won the rally.
+00:05:29.055 --> 00:05:36.188
+The first one of a set reads “Start set” and asks for the set's start time. Tap it.
 
 71
-00:05:37.201 --> 00:05:42.952
-<b>Time-out / Substitution</b> – Tap the box to record one.
+00:05:36.238 --> 00:05:41.923
+<b>The point</b> – Tap the point button of the team that won the rally.
 
 72
-00:05:43.002 --> 00:05:46.157
-<b>The substitution dialog</b> – Who comes in, then who goes out:
+00:05:41.973 --> 00:05:47.739
+<b>Time-out / Substitution</b> – Tap the box to record one.
 
 73
-00:05:46.207 --> 00:05:51.933
-only legal players; several at once, then Confirm.
+00:05:47.789 --> 00:05:50.944
+<b>The substitution dialog</b> – Who comes in, then who goes out:
 
 74
-00:05:51.983 --> 00:05:55.418
-<b>Improper request / Delay warning</b> – The team sanctions;
+00:05:50.994 --> 00:05:56.719
+only legal players; several at once, then Confirm.
 
 75
-00:05:55.468 --> 00:05:59.082
-the next ones show up here too.
+00:05:56.769 --> 00:06:00.205
+<b>Improper request / Delay warning</b> – The team sanctions;
 
 76
-00:05:59.132 --> 00:06:04.649
-<b>A player</b> – Tap a player on court: substitution, libero, sanction, injury.
+00:06:00.255 --> 00:06:03.871
+the next ones show up here too.
 
 77
-00:06:04.699 --> 00:06:08.868
-<b>Decision change / Undo</b> – Give the point to the other team or
+00:06:03.921 --> 00:06:09.422
+<b>A player</b> – Tap a player on court: substitution, libero, sanction, injury.
 
 78
-00:06:08.918 --> 00:06:14.248
-replay it (the score before and after is shown), or undo.
+00:06:09.472 --> 00:06:13.641
+<b>Decision change / Undo</b> – Give the point to the other team or
 
 79
-00:06:14.298 --> 00:06:17.449
-<b>Match</b> – Rosters, history, set preview,
+00:06:13.691 --> 00:06:19.017
+replay it (the score before and after is shown), or undo.
 
 80
-00:06:17.499 --> 00:06:21.183
-corrections, show on a scoreboard, stop the match…
+00:06:19.067 --> 00:06:22.218
+<b>Match</b> – Rosters, history, set preview,
 
 81
-00:06:21.233 --> 00:06:23.288
-Chapter 6 of 8 · Set end · start of set 2
+00:06:22.268 --> 00:06:25.950
+corrections, show on a scoreboard, stop the match…
 
 82
-00:06:23.338 --> 00:06:26.981
-<b>Set end</b> – At 25 with two points ahead the app ends the set:
+00:06:26.000 --> 00:06:28.044
+Chapter 6 of 8 · Set end · start of set 2
 
 83
-00:06:27.031 --> 00:06:32.410
-confirm the end time, or “Decision change” if the last point was wrong.
+00:06:28.094 --> 00:06:31.737
+<b>Set end</b> – At 25 with two points ahead the app ends the set:
 
 84
-00:06:32.460 --> 00:06:38.859
-The rest of the set got demo rallies. Tap “Confirm”.
+00:06:31.787 --> 00:06:37.165
+confirm the end time, or “Decision change” if the last point was wrong.
 
 85
-00:06:38.909 --> 00:06:42.059
-<b>Start of set 2</b> – The teams change sides:
+00:06:37.215 --> 00:06:43.595
+The rest of the set got demo rallies. Tap “Confirm”.
 
 86
-00:06:42.109 --> 00:06:47.359
-enter the new line-ups, then Start set. The break runs on the screen.
+00:06:43.645 --> 00:06:46.795
+<b>Start of set 2</b> – The teams change sides:
 
 87
-00:06:47.409 --> 00:06:48.909
-Chapter 7 of 8 · Set 5
+00:06:46.845 --> 00:06:52.095
+enter the new line-ups, then Start set. The break runs on the screen.
 
 88
-00:06:48.959 --> 00:06:55.354
-<b>Skip to set 5</b> – Sets 2 to 4 get demo rallies, as if they were played (the scoresheet prints them), until it is 2:2.
+00:06:52.145 --> 00:06:53.649
+Chapter 7 of 8 · Set 5
 
 89
-00:06:55.404 --> 00:07:05.164
-Then set 5 goes on live.
+00:06:53.699 --> 00:07:00.094
+<b>Skip to set 5</b> – Sets 2 to 4 get demo rallies, as if they were played (the scoresheet prints them), until it is 2:2.
 
 90
-00:07:05.214 --> 00:07:09.279
-<b>Before set 5</b> – A new coin toss for the deciding set: “Switch sides”,
+00:07:00.144 --> 00:07:09.923
+Then set 5 goes on live.
 
 91
-00:07:09.329 --> 00:07:16.652
-“Switch serve”, then confirm the set 5 setup. Tap the confirm button.
+00:07:09.973 --> 00:07:14.037
+<b>Before set 5</b> – A new coin toss for the deciding set: “Switch sides”,
 
 92
-00:07:16.702 --> 00:07:20.736
-<b>Court switch at 8</b> – In set 5 the teams change courts at 8 points:
+00:07:14.087 --> 00:07:21.365
+“Switch serve”, then confirm the set 5 setup. Tap the confirm button.
 
 93
-00:07:20.786 --> 00:07:26.695
-the app asks, the line-ups stay. Tap “Switch courts”.
+00:07:21.415 --> 00:07:25.449
+<b>Court switch at 8</b> – In set 5 the teams change courts at 8 points:
 
 94
-00:07:26.745 --> 00:07:28.790
-Chapter 8 of 8 · Match end
+00:07:25.499 --> 00:07:31.379
+the app asks, the line-ups stay. Tap “Switch courts”.
 
 95
-00:07:28.840 --> 00:07:34.006
-<b>Match complete</b> – The winner, the results and the sanctions, as on the scoresheet.
+00:07:31.429 --> 00:07:33.500
+Chapter 8 of 8 · Match end
 
 96
-00:07:34.056 --> 00:07:38.643
-<b>Signatures</b> – The captains sign, then the scorers and the referees.
+00:07:33.550 --> 00:07:38.727
+<b>Match complete</b> – The winner, the results and the sanctions, as on the scoresheet.
 
 97
-00:07:38.693 --> 00:07:43.174
-A technical remark can be added for the administration.
+00:07:38.777 --> 00:07:43.357
+<b>Signatures</b> – The captains sign, then the scorers and the referees.
 
 98
-00:07:43.224 --> 00:07:49.414
-<b>Sign</b> – On the screen, or on the person's own phone.
+00:07:43.407 --> 00:07:47.896
+A technical remark can be added for the administration.
 
 99
-00:07:49.464 --> 00:07:53.167
-<b>Scoresheet</b> – Preview, print or save the scoresheet as a PDF.
+00:07:47.946 --> 00:07:54.116
+<b>Sign</b> – On the screen, or on the person's own phone.
 
 100
-00:07:53.217 --> 00:07:59.246
+00:07:54.166 --> 00:07:57.870
+<b>Scoresheet</b> – Preview, print or save the scoresheet as a PDF.
+
+101
+00:07:57.920 --> 00:08:03.934
 That's the whole match: well done.

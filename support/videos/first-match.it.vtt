@@ -1,401 +1,405 @@
 WEBVTT
 
 1
-00:00:00.770 --> 00:00:08.740
+00:00:00.768 --> 00:00:08.735
 <b>La tua prima partita</b> – Un tour guidato su una partita test, dalla home alla fine partita. Niente conta e niente viene inviato.
 
 2
-00:00:08.790 --> 00:00:15.429
+00:00:08.785 --> 00:00:15.430
 Nella home, la prima volta: «Prima volta qui? Fai il tour». Tocca «Inizia il tour».
 
 3
-00:00:15.479 --> 00:00:23.049
-<b>Nuova partita</b> – Una partita ufficiale. Con l'accesso il pulsante si chiama «Partita SV» e carichi la partita dal calendario di Swiss Volley;
+00:00:15.480 --> 00:00:20.542
+<b>Nuova partita</b> – Una partita ufficiale. «Partita SV» carica una partita dal calendario ufficiale:
 
 4
-00:00:23.099 --> 00:00:29.362
-senza account la partita resta su questo dispositivo.
+00:00:20.592 --> 00:00:26.546
+con l'accesso le partite della tua società; senza account, qualsiasi partita,
 
 5
-00:00:29.412 --> 00:00:34.428
-<b>Partita test</b> – Tutto funziona, niente conta. Questo tour si svolge su una partita test.
+00:00:26.596 --> 00:00:32.228
+e la partita resta su questo dispositivo. «Nuova partita» (senza accesso) ne avvia una vuota.
 
 6
-00:00:34.478 --> 00:00:39.862
-<b>Partita semplice</b> – Solo il punteggio e i numeri di maglia: niente rose, niente firme.
+00:00:32.278 --> 00:00:37.313
+<b>Partita test</b> – Tutto funziona, niente conta. Questo tour si svolge su una partita test.
 
 7
-00:00:39.912 --> 00:00:43.064
-<b>Ripristina partita</b> – Numero partita + PIN partita:
+00:00:37.363 --> 00:00:42.745
+<b>Partita semplice</b> – Solo il punteggio e i numeri di maglia: niente rose, niente firme.
 
 8
-00:00:43.114 --> 00:00:47.445
-continua una partita da un altro dispositivo, o recuperane una.
+00:00:42.795 --> 00:00:48.162
+<b>Ripristina partita</b> – Numero partita + PIN partita (o il codice di backup di una partita senza account):
 
 9
-00:00:47.495 --> 00:00:52.306
-<b>Opzioni</b> – Tema, il dito sui pulsanti, l'inserimento dei punti (scambi o gioco continuo),
+00:00:48.212 --> 00:00:52.194
+continuare una partita da un altro dispositivo, o recuperarla.
 
 10
-00:00:52.356 --> 00:00:55.877
-effetti e velocità, la pausa tra i set 2 e 3.
+00:00:52.244 --> 00:00:57.054
+<b>Opzioni</b> – Tema, il dito sui pulsanti, l'inserimento dei punti (scambi o gioco continuo),
 
 11
-00:00:55.927 --> 00:01:00.044
-<b>? in ogni schermata</b> – L'aiuto di quella schermata:
+00:00:57.104 --> 00:01:00.633
+effetti e velocità, la pausa tra i set.
 
 12
-00:01:00.094 --> 00:01:04.914
-brevi video, risposte e «Mostrami». Anche questo tour parte da lì.
+00:01:00.683 --> 00:01:04.801
+<b>? in ogni schermata</b> – L'aiuto di quella schermata:
 
 13
-00:01:04.964 --> 00:01:07.126
-Capitolo 2 di 8 · Configurazione partita
+00:01:04.851 --> 00:01:09.679
+brevi video, risposte e «Mostrami». Anche questo tour parte da lì.
 
 14
-00:01:07.176 --> 00:01:11.004
-<b>Indietro / Scheda punteggio / Opzioni</b> – Torna alla home (la partita resta lì),
+00:01:09.729 --> 00:01:11.885
+Capitolo 2 di 8 · Configurazione partita
 
 15
-00:01:11.054 --> 00:01:14.701
-l'anteprima del referto, le opzioni.
+00:01:11.935 --> 00:01:15.764
+<b>Indietro / Scheda punteggio / Opzioni</b> – Torna alla home (la partita resta lì),
 
 16
-00:01:14.751 --> 00:01:20.489
-<b>Info partita</b> – «Carica partita dal calendario» le compila dal calendario di Swiss Volley;
+00:01:15.814 --> 00:01:19.424
+l'anteprima del referto, le opzioni.
 
 17
-00:01:20.539 --> 00:01:24.133
-«Modifica» le cambia a mano.
+00:01:19.474 --> 00:01:25.189
+<b>Info partita</b> – «Carica partita dal calendario» le compila dal calendario di Swiss Volley;
 
 18
-00:01:24.183 --> 00:01:27.336
-<b>Le squadre</b> – Ogni squadra: il nome,
+00:01:25.239 --> 00:01:28.850
+«Modifica» le cambia a mano.
 
 19
-00:01:27.386 --> 00:01:32.415
-il colore della maglia e il numero di giocatori, libero e ufficiali di panchina.
+00:01:28.900 --> 00:01:32.062
+<b>Le squadre</b> – Ogni squadra: il nome,
 
 20
-00:01:32.465 --> 00:01:35.620
-<b>Sorteggio</b> – Si accende quando tutto è completo.
+00:01:32.112 --> 00:01:37.150
+il colore della maglia e il numero di giocatori, libero e ufficiali di panchina.
 
 21
-00:01:35.670 --> 00:01:39.182
-Se è grigio, il «!» giallo ti dice cosa manca.
+00:01:37.200 --> 00:01:40.354
+<b>Sorteggio</b> – Si accende quando tutto è completo.
 
 22
-00:01:39.232 --> 00:01:42.518
-<b>Modifica roster</b> – Apre la rosa della squadra.
+00:01:40.404 --> 00:01:44.018
+Se è grigio, il «!» giallo ti dice cosa manca.
 
 23
-00:01:42.568 --> 00:01:47.562
-Toccalo: il prossimo capitolo mostra tutti i modi di inserire la rosa.
+00:01:44.068 --> 00:01:47.362
+<b>Modifica roster</b> – Apre la rosa della squadra.
 
 24
-00:01:47.612 --> 00:01:49.870
-Capitolo 3 di 8 · Rose: tutti i modi
+00:01:47.412 --> 00:01:52.510
+Toccalo: il prossimo capitolo mostra tutti i modi di inserire la rosa.
 
 25
-00:01:49.920 --> 00:01:54.397
-<b>Inserisci i giocatori</b> – Numero, cognome, nome, Licenza/DDN, libero, C, poi Aggiungi.
+00:01:52.560 --> 00:01:54.766
+Capitolo 3 di 8 · Rose: tutti i modi
 
 26
-00:01:54.447 --> 00:01:58.068
-Il numero può aspettare: il sorteggio lo aspetta.
+00:01:54.816 --> 00:01:59.277
+<b>Inserisci i giocatori</b> – Numero, cognome, nome, Licenza/DDN, libero, C, poi Aggiungi.
 
 27
-00:01:58.118 --> 00:02:01.276
-<b>Carica PDF</b> – Importazione rosa › «PDF»:
+00:01:59.327 --> 00:02:02.951
+Il numero può aspettare: il sorteggio lo aspetta.
 
 28
-00:02:01.326 --> 00:02:06.050
-il PDF della rosa della squadra o l'Einsatzliste, da questo dispositivo.
+00:02:03.001 --> 00:02:06.162
+<b>Carica PDF</b> – Importazione rosa › «PDF»:
 
 29
-00:02:06.100 --> 00:02:10.691
-<b>Foto della lista</b> – Una foto dell'Einsatzliste stampata: prima la lingua della lista,
+00:02:06.212 --> 00:02:10.949
+il PDF della rosa della squadra o l'Einsatzliste, da questo dispositivo.
 
 30
-00:02:10.741 --> 00:02:15.733
-poi «Scatta una foto» o «Scegli un’immagine», sistema gli angoli, «Leggi la lista».
+00:02:10.999 --> 00:02:15.574
+<b>Foto della lista</b> – Una foto dell'Einsatzliste stampata: prima la lingua della lista,
 
 31
-00:02:15.783 --> 00:02:20.591
-I giocatori vanno direttamente nella rosa; i campi da controllare vi sono segnalati,
+00:02:15.624 --> 00:02:20.626
+poi «Scatta una foto» o «Scegli un’immagine», sistema gli angoli, «Leggi la lista».
 
 32
-00:02:20.641 --> 00:02:25.799
-e «Annulla importazione» rimette la rosa com'era. Qui non si fotografa nulla.
+00:02:20.676 --> 00:02:25.485
+I giocatori vanno direttamente nella rosa; i campi da controllare vi sono segnalati,
 
 33
-00:02:25.849 --> 00:02:30.560
-<b>Remoto</b> – L'allenatore carica la rosa su roster.openvolley.app con il tuo PIN per upload,
+00:02:25.535 --> 00:02:30.700
+e «Annulla importazione» rimette la rosa com'era. Qui non si fotografa nulla.
 
 34
-00:02:30.610 --> 00:02:34.291
-o la invia dalla pagina manager.
+00:02:30.750 --> 00:02:35.474
+<b>Remoto</b> – L'allenatore carica la rosa su roster.openvolley.app con il tuo PIN per upload,
 
 35
-00:02:34.341 --> 00:02:40.114
-Tocca «Remoto» in «Importazione rosa»: ti aspetta un caricamento demo.
+00:02:35.524 --> 00:02:39.205
+o la invia dalla pagina manager.
 
 36
-00:02:40.164 --> 00:02:45.000
-<b>Roster caricata</b> – La rosa caricata con i suoi giocatori e ufficiali di panchina.
+00:02:39.255 --> 00:02:44.998
+Tocca «Remoto» in «Importazione rosa»: ti aspetta un caricamento demo.
 
 37
-00:02:45.050 --> 00:02:53.963
-«Anteprima» la mostra, «Accetta» la prende, «Rifiuta» la mette da parte. Tocca «Accetta».
+00:02:45.048 --> 00:02:49.886
+<b>Roster caricata</b> – La rosa caricata con i suoi giocatori e ufficiali di panchina.
 
 38
-00:02:54.013 --> 00:02:57.312
-<b>Carica squadra salvata</b> – Con l'accesso: una squadra del tuo account,
+00:02:49.936 --> 00:02:58.780
+«Anteprima» la mostra, «Accetta» la prende, «Rifiuta» la mette da parte. Tocca «Accetta».
 
 39
-00:02:57.362 --> 00:03:02.227
-con i suoi giocatori e i loro numeri.
+00:02:58.830 --> 00:03:02.122
+<b>Carica squadra salvata</b> – Con l'accesso: una squadra del tuo account,
 
 40
-00:03:02.277 --> 00:03:08.496
-Qui una squadra demo, niente arriva da un server. Tocca «Carica squadra salvata».
+00:03:02.172 --> 00:03:07.046
+con i suoi giocatori e i loro numeri.
 
 41
-00:03:08.546 --> 00:03:16.512
-<b>Scegli la squadra</b> – Tocca la squadra demo: sostituisce la rosa (l'app chiede prima).
+00:03:07.096 --> 00:03:13.330
+Qui una squadra demo, niente arriva da un server. Tocca «Carica squadra salvata».
 
 42
-00:03:16.562 --> 00:03:20.250
-<b>Aggiungi dalla società</b> – Con l'accesso: le liste licenze della tua società.
+00:03:13.380 --> 00:03:21.331
+<b>Scegli la squadra</b> – Tocca la squadra demo: sostituisce la rosa (l'app chiede prima).
 
 43
-00:03:20.300 --> 00:03:24.535
-Tocca «Aggiungi dalla società».
+00:03:21.381 --> 00:03:25.070
+<b>Aggiungi dalla società</b> – Con l'accesso: le liste licenze della tua società.
 
 44
-00:03:24.585 --> 00:03:27.988
-<b>I giocatori della tua società</b> – Spunta chi gioca, poi aggiungili.
+00:03:25.120 --> 00:03:29.353
+Tocca «Aggiungi dalla società».
 
 45
-00:03:28.038 --> 00:03:34.508
-Un giocatore che la squadra salvata conosce arriva con il numero; gli altri ne hanno bisogno di uno nel campo #.
+00:03:29.403 --> 00:03:32.806
+<b>I giocatori della tua società</b> – Spunta chi gioca, poi aggiungili.
 
 46
-00:03:34.558 --> 00:03:41.818
-Lo scudo su una riga mostra chi è negli elenchi della società.
+00:03:32.856 --> 00:03:39.334
+Un giocatore che la squadra salvata conosce arriva con il numero; gli altri ne hanno bisogno di uno nel campo #.
 
 47
-00:03:41.868 --> 00:03:47.857
-<b>Scegli i giocatori</b> – Spunta chi gioca tra i giocatori che l'app conosce per questa squadra, poi «Usa n giocatori».
+00:03:39.384 --> 00:03:46.622
+Lo scudo su una riga mostra chi è negli elenchi della società.
 
 48
-00:03:47.907 --> 00:03:53.703
-Tocca «Scegli i giocatori».
+00:03:46.672 --> 00:03:52.659
+<b>Scegli i giocatori</b> – Spunta chi gioca tra i giocatori che l'app conosce per questa squadra, poi «Usa n giocatori».
 
 49
-00:03:53.753 --> 00:04:00.375
-<b>I giocatori conosciuti</b> – L'elenco dei giocatori conosciuti: spunta, togli la spunta, «Tutti».
+00:03:52.709 --> 00:03:58.478
+Tocca «Scegli i giocatori».
 
 50
-00:04:00.425 --> 00:04:03.575
-<b>Carica rosa TEST / Elimina rosa</b> – In una partita test:
+00:03:58.528 --> 00:04:05.130
+<b>I giocatori conosciuti</b> – L'elenco dei giocatori conosciuti: spunta, togli la spunta, «Tutti».
 
 51
-00:04:03.625 --> 00:04:08.256
-giocatori inventati per provare tutto. Elimina rosa svuota l'elenco.
+00:04:05.180 --> 00:04:08.331
+<b>Carica rosa TEST / Elimina rosa</b> – In una partita test:
 
 52
-00:04:08.306 --> 00:04:11.461
-<b>Altri modi</b> – In modalità Global le rose arrivano da Excel.
+00:04:08.381 --> 00:04:13.028
+giocatori inventati per provare tutto. Elimina rosa svuota l'elenco.
 
 53
-00:04:11.511 --> 00:04:17.424
-Una partita ripristinata porta le sue rose, e durante la partita «Rose» le cambia.
+00:04:13.078 --> 00:04:16.233
+<b>Altri modi</b> – In modalità Global le rose arrivano da Excel.
 
 54
-00:04:17.474 --> 00:04:21.270
-<b>Conferma</b> – Salva la rosa e torna alla configurazione partita.
+00:04:16.283 --> 00:04:22.196
+Una partita ripristinata porta le sue rose, e durante la partita «Rose» le cambia.
 
 55
-00:04:21.320 --> 00:04:26.536
-«Indietro» lascia la rosa com'era. Tocca «Conferma».
+00:04:22.246 --> 00:04:26.042
+<b>Conferma</b> – Salva la rosa e torna alla configurazione partita.
 
 56
-00:04:26.586 --> 00:04:28.771
-Capitolo 4 di 8 · Sorteggio
+00:04:26.092 --> 00:04:31.304
+«Indietro» lascia la rosa com'era. Tocca «Conferma».
 
 57
-00:04:28.821 --> 00:04:32.891
-<b>Registra il sorteggio</b> – Quale squadra è A (a sinistra)
+00:04:31.354 --> 00:04:33.552
+Capitolo 4 di 8 · Sorteggio
 
 58
-00:04:32.941 --> 00:04:36.783
-e chi serve per primo: «Inverti squadre» e «Inverti servizio».
+00:04:33.602 --> 00:04:37.672
+<b>Registra il sorteggio</b> – Quale squadra è A (a sinistra)
 
 59
-00:04:36.833 --> 00:04:39.996
-<b>Mostra rosa</b> – Ultime modifiche:
+00:04:37.722 --> 00:04:41.671
+e chi serve per primo: «Inverti squadre» e «Inverti servizio».
 
 60
-00:04:40.046 --> 00:04:44.182
-aggiungi o elimina un giocatore o un ufficiale di panchina.
+00:04:41.721 --> 00:04:44.880
+<b>Mostra rosa</b> – Ultime modifiche:
 
 61
-00:04:44.232 --> 00:04:47.871
-<b>Firma A / Firma B</b> – Capitano e allenatore firmano qui,
+00:04:44.930 --> 00:04:48.951
+aggiungi o elimina un giocatore o un ufficiale di panchina.
 
 62
-00:04:47.921 --> 00:04:51.549
-o più tardi durante il riscaldamento.
+00:04:49.001 --> 00:04:52.640
+<b>Firma A / Firma B</b> – Capitano e allenatore firmano qui,
 
 63
-00:04:51.599 --> 00:04:57.513
-<b>Conferma il sorteggio</b> – Toccalo, controlla le squadre, i loro lati e il primo servizio e conferma.
+00:04:52.690 --> 00:04:56.296
+o più tardi durante il riscaldamento.
 
 64
-00:04:57.563 --> 00:05:06.902
-Poi i controlli della connessione e la schermata del punteggio.
+00:04:56.346 --> 00:05:02.234
+<b>Conferma il sorteggio</b> – Toccalo, controlla le squadre, i loro lati e il primo servizio e conferma.
 
 65
-00:05:06.952 --> 00:05:09.412
-Capitolo 5 di 8 · Set 1
+00:05:02.284 --> 00:05:11.637
+Poi i controlli della connessione e la schermata del punteggio.
 
 66
-00:05:09.462 --> 00:05:17.240
-<b>Formazioni</b> – Inserisci le due formazioni con i pulsanti «Formazione A» e «Formazione B» e scegli il capitano in gioco.
+00:05:11.687 --> 00:05:14.152
+Capitolo 5 di 8 · Set 1
 
 67
-00:05:17.290 --> 00:05:21.070
-Altrimenti il tour inserisce formazioni demo.
+00:05:14.202 --> 00:05:21.980
+<b>Formazioni</b> – Inserisci le due formazioni con i pulsanti «Formazione A» e «Formazione B» e scegli il capitano in gioco.
 
 68
-00:05:21.120 --> 00:05:24.271
-<b>Inizia set / Inizia scambio</b> – Al fischio del servizio.
+00:05:22.030 --> 00:05:25.805
+Altrimenti il tour inserisce formazioni demo.
 
 69
-00:05:24.321 --> 00:05:31.420
-Il primo di un set si chiama «Inizia set» e chiede l'ora d'inizio del set. Toccalo.
+00:05:25.855 --> 00:05:29.005
+<b>Inizia set / Inizia scambio</b> – Al fischio del servizio.
 
 70
-00:05:31.470 --> 00:05:37.151
-<b>Il punto</b> – Tocca il pulsante del punto della squadra che ha vinto lo scambio.
+00:05:29.055 --> 00:05:36.188
+Il primo di un set si chiama «Inizia set» e chiede l'ora d'inizio del set. Toccalo.
 
 71
-00:05:37.201 --> 00:05:42.952
-<b>Timeout / Sostituzione</b> – Tocca la casella per registrarne uno.
+00:05:36.238 --> 00:05:41.923
+<b>Il punto</b> – Tocca il pulsante del punto della squadra che ha vinto lo scambio.
 
 72
-00:05:43.002 --> 00:05:46.157
-<b>La finestra della sostituzione</b> – Chi entra, poi chi esce:
+00:05:41.973 --> 00:05:47.739
+<b>Timeout / Sostituzione</b> – Tocca la casella per registrarne uno.
 
 73
-00:05:46.207 --> 00:05:51.933
-solo giocatori ammessi; anche più insieme, poi Conferma.
+00:05:47.789 --> 00:05:50.944
+<b>La finestra della sostituzione</b> – Chi entra, poi chi esce:
 
 74
-00:05:51.983 --> 00:05:55.418
-<b>Richiesta impropria / Avvertimento per ritardo</b> – Le sanzioni di squadra;
+00:05:50.994 --> 00:05:56.719
+solo giocatori ammessi; anche più insieme, poi Conferma.
 
 75
-00:05:55.468 --> 00:05:59.082
-anche le successive compaiono qui.
+00:05:56.769 --> 00:06:00.205
+<b>Richiesta impropria / Avvertimento per ritardo</b> – Le sanzioni di squadra;
 
 76
-00:05:59.132 --> 00:06:04.649
-<b>Un giocatore</b> – Tocca un giocatore in campo: sostituzione, libero, sanzione, infortunio.
+00:06:00.255 --> 00:06:03.871
+anche le successive compaiono qui.
 
 77
-00:06:04.699 --> 00:06:08.868
-<b>Cambio decisione / Annulla</b> – Dai il punto all'altra squadra o fai
+00:06:03.921 --> 00:06:09.422
+<b>Un giocatore</b> – Tocca un giocatore in campo: sostituzione, libero, sanzione, infortunio.
 
 78
-00:06:08.918 --> 00:06:14.248
-ripetere lo scambio (si vede il punteggio prima e dopo), oppure annulla.
+00:06:09.472 --> 00:06:13.641
+<b>Cambio decisione / Annulla</b> – Dai il punto all'altra squadra o fai
 
 79
-00:06:14.298 --> 00:06:17.449
-<b>Partita</b> – Rose, cronologia, anteprima del set,
+00:06:13.691 --> 00:06:19.017
+ripetere lo scambio (si vede il punteggio prima e dopo), oppure annulla.
 
 80
-00:06:17.499 --> 00:06:21.183
-correzioni, mostra su un tabellone, interrompi partita…
+00:06:19.067 --> 00:06:22.218
+<b>Partita</b> – Rose, cronologia, anteprima del set,
 
 81
-00:06:21.233 --> 00:06:23.288
-Capitolo 6 di 8 · Fine del set · inizio del set 2
+00:06:22.268 --> 00:06:25.950
+correzioni, mostra su un tabellone, interrompi partita…
 
 82
-00:06:23.338 --> 00:06:26.981
-<b>Fine del set</b> – A 25 con due punti di vantaggio l'app chiude il set:
+00:06:26.000 --> 00:06:28.044
+Capitolo 6 di 8 · Fine del set · inizio del set 2
 
 83
-00:06:27.031 --> 00:06:32.410
-conferma l'ora di fine, o «Cambio decisione» se l'ultimo punto era sbagliato.
+00:06:28.094 --> 00:06:31.737
+<b>Fine del set</b> – A 25 con due punti di vantaggio l'app chiude il set:
 
 84
-00:06:32.460 --> 00:06:38.859
-Il resto del set è stato riempito con scambi demo. Tocca «Conferma».
+00:06:31.787 --> 00:06:37.165
+conferma l'ora di fine, o «Cambio decisione» se l'ultimo punto era sbagliato.
 
 85
-00:06:38.909 --> 00:06:42.059
-<b>Inizio del set 2</b> – Le squadre cambiano lato:
+00:06:37.215 --> 00:06:43.595
+Il resto del set è stato riempito con scambi demo. Tocca «Conferma».
 
 86
-00:06:42.109 --> 00:06:47.359
-inserisci le nuove formazioni, poi Inizia set. La pausa scorre sullo schermo.
+00:06:43.645 --> 00:06:46.795
+<b>Inizio del set 2</b> – Le squadre cambiano lato:
 
 87
-00:06:47.409 --> 00:06:48.909
-Capitolo 7 di 8 · Set 5
+00:06:46.845 --> 00:06:52.095
+inserisci le nuove formazioni, poi Inizia set. La pausa scorre sullo schermo.
 
 88
-00:06:48.959 --> 00:06:55.354
-<b>Salta al set 5</b> – I set da 2 a 4 ricevono scambi demo, come se fossero stati giocati (il referto li stampa), fino al 2:2.
+00:06:52.145 --> 00:06:53.649
+Capitolo 7 di 8 · Set 5
 
 89
-00:06:55.404 --> 00:07:05.164
-Poi il set 5 continua dal vivo.
+00:06:53.699 --> 00:07:00.094
+<b>Salta al set 5</b> – I set da 2 a 4 ricevono scambi demo, come se fossero stati giocati (il referto li stampa), fino al 2:2.
 
 90
-00:07:05.214 --> 00:07:09.279
-<b>Prima del set 5</b> – Un nuovo sorteggio per il set decisivo:
+00:07:00.144 --> 00:07:09.923
+Poi il set 5 continua dal vivo.
 
 91
-00:07:09.329 --> 00:07:16.652
-«Inverti lati», «Inverti servizio», poi «Conferma set 5». Tocca questo pulsante.
+00:07:09.973 --> 00:07:14.037
+<b>Prima del set 5</b> – Un nuovo sorteggio per il set decisivo:
 
 92
-00:07:16.702 --> 00:07:20.736
-<b>Cambio campo a 8</b> – Nel set 5 le squadre cambiano campo a 8 punti:
+00:07:14.087 --> 00:07:21.365
+«Inverti lati», «Inverti servizio», poi «Conferma set 5». Tocca questo pulsante.
 
 93
-00:07:20.786 --> 00:07:26.695
-l'app chiede, le formazioni restano. Tocca «Inverti campo».
+00:07:21.415 --> 00:07:25.449
+<b>Cambio campo a 8</b> – Nel set 5 le squadre cambiano campo a 8 punti:
 
 94
-00:07:26.745 --> 00:07:28.790
-Capitolo 8 di 8 · Fine partita
+00:07:25.499 --> 00:07:31.379
+l'app chiede, le formazioni restano. Tocca «Inverti campo».
 
 95
-00:07:28.840 --> 00:07:34.006
-<b>Partita terminata</b> – Il vincitore, i risultati e le sanzioni, come sul referto.
+00:07:31.429 --> 00:07:33.500
+Capitolo 8 di 8 · Fine partita
 
 96
-00:07:34.056 --> 00:07:38.643
-<b>Firme</b> – Firmano i capitani, poi i segnapunti e gli arbitri.
+00:07:33.550 --> 00:07:38.727
+<b>Partita terminata</b> – Il vincitore, i risultati e le sanzioni, come sul referto.
 
 97
-00:07:38.693 --> 00:07:43.174
-Si può aggiungere un'osservazione tecnica per l'amministrazione.
+00:07:38.777 --> 00:07:43.357
+<b>Firme</b> – Firmano i capitani, poi i segnapunti e gli arbitri.
 
 98
-00:07:43.224 --> 00:07:49.414
-<b>Firma</b> – Sullo schermo, o sul telefono della persona.
+00:07:43.407 --> 00:07:47.896
+Si può aggiungere un'osservazione tecnica per l'amministrazione.
 
 99
-00:07:49.464 --> 00:07:53.167
-<b>eScoresheet</b> – Visualizza, stampa o salva il referto in PDF.
+00:07:47.946 --> 00:07:54.116
+<b>Firma</b> – Sullo schermo, o sul telefono della persona.
 
 100
-00:07:53.217 --> 00:07:59.246
+00:07:54.166 --> 00:07:57.870
+<b>eScoresheet</b> – Visualizza, stampa o salva il referto in PDF.
+
+101
+00:07:57.920 --> 00:08:03.934
 Questa è tutta la partita: ben fatto.
