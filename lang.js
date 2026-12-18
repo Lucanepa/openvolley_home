@@ -1,13 +1,11 @@
 // openvolley.app: the language of the pages. One script for every page;
 // build.sh copies it to /lang.js and the page builders load it in the head.
 //
-// The first visit is detected only on a language-neutral entry page, marked
-// <html data-lang-entry>:
-//   "always" (home): the saved choice, else the first of navigator.languages
-//     whose base language is de, fr, it or en (else en), opens that page's
-//     hreflang alternate in that language when the page has one.
-//   "hash" (/support, where the app's "?" links land as /support#scoring): the
-//     same, only with a #hash or ?lang=xx in the URL.
+// The first visit is detected only on an entry page, marked
+// <html data-lang-entry> (home, /support): the saved choice, else the first of
+// navigator.languages whose base language is de, fr, it or en (else en), opens
+// that page's hreflang alternate in that language when the page has one. A
+// #hash stays on the address (the app's "?" links land as /support#scoring).
 // Pages of one language (/de/..., /en/..., any explicit URL) are never
 // redirected. Nothing is decided from the IP or the User-Agent: crawlers see
 // every language through the hreflang alternates.
@@ -68,10 +66,7 @@
     if (!mode) return '';
     var m = /[?&]lang=([a-zA-Z]{2})(?=&|$)/.exec(ctx.loc.search);
     var want = m ? valid(m[1].toLowerCase()) : '';
-    if (!want && (mode === 'always' || ctx.loc.hash)) {
-      want = stored(ctx.storage) || detect(ctx.languages);
-    }
-    if (!want) return '';
+    if (!want) want = stored(ctx.storage) || detect(ctx.languages);
     remember(ctx.storage, want);
     if (want === html.lang) return '';
     var path = alternatePath(ctx.doc, want, ctx.loc.href);

@@ -7,7 +7,8 @@ in four languages and copies the videos (and the guide PDFs listed in
 
 | Language | Page |
 |---|---|
-| DE | /support |
+| entry | /support |
+| DE | /de/support |
 | EN | /en/support |
 | FR | /fr/support |
 | IT | /it/support |
@@ -34,9 +35,10 @@ Above the sections, "Your first match" (`#first-match`): the app's walkthrough
 long video, with its chapters. Each chapter in the list starts the video there
 (`support.js`); the player also gets the chapters as a `kind="chapters"` track.
 
-The app's "?" help links to `https://openvolley.app/support#<id>`. The German
-page at the root sends such a link (or `?lang=en|fr|it`) on to the reader's
-language, unless they picked one with the language switch.
+The app's "?" help links to `https://openvolley.app/support#<id>`. `/support`
+is the entry: a copy of the German page (canonical `/de/support`) that sends
+every visit, with or without `#<id>` (or `?lang=en|fr|it`), on to the reader's
+language: the one they picked with the language switch, else the browser's.
 
 ## Files
 

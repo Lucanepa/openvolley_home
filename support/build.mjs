@@ -30,9 +30,12 @@ if (!OUT) {
 
 const SITE = 'https://openvolley.app';
 const LANGS = ['de', 'en', 'fr', 'it'];
-// German at the root like the legal pages. The app's "?" help links to
-// /support#<id>; the root page sends such a link on to the reader's language.
-export const ROUTES = { de: '/support', en: '/en/support', fr: '/fr/support', it: '/it/support' };
+// One page per language. /support itself is the entry (the app's "?" help
+// links to /support#<id>, people type it): a copy of the German page that
+// lang.js sends on to the reader's language (owner 18.12.2026: every page
+// picks the browser's language).
+export const ROUTES = { de: '/de/support', en: '/en/support', fr: '/fr/support', it: '/it/support' };
+const ENTRY = '/support';
 const VIDEO_URL = '/support/videos';
 const GUIDE_URL = '/support/guides';
 const DICTATION_URL = 'https://app.openvolley.app/dictate/';
@@ -972,7 +975,7 @@ function contactHtml(sections, lang, ui) {
       </section>`;
 }
 
-function page(lang, data) {
+function page(lang, data, { entry = false } = {}) {
   const ui = UI[lang];
   const { help, videos, firstMatch } = data;
   const url = SITE + ROUTES[lang];
@@ -1008,7 +1011,7 @@ function page(lang, data) {
   };
 
   return `<!DOCTYPE html>
-<html lang="${lang}"${lang === 'de' ? ' data-lang-entry="hash"' : ''}>
+<html lang="${lang}"${entry ? ' data-lang-entry="always"' : ''}>
 
 <head>
   <meta charset="UTF-8">
@@ -1019,7 +1022,7 @@ function page(lang, data) {
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="${url}">
 ${alternates}
-  <link rel="alternate" hreflang="x-default" href="${SITE}${ROUTES.de}">
+  <link rel="alternate" hreflang="x-default" href="${SITE}${ENTRY}">
   <script src="/lang.js"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -1165,6 +1168,8 @@ function build() {
     mkdirSync(dirname(outFile), { recursive: true });
     writeFileSync(outFile, page(lang, data));
   }
+  // the entry: German for a German reader, everyone else is sent on (canonical: the German page)
+  writeFileSync(join(OUT, `${ENTRY.slice(1)}.html`), page('de', data, { entry: true }));
 
   // The videos at /support/videos/<id>.mp4 (the app streams them from there too)
   const videoDir = join(OUT, VIDEO_URL.slice(1));
