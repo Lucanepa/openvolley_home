@@ -1,37 +1,37 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:04.598
+00:00:00.000 --> 00:00:04.594
 Installer l'eScoresheet : openvolley.app → "Download".
 
 2
-00:00:04.648 --> 00:00:07.926
+00:00:04.644 --> 00:00:07.922
 L'application de bureau pour Windows, macOS et Linux, l'application pour tablettes Android.
 
 3
-00:00:07.976 --> 00:00:11.460
+00:00:07.972 --> 00:00:11.456
 Windows peut avertir d'une nouvelle application : "Informations complémentaires" → "Exécuter quand même".
 
 4
-00:00:11.510 --> 00:00:14.608
+00:00:11.506 --> 00:00:14.587
 Linux (APT) et Android (F-Droid) se mettent à jour tout seuls.
 
 5
-00:00:14.658 --> 00:00:16.814
+00:00:14.637 --> 00:00:16.795
 Sans installation : la même application tourne dans le navigateur.
 
 6
-00:00:16.864 --> 00:00:20.542
+00:00:16.845 --> 00:00:20.523
 L'accueil renvoie à la page de téléchargement : "Télécharger OpenVolley".
 
 7
-00:00:20.592 --> 00:00:23.146
+00:00:20.573 --> 00:00:23.131
 Une nouvelle version : "Mise à jour disponible !"
 
 8
-00:00:23.196 --> 00:00:30.196
+00:00:23.181 --> 00:00:30.181
 "Actualiser pour mettre à jour" la charge. Entre deux matchs, pas pendant un match.
 
 9
-00:00:30.933 --> 00:00:35.283
+00:00:31.017 --> 00:00:35.374
 L'application de bureau se met à jour elle-même : "La mise à jour … est prête". Elle s'installe quand tu quittes OpenVolley.

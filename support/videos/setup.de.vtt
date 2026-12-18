@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.757
+00:00:00.001 --> 00:00:02.758
 Spiel einrichten: Spielinfo, beide Teams, dann die Auslosung.
 
 2
-00:00:02.807 --> 00:00:05.395
+00:00:02.808 --> 00:00:05.404
 Offizielles Spiel: "Spiel aus dem Spielplan laden" füllt alles aus.
 
 3
-00:00:05.445 --> 00:00:12.445
+00:00:05.454 --> 00:00:12.454
 "Bearbeiten": Datum, Halle, Schiedsrichter, Schreiber, Linienrichter und Spielmodus.
 
 4
-00:00:14.499 --> 00:00:16.856
+00:00:14.460 --> 00:00:16.782
 "Kader bearbeiten": Spieler, Liberos, Kapitän und Bankoffizielle.
 
 5
-00:00:16.906 --> 00:00:23.906
+00:00:16.832 --> 00:00:23.832
 Neuer Spieler: Nummer, Name, Lizenznummer (oder Geburtsdatum), dann "Hinzufügen".
 
 6
-00:00:26.303 --> 00:00:29.756
+00:00:26.100 --> 00:00:29.532
 In der Libero-Spalte stehen L1 und L2, "C" markiert den Kapitän.
 
 7
-00:00:29.806 --> 00:00:32.793
+00:00:29.582 --> 00:00:32.568
 "Kader-Import": ein Schalter, "Remote", "PDF" oder "Foto". Nur der gewählte Weg wird angezeigt.
 
 8
-00:00:32.843 --> 00:00:37.047
+00:00:32.618 --> 00:00:36.820
 "PDF": Das Kader-PDF des Teams oder die Einsatzliste, von diesem Gerät.
 
 9
-00:00:37.097 --> 00:00:41.929
+00:00:36.870 --> 00:00:41.674
 "Foto": zuerst die "Sprache der Liste", dann "Foto aufnehmen" oder "Bild wählen".
 
 10
-00:00:41.979 --> 00:00:46.245
+00:00:41.724 --> 00:00:45.990
 Die Spieler kommen direkt in den Kader, zu prüfende Felder sind markiert.
 
 11
-00:00:46.295 --> 00:00:50.711
+00:00:46.040 --> 00:00:50.523
 Trainer können ihren Kader selbst senden: "Remote" zeigt die Upload-PIN.
 
 12
-00:00:50.761 --> 00:00:54.043
+00:00:50.573 --> 00:00:53.890
 Unter den Spielern: die Bankoffiziellen.
 
 13
-00:00:54.093 --> 00:00:56.328
+00:00:53.940 --> 00:00:56.178
 "Bestätigen" speichert den Kader.
 
 14
-00:00:56.378 --> 00:01:01.036
+00:00:56.228 --> 00:01:00.896
 Tippe auf ein Trikot, um die Teamfarbe zu ändern.
 
 15
-00:01:01.086 --> 00:01:05.117
+00:01:00.946 --> 00:01:04.962
 Alles bereit: "Auslosung".

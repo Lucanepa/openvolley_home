@@ -54,7 +54,7 @@ const FIRST_MATCH = 'first-match';
 const FIRST_MATCH_TARGET_BYTES = 24 * 1000 * 1000;
 
 // The guide PDFs listed in the guides block and copied to /support/guides:
-// the Quick guide of 26.11.9 (openvolley repository, escoresheet/docs/guides/
+// the Quick guide of 26.12.7 (openvolley repository, escoresheet/docs/guides/
 // quick-guide, invented names only), one per language; each page lists the
 // one in its own language.
 const GUIDES = [
@@ -166,7 +166,7 @@ const UI = {
       scorers: { title: 'Tag 1 für Schreiber:innen', desc: 'Eine Seite für Schreiber:innen: zu Hause üben, das Spiel in der Halle erstellen, Kader, Auslosung, Unterschriften und Abschluss.' },
       clubs: { title: 'Tag 1 für Vereine', desc: 'Für Vereinsverantwortliche: Konto ja oder nein, einmal einrichten, Schreiber:innen einladen, Datenschutz.' },
       localServer: { title: 'Tablets in der Halle mit der Desktop-App', desc: 'Die Desktop-App als lokaler Server: Tablets im WLAN der Halle oder im WLAN des Laptops verbinden, was ohne Internet passiert und was hilft, wenn etwas nicht geht.' },
-      quick: { title: 'Kurzanleitung', desc: 'Das eScoresheet Schritt für Schritt, vom ersten Öffnen bis zum Spielende (OpenVolley 26.11.9).' },
+      quick: { title: 'Kurzanleitung', desc: 'Das eScoresheet Schritt für Schritt, vom ersten Öffnen bis zum Spielende (OpenVolley 26.12.7).' },
       rollout: { title: 'Roll-out-Info', desc: 'Was das eScoresheet bietet und die nächsten Schritte der Einführung.' },
       dictation: { title: 'Diktat zum Testspiel', desc: 'Video und Schritte zum Mitschreiben im Testspiel, mit Endresultat und Druckversion.' },
     },
@@ -277,7 +277,7 @@ const UI = {
       scorers: { title: 'Day one for scorers', desc: 'One page for scorers: practise at home, create the match in the hall, rosters, coin toss, signatures and closing the match.' },
       clubs: { title: 'Day one for clubs', desc: 'For club managers: account or not, the one-time setup, inviting scorers, data protection.' },
       localServer: { title: 'Tablets in the hall with the desktop app', desc: 'The desktop app as the local server: connect the tablets on the hall Wi-Fi or the laptop’s own Wi-Fi, what happens without internet, and what helps when something does not work.' },
-      quick: { title: 'Quick guide', desc: 'The eScoresheet step by step, from the first open to the match end (OpenVolley 26.11.9).' },
+      quick: { title: 'Quick guide', desc: 'The eScoresheet step by step, from the first open to the match end (OpenVolley 26.12.7).' },
       rollout: { title: 'Roll-out info', desc: 'What the eScoresheet offers and the next steps of the roll-out.' },
       dictation: { title: 'Test match dictation', desc: 'Video and steps to score along in the test match, with the end result and a printable list.' },
     },
@@ -384,7 +384,7 @@ const UI = {
     guidesTitle: 'Guides et téléchargements',
     guidesLead: 'Les applications à installer et quelle application va sur quel appareil.',
     guides: {
-      quick: { title: 'Guide rapide', desc: 'L’eScoresheet pas à pas, de la première ouverture à la fin du match (OpenVolley 26.11.9).' },
+      quick: { title: 'Guide rapide', desc: 'L’eScoresheet pas à pas, de la première ouverture à la fin du match (OpenVolley 26.12.7).' },
       rollout: { title: 'Infos sur le déploiement', desc: 'Ce que propose l’eScoresheet et les prochaines étapes du déploiement.' },
       dictation: { title: 'Dictée du match test', desc: 'Vidéo et étapes pour scorer en même temps dans le match test, avec le résultat final et une version imprimable.' },
     },
@@ -490,7 +490,7 @@ const UI = {
     guidesTitle: 'Guide e download',
     guidesLead: 'Le app da installare e quale app va su quale dispositivo.',
     guides: {
-      quick: { title: 'Guida rapida', desc: 'L’eScoresheet passo per passo, dalla prima apertura alla fine della partita (OpenVolley 26.11.9).' },
+      quick: { title: 'Guida rapida', desc: 'L’eScoresheet passo per passo, dalla prima apertura alla fine della partita (OpenVolley 26.12.7).' },
       rollout: { title: 'Info sull’introduzione', desc: 'Cosa offre l’eScoresheet e i prossimi passi dell’introduzione.' },
       dictation: { title: 'Dettato della partita test', desc: 'Video e passaggi per segnare insieme nella partita test, con il risultato finale e una versione stampabile.' },
     },
