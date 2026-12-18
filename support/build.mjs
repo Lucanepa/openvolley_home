@@ -972,23 +972,6 @@ function contactHtml(sections, lang, ui) {
       </section>`;
 }
 
-/** /support only: the app's links (/support#scoring) open in the reader's language. */
-const LANGUAGE_PICK = `<script>
-    // The app's "?" help links here (/support#<id>). Such a link, or ?lang=xx,
-    // opens in the reader's language unless they chose one (support.js).
-    (function () {
-      var routes = ${JSON.stringify(Object.fromEntries(LANGS.filter((l) => l !== 'de').map((l) => [l, ROUTES[l]])))};
-      var m = /[?&]lang=([a-z]{2})/.exec(location.search);
-      var lang = m ? m[1] : '';
-      if (!lang && location.hash) {
-        try { lang = localStorage.getItem('ov-support-lang') || ''; } catch (e) {}
-        if (!lang) lang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
-      }
-      if (routes[lang]) location.replace(routes[lang] + location.hash);
-    })();
-  </script>
-`;
-
 function page(lang, data) {
   const ui = UI[lang];
   const { help, videos, firstMatch } = data;
@@ -1025,7 +1008,7 @@ function page(lang, data) {
   };
 
   return `<!DOCTYPE html>
-<html lang="${lang}">
+<html lang="${lang}"${lang === 'de' ? ' data-lang-entry="hash"' : ''}>
 
 <head>
   <meta charset="UTF-8">
@@ -1037,7 +1020,7 @@ function page(lang, data) {
   <link rel="canonical" href="${url}">
 ${alternates}
   <link rel="alternate" hreflang="x-default" href="${SITE}${ROUTES.de}">
-  ${lang === 'de' ? LANGUAGE_PICK : ''}
+  <script src="/lang.js"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">

@@ -15,18 +15,7 @@
   const fmt = (s, values) => s.replace(/\{(\w+)\}/g, (all, key) => (key in values ? String(values[key]) : all));
   const $ = (id) => document.getElementById(id);
 
-  // ---------- Language switch: keep the section, remember the choice ----------
-
-  for (const a of document.querySelectorAll('.lang-switch a')) {
-    a.addEventListener('click', () => {
-      try {
-        localStorage.setItem('ov-support-lang', a.lang);
-      } catch {
-        // storage off: the root page then follows the browser's language
-      }
-      if (location.hash) a.href = a.getAttribute('href').split('#')[0] + location.hash;
-    });
-  }
+  // The language switch and the saved choice: lang.js (every page)
 
   // ---------- Videos: posters when near, one playing at a time ----------
 
