@@ -350,6 +350,7 @@ function page({ lang, doc, title, meta, toc, body }) {
   <link rel="canonical" href="${url}">
 ${alternates}
   <link rel="alternate" hreflang="x-default" href="${SITE}${ROUTES.de[doc]}">
+  <script src="/lang.js"></script>
 
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
