@@ -1,0 +1,452 @@
+{
+ "OpenVolley – open source volleyball eScoresheet": {
+  "de": "OpenVolley – quelloffenes elektronisches Spielblatt für Volleyball",
+  "fr": "OpenVolley – feuille de match électronique open source pour le volley",
+  "it": "OpenVolley – referto elettronico open source per la pallavolo"
+ },
+ "OpenVolley is a free, open source electronic scoresheet for indoor and beach volleyball, with referee, bench and livescore dashboards. In the browser, on Windows, macOS, Linux, Android, iPhone and iPad.": {
+  "de": "OpenVolley ist ein kostenloses, quelloffenes elektronisches Spielblatt für Hallen- und Beachvolleyball, mit Dashboards für Schiedsrichter, Bank und Livescore. Im Browser, auf Windows, macOS, Linux, Android, iPhone und iPad.",
+  "fr": "OpenVolley est une feuille de match électronique gratuite et open source pour le volley en salle et le beach-volley, avec des tableaux de bord pour l’arbitre, le banc et le livescore. Dans le navigateur, sur Windows, macOS, Linux, Android, iPhone et iPad.",
+  "it": "OpenVolley è un referto elettronico gratuito e open source per la pallavolo indoor e il beach volley, con dashboard per arbitro, panchina e livescore. Nel browser, su Windows, macOS, Linux, Android, iPhone e iPad."
+ },
+ "Free electronic scoresheet for indoor and beach volleyball, with referee, bench and livescore dashboards.": {
+  "de": "Kostenloses elektronisches Spielblatt für Hallen- und Beachvolleyball, mit Dashboards für Schiedsrichter, Bank und Livescore.",
+  "fr": "Feuille de match électronique gratuite pour le volley en salle et le beach-volley, avec des tableaux de bord pour l’arbitre, le banc et le livescore.",
+  "it": "Referto elettronico gratuito per la pallavolo indoor e il beach volley, con dashboard per arbitro, panchina e livescore."
+ },
+ "OpenVolley logo: a black volleyball with one red panel, next to the word OpenVolley": {
+  "de": "OpenVolley-Logo: ein schwarzer Volleyball mit einem roten Feld, neben dem Wort OpenVolley",
+  "fr": "Logo OpenVolley : un ballon de volley noir avec un panneau rouge, à côté du mot OpenVolley",
+  "it": "Logo di OpenVolley: un pallone da pallavolo nero con uno spicchio rosso, accanto alla parola OpenVolley"
+ },
+ "Skip to content": {
+  "de": "Zum Inhalt springen",
+  "fr": "Aller au contenu",
+  "it": "Vai al contenuto"
+ },
+ "OpenVolley home": {
+  "de": "OpenVolley Startseite",
+  "fr": "Accueil OpenVolley",
+  "it": "Home di OpenVolley"
+ },
+ "Sections": {
+  "de": "Abschnitte",
+  "fr": "Sections",
+  "it": "Sezioni"
+ },
+ "Highlights": {
+  "de": "Das Wichtigste",
+  "fr": "Points forts",
+  "it": "In breve"
+ },
+ "Legal": {
+  "de": "Rechtliches",
+  "fr": "Informations légales",
+  "it": "Informazioni legali"
+ },
+ "Language": {
+  "de": "Sprache",
+  "fr": "Langue",
+  "it": "Lingua"
+ },
+ "Apps": {
+  "de": "Apps",
+  "fr": "Apps",
+  "it": "App"
+ },
+ "Download": {
+  "de": "Herunterladen",
+  "fr": "Télécharger",
+  "it": "Scarica"
+ },
+ "Contact": {
+  "de": "Kontakt",
+  "fr": "Contact",
+  "it": "Contatti"
+ },
+ "Open source · FIVB and Swiss Volley rules": {
+  "de": "Open Source · Regeln von FIVB und Swiss Volley",
+  "fr": "Open source · règles de la FIVB et de Swiss Volley",
+  "it": "Open source · regole FIVB e Swiss Volley"
+ },
+ "The electronic scoresheet for indoor and beach volleyball. Score on a laptop or tablet, and let referees, benches and fans follow the match live.": {
+  "de": "Das elektronische Spielblatt für Hallen- und Beachvolleyball. Du schreibst auf dem Laptop oder Tablet, und Schiedsrichter, Bänke und Fans verfolgen das Spiel live.",
+  "fr": "La feuille de match électronique pour le volley en salle et le beach-volley. Tu marques sur un ordinateur portable ou une tablette, et les arbitres, les bancs et les fans suivent le match en direct.",
+  "it": "Il referto elettronico per la pallavolo indoor e il beach volley. Segni i punti su un portatile o un tablet, e arbitri, panchine e tifosi seguono la partita in diretta."
+ },
+ "Browser, Windows, macOS, Linux, Android, iPhone and iPad": {
+  "de": "Browser, Windows, macOS, Linux, Android, iPhone und iPad",
+  "fr": "Navigateur, Windows, macOS, Linux, Android, iPhone et iPad",
+  "it": "Browser, Windows, macOS, Linux, Android, iPhone e iPad"
+ },
+ "Works offline in the hall": {
+  "de": "Funktioniert in der Halle auch ohne Internet",
+  "fr": "Fonctionne sans internet dans la salle",
+  "it": "Funziona senza internet in palestra"
+ },
+ "Free, GPL-3.0": {
+  "de": "Kostenlos, GPL-3.0",
+  "fr": "Gratuit, GPL-3.0",
+  "it": "Gratis, GPL-3.0"
+ },
+ "Open the eScoresheet": {
+  "de": "eScoresheet öffnen",
+  "fr": "Ouvrir l’eScoresheet",
+  "it": "Apri l’eScoresheet"
+ },
+ "Everything around the match": {
+  "de": "Alles rund ums Spiel",
+  "fr": "Tout autour du match",
+  "it": "Tutto intorno alla partita"
+ },
+ "Each app runs in the browser – open it on the device that needs it.": {
+  "de": "Jede App läuft im Browser – öffne sie auf dem Gerät, das sie braucht.",
+  "fr": "Chaque app tourne dans le navigateur – ouvre-la sur l’appareil qui en a besoin.",
+  "it": "Ogni app funziona nel browser: aprila sul dispositivo che ne ha bisogno."
+ },
+ "Indoor volleyball": {
+  "de": "Hallenvolleyball",
+  "fr": "Volley en salle",
+  "it": "Pallavolo indoor"
+ },
+ "Score a match: match setup, rosters, coin toss, rallies, sanctions and signatures.": {
+  "de": "Ein Spiel schreiben: Spieleinrichtung, Kader, Auslosung, Spielzüge, Sanktionen und Unterschriften.",
+  "fr": "Marquer un match : configuration du match, effectifs, tirage au sort, échanges, sanctions et signatures.",
+  "it": "Segna una partita: configurazione partita, rose, sorteggio, scambi, sanzioni e firme."
+ },
+ "Referee dashboard": {
+  "de": "Schiedsrichter-Dashboard",
+  "fr": "Tableau de bord arbitre",
+  "it": "Dashboard arbitro"
+ },
+ "The live match on a tablet or phone for the 1st and 2nd referee.": {
+  "de": "Das Spiel live auf Tablet oder Handy für den 1. und 2. Schiedsrichter.",
+  "fr": "Le match en direct sur tablette ou téléphone pour le premier et le second arbitre.",
+  "it": "La partita in diretta su tablet o telefono per il 1° e il 2° arbitro."
+ },
+ "Bench dashboard": {
+  "de": "Bank-Dashboard",
+  "fr": "Tableau de bord du banc",
+  "it": "Dashboard panchina"
+ },
+ "The live match for the team bench.": {
+  "de": "Das Spiel live für die Bank des Teams.",
+  "fr": "Le match en direct pour le banc de l’équipe.",
+  "it": "La partita in diretta per la panchina della squadra."
+ },
+ "Roster upload": {
+  "de": "Kader hochladen",
+  "fr": "Envoi de l’effectif",
+  "it": "Invio della rosa"
+ },
+ "Teams send their roster to the scorer before the match.": {
+  "de": "Die Teams schicken dem Schreiber vor dem Spiel ihren Kader.",
+  "fr": "Les équipes envoient leur effectif au marqueur avant le match.",
+  "it": "Le squadre mandano la rosa al segnapunti prima della partita."
+ },
+ "Follow a match live from anywhere.": {
+  "de": "Verfolge ein Spiel live, von überall.",
+  "fr": "Suis un match en direct, où que tu sois.",
+  "it": "Segui una partita in diretta, ovunque tu sia."
+ },
+ "Scoreboard": {
+  "de": "Anzeigetafel",
+  "fr": "Tableau de score",
+  "it": "Tabellone"
+ },
+ "Points and sets for any game, on a TV, tablet or phone. No match, no rosters.": {
+  "de": "Punkte und Sätze für jedes Spiel, auf TV, Tablet oder Handy. Ohne Spiel, ohne Kader.",
+  "fr": "Les points et les sets de n’importe quel jeu, sur une télé, une tablette ou un téléphone. Sans match, sans effectifs.",
+  "it": "Punti e set per qualsiasi gioco, su TV, tablet o telefono. Senza partita, senza rose."
+ },
+ "Scoresheet archive": {
+  "de": "Spielblatt-Archiv",
+  "fr": "Archives des feuilles de match",
+  "it": "Archivio dei referti"
+ },
+ "Finished matches and their scoresheets.": {
+  "de": "Beendete Spiele und ihre Spielblätter.",
+  "fr": "Les matchs terminés et leurs feuilles de match.",
+  "it": "Le partite concluse e i loro referti."
+ },
+ "Manager": {
+  "de": "Manager",
+  "fr": "Gestion",
+  "it": "Manager"
+ },
+ "Accounts, invite codes, official games and saved teams, for admins and competition managers.": {
+  "de": "Konten, Einladungscodes, offizielle Spiele und gespeicherte Teams, für Admins und Wettbewerbsverantwortliche.",
+  "fr": "Comptes, codes d’invitation, matchs officiels et équipes enregistrées, pour les admins et les responsables de compétition.",
+  "it": "Account, codici d’invito, partite ufficiali e squadre salvate, per admin e responsabili di competizione."
+ },
+ "Beach volleyball": {
+  "de": "Beachvolleyball",
+  "fr": "Beach-volley",
+  "it": "Beach volley"
+ },
+ "Score a beach volleyball match.": {
+  "de": "Ein Beachvolleyball-Spiel schreiben.",
+  "fr": "Marquer un match de beach-volley.",
+  "it": "Segna una partita di beach volley."
+ },
+ "The live match for the referees.": {
+  "de": "Das Spiel live für die Schiedsrichter.",
+  "fr": "Le match en direct pour les arbitres.",
+  "it": "La partita in diretta per gli arbitri."
+ },
+ "Follow a beach match live from anywhere.": {
+  "de": "Verfolge ein Beachspiel live, von überall.",
+  "fr": "Suis un match de beach-volley en direct, où que tu sois.",
+  "it": "Segui una partita di beach volley in diretta, ovunque tu sia."
+ },
+ "Finished beach matches and their scoresheets.": {
+  "de": "Beendete Beachspiele und ihre Spielblätter.",
+  "fr": "Les matchs de beach-volley terminés et leurs feuilles de match.",
+  "it": "Le partite di beach volley concluse e i loro referti."
+ },
+ "Rules database": {
+  "de": "Regel-Datenbank",
+  "fr": "Base de données des règles",
+  "it": "Database delle regole"
+ },
+ "Volleyball rules": {
+  "de": "Volleyball-Regeln",
+  "fr": "Règles du volley-ball",
+  "it": "Regole della pallavolo"
+ },
+ "Look up the official rules of the game.": {
+  "de": "Schlage die offiziellen Spielregeln nach.",
+  "fr": "Consulte les règles officielles du jeu.",
+  "it": "Consulta le regole ufficiali del gioco."
+ },
+ "Install the eScoresheet": {
+  "de": "eScoresheet installieren",
+  "fr": "Installer l’eScoresheet",
+  "it": "Installa l’eScoresheet"
+ },
+ "For the scorer’s table, also without internet. The desktop app serves the referee, bench and livescore dashboards to tablets on the hall network.": {
+  "de": "Für den Schreibertisch, auch ohne Internet. Die Desktop-App stellt den Tablets im Hallennetz die Dashboards für Schiedsrichter, Bank und Livescore bereit.",
+  "fr": "Pour la table de marque, aussi sans internet. L’app de bureau fournit les tableaux de bord de l’arbitre, du banc et du livescore aux tablettes du réseau de la salle.",
+  "it": "Per il tavolo del segnapunti, anche senza internet. L’app desktop mette a disposizione dei tablet nella rete della palestra i dashboard di arbitro, panchina e livescore."
+ },
+ "64-bit installer": {
+  "de": "64-Bit-Installer",
+  "fr": "Installateur 64 bits",
+  "it": "Installer a 64 bit"
+ },
+ "Download and run the installer. Windows may show a SmartScreen notice for a new app: “More info” → “Run anyway”.": {
+  "de": "Lade den Installer herunter und starte ihn. Windows zeigt bei einer neuen App vielleicht einen SmartScreen-Hinweis: «Weitere Informationen» → «Trotzdem ausführen».",
+  "fr": "Télécharge l’installateur et lance-le. Windows peut afficher un avis SmartScreen pour une nouvelle app : « Informations complémentaires » → « Exécuter quand même ».",
+  "it": "Scarica e avvia l’installer. Windows può mostrare un avviso SmartScreen per una nuova app: «Ulteriori informazioni» → «Esegui comunque»."
+ },
+ "Download for Windows": {
+  "de": "Für Windows herunterladen",
+  "fr": "Télécharger pour Windows",
+  "it": "Scarica per Windows"
+ },
+ "Apple silicon and Intel · Homebrew": {
+  "de": "Apple Silicon und Intel · Homebrew",
+  "fr": "Apple silicon et Intel · Homebrew",
+  "it": "Apple silicon e Intel · Homebrew"
+ },
+ "Install with Homebrew or from the disk image. Signed and notarized by Apple: it opens like any other app, also without internet.": {
+  "de": "Installiere mit Homebrew oder vom Disk-Image. Von Apple signiert und notarisiert: Die App öffnet sich wie jede andere, auch ohne Internet.",
+  "fr": "Installe avec Homebrew ou depuis l’image disque. Signée et notariée par Apple : elle s’ouvre comme n’importe quelle autre app, aussi sans internet.",
+  "it": "Installa con Homebrew o dall’immagine disco. Firmata e notarizzata da Apple: si apre come qualsiasi altra app, anche senza internet."
+ },
+ "Download for macOS": {
+  "de": "Für macOS herunterladen",
+  "fr": "Télécharger pour macOS",
+  "it": "Scarica per macOS"
+ },
+ "Install with one command from the signed APT repository. Updates come with the system updates.": {
+  "de": "Installiere mit einem Befehl aus dem signierten APT-Repository. Updates kommen mit den Systemupdates.",
+  "fr": "Installe avec une seule commande depuis le dépôt APT signé. Les mises à jour arrivent avec celles du système.",
+  "it": "Installa con un solo comando dal repository APT firmato. Gli aggiornamenti arrivano con quelli di sistema."
+ },
+ "Install on Linux": {
+  "de": "Unter Linux installieren",
+  "fr": "Installer sur Linux",
+  "it": "Installa su Linux"
+ },
+ "Tablets · F-Droid or APK": {
+  "de": "Tablets · F-Droid oder APK",
+  "fr": "Tablettes · F-Droid ou APK",
+  "it": "Tablet · F-Droid o APK"
+ },
+ "Add the OpenVolley repository to F-Droid for automatic updates, or install the APK directly.": {
+  "de": "Füge das OpenVolley-Repository zu F-Droid hinzu für automatische Updates, oder installiere die APK direkt.",
+  "fr": "Ajoute le dépôt OpenVolley à F-Droid pour les mises à jour automatiques, ou installe directement l’APK.",
+  "it": "Aggiungi il repository OpenVolley a F-Droid per gli aggiornamenti automatici, oppure installa direttamente l’APK."
+ },
+ "Install on Android": {
+  "de": "Unter Android installieren",
+  "fr": "Installer sur Android",
+  "it": "Installa su Android"
+ },
+ "iPhone and iPad": {
+  "de": "iPhone und iPad",
+  "fr": "iPhone et iPad",
+  "it": "iPhone e iPad"
+ },
+ "App Store · iOS 15 or newer": {
+  "de": "App Store · ab iOS 15",
+  "fr": "App Store · iOS 15 ou plus récent",
+  "it": "App Store · iOS 15 o successivo"
+ },
+ "Install OpenVolley from the App Store. Updates come through the App Store.": {
+  "de": "Installiere OpenVolley aus dem App Store. Updates kommen über den App Store.",
+  "fr": "Installe OpenVolley depuis l’App Store. Les mises à jour passent par l’App Store.",
+  "it": "Installa OpenVolley dall’App Store. Gli aggiornamenti arrivano tramite l’App Store."
+ },
+ "Open in the App Store": {
+  "de": "Im App Store öffnen",
+  "fr": "Ouvrir dans l’App Store",
+  "it": "Apri nell’App Store"
+ },
+ "All packages, signing keys and fingerprints are on": {
+  "de": "Alle Pakete, Signaturschlüssel und Fingerabdrücke findest du auf",
+  "fr": "Tous les paquets, clés de signature et empreintes sont sur",
+  "it": "Tutti i pacchetti, le chiavi di firma e le impronte sono su"
+ },
+ ". Source code on": {
+  "de": ". Den Quellcode gibt es auf",
+  "fr": ". Le code source est sur",
+  "it": ". Il codice sorgente è su"
+ },
+ "Requirements": {
+  "de": "Voraussetzungen",
+  "fr": "Prérequis",
+  "it": "Requisiti"
+ },
+ "What devices you need": {
+  "de": "Welche Geräte du brauchst",
+  "fr": "De quels appareils tu as besoin",
+  "it": "Di quali dispositivi hai bisogno"
+ },
+ "Nothing special: a tablet or laptop you already have is usually enough. If you buy a device, this is the smallest we recommend.": {
+  "de": "Nichts Besonderes: Meistens reicht ein Tablet oder Laptop, das du schon hast. Wenn du ein Gerät kaufst, ist das hier das Kleinste, das wir empfehlen.",
+  "fr": "Rien de spécial : une tablette ou un ordinateur portable que tu as déjà suffit en général. Si tu achètes un appareil, voici le plus petit que nous recommandons.",
+  "it": "Niente di speciale: di solito basta un tablet o un portatile che hai già. Se compri un dispositivo, questo è il più piccolo che consigliamo."
+ },
+ "Scorer tablet": {
+  "de": "Schreiber-Tablet",
+  "fr": "Tablette du marqueur",
+  "it": "Tablet del segnapunti"
+ },
+ "Android or iPad · 8 inch minimum, 10 inch recommended": {
+  "de": "Android oder iPad · mindestens 8 Zoll, empfohlen 10 Zoll",
+  "fr": "Android ou iPad · 8 pouces minimum, 10 pouces recommandés",
+  "it": "Android o iPad · minimo 8 pollici, consigliati 10 pollici"
+ },
+ "Android (7.0 or newer) and Apple iPad (iOS 15 or newer) are both supported. Landscape. A 10 inch screen (about 1200 × 800 or more) keeps the line-ups and the court easy to tap. 8 inch is the minimum: it works, but it is cramped. 3 GB of memory or more and a battery that lasts the match. A budget 10 inch Android tablet or any recent iPad is enough.": {
+  "de": "Android (ab 7.0) und Apple iPad (ab iOS 15) werden beide unterstützt. Querformat. Auf einem 10-Zoll-Bildschirm (etwa 1200 × 800 oder mehr) lassen sich Aufstellungen und Spielfeld gut antippen. 8 Zoll sind das Minimum: Es funktioniert, ist aber eng. 3 GB Speicher oder mehr und ein Akku, der das Spiel durchhält. Ein günstiges 10-Zoll-Android-Tablet oder jedes neuere iPad genügt.",
+  "fr": "Android (7.0 ou plus récent) et Apple iPad (iOS 15 ou plus récent) sont tous deux pris en charge. Format paysage. Un écran de 10 pouces (environ 1200 × 800 ou plus) permet de toucher facilement les formations et le terrain. 8 pouces, c’est le minimum : ça marche, mais c’est serré. 3 Go de mémoire ou plus et une batterie qui tient tout le match. Une tablette Android 10 pouces d’entrée de gamme ou n’importe quel iPad récent suffit.",
+  "it": "Android (7.0 o successivo) e Apple iPad (iOS 15 o successivo) sono supportati entrambi. Orientamento orizzontale. Uno schermo da 10 pollici (circa 1200 × 800 o più) permette di toccare facilmente le formazioni e il campo. 8 pollici è il minimo: funziona, ma è stretto. 3 GB di memoria o più e una batteria che regge tutta la partita. Basta un tablet Android da 10 pollici economico o un iPad recente."
+ },
+ "Referee and bench": {
+  "de": "Schiedsrichter und Bank",
+  "fr": "Arbitre et banc",
+  "it": "Arbitro e panchina"
+ },
+ "Phone or tablet · any current browser": {
+  "de": "Handy oder Tablet · jeder aktuelle Browser",
+  "fr": "Téléphone ou tablette · n’importe quel navigateur actuel",
+  "it": "Telefono o tablet · qualsiasi browser attuale"
+ },
+ "Portrait. Open the link or scan the QR code: no install. Any phone from the last years works.": {
+  "de": "Hochformat. Öffne den Link oder scanne den QR-Code: keine Installation. Jedes Handy der letzten Jahre geht.",
+  "fr": "Format portrait. Ouvre le lien ou scanne le code QR : pas d’installation. N’importe quel téléphone des dernières années convient.",
+  "it": "Orientamento verticale. Apri il link o scansiona il codice QR: nessuna installazione. Va bene qualsiasi telefono degli ultimi anni."
+ },
+ "Computer": {
+  "de": "Computer",
+  "fr": "Ordinateur",
+  "it": "Computer"
+ },
+ "Windows, macOS or Linux · 64-bit": {
+  "de": "Windows, macOS oder Linux · 64-Bit",
+  "fr": "Windows, macOS ou Linux · 64 bits",
+  "it": "Windows, macOS o Linux · 64 bit"
+ },
+ "The desktop app can run the whole match without internet and serves the other devices on the hall network. Any computer from the last years is enough.": {
+  "de": "Die Desktop-App kann das ganze Spiel ohne Internet führen und bedient die anderen Geräte im Hallennetz. Jeder Computer der letzten Jahre genügt.",
+  "fr": "L’app de bureau peut gérer tout le match sans internet et fournit les autres appareils du réseau de la salle. N’importe quel ordinateur des dernières années suffit.",
+  "it": "L’app desktop può gestire tutta la partita senza internet e serve gli altri dispositivi nella rete della palestra. Basta qualsiasi computer degli ultimi anni."
+ },
+ "Network": {
+  "de": "Netzwerk",
+  "fr": "Réseau",
+  "it": "Rete"
+ },
+ "Wi-Fi or hotspot in the hall": {
+  "de": "WLAN oder Hotspot in der Halle",
+  "fr": "Wi-Fi ou point d’accès dans la salle",
+  "it": "Wi-Fi o hotspot in palestra"
+ },
+ "Only needed to connect the devices to each other. Scoring itself keeps working offline, and the scorer’s device keeps the match.": {
+  "de": "Nur nötig, um die Geräte miteinander zu verbinden. Das Schreiben selbst funktioniert weiter offline, und das Gerät des Schreibers behält das Spiel.",
+  "fr": "Nécessaire seulement pour relier les appareils entre eux. La saisie du match continue sans connexion, et l’appareil du marqueur garde le match.",
+  "it": "Serve solo per collegare i dispositivi tra loro. Segnare i punti continua a funzionare offline, e il dispositivo del segnapunti conserva la partita."
+ },
+ "Questions or feedback?": {
+  "de": "Fragen oder Feedback?",
+  "fr": "Des questions ou des retours ?",
+  "it": "Domande o feedback?"
+ },
+ "Write to support": {
+  "de": "Schreib an den Support",
+  "fr": "Écris au support",
+  "it": "Scrivi al supporto"
+ },
+ "Problems during a match, ideas, or help setting up your club or league. The support page has a video and the questions for every screen of the app, the downloads and a contact form.": {
+  "de": "Probleme während eines Spiels, Ideen oder Hilfe beim Einrichten von Verein oder Liga. Die Support-Seite hat zu jedem Bildschirm der App ein Video und die häufigen Fragen, dazu die Downloads und ein Kontaktformular.",
+  "fr": "Un problème pendant un match, une idée, ou besoin d’aide pour configurer ton club ou ta ligue. La page support propose une vidéo et les questions pour chaque écran de l’app, les téléchargements et un formulaire de contact.",
+  "it": "Problemi durante una partita, idee, o aiuto per configurare la tua società o la tua lega. La pagina del supporto ha un video e le domande per ogni schermata dell’app, i download e un modulo di contatto."
+ },
+ "Support page": {
+  "de": "Support-Seite",
+  "fr": "Page support",
+  "it": "Pagina del supporto"
+ },
+ "Privacy": {
+  "de": "Datenschutz",
+  "fr": "Protection des données",
+  "it": "Protezione dei dati"
+ },
+ "Legal notice": {
+  "de": "Impressum",
+  "fr": "Mentions légales",
+  "it": "Note legali"
+ },
+ "Terms of use": {
+  "de": "Nutzungsbedingungen",
+  "fr": "Conditions d’utilisation",
+  "it": "Condizioni d’uso"
+ },
+ "Open source": {
+  "de": "Open Source",
+  "fr": "Open source",
+  "it": "Open source"
+ },
+ "OpenVolley · free software under the": {
+  "de": "OpenVolley · freie Software unter der",
+  "fr": "OpenVolley · logiciel libre sous licence",
+  "it": "OpenVolley · software libero con licenza"
+ },
+ "Source code": {
+  "de": "Quellcode",
+  "fr": "Code source",
+  "it": "Codice sorgente"
+ },
+ "Icons:": {
+  "de": "Icons:",
+  "fr": "Icônes :",
+  "it": "Icone:"
+ },
+ "(ISC) · Font:": {
+  "de": "(ISC) · Schrift:",
+  "fr": "(ISC) · Police :",
+  "it": "(ISC) · Font:"
+ }
+}

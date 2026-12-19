@@ -33,6 +33,10 @@ cp "$FONT_SRC/files/inter-latin-opsz-normal.woff2" \
    "$OUTPUT_DIR/assets/fonts/"
 cp "$FONT_SRC/LICENSE" "$OUTPUT_DIR/assets/fonts/LICENSE-Inter.txt"
 
+# Home page in German, French and Italian (/de/, /fr/, /it/) from index.html
+# and home/strings.json; / stays the English page
+node home/build.mjs "$OUTPUT_DIR"
+
 # Legal pages (privacy, legal notice, terms, open source) in DE/EN/FR/IT,
 # rendered from legal/<lang>/*.md; address from legal/operator.txt
 node legal/build.mjs "$OUTPUT_DIR"

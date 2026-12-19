@@ -13,42 +13,6 @@
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
-/* ---------- Language switch (volleyui Segmented "pill") ---------- */
-
-.lang-switch {
-  display: inline-flex;
-  flex: none;
-  padding: 2px;
-  border: 1px solid var(--stone-200);
-  border-radius: 8px;
-  background: #fff;
-}
-
-.lang-switch a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 36px;
-  height: 32px;
-  padding: 0 8px;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: var(--stone-500);
-  text-decoration: none;
-  transition: background-color 150ms, color 150ms;
-}
-
-.lang-switch a:hover {
-  color: var(--stone-800);
-}
-
-.lang-switch a[aria-current="page"] {
-  background: var(--slate-900);
-  color: #fff;
-}
-
 /* ---------- Title ---------- */
 
 .legal-main {
