@@ -448,5 +448,15 @@
   "de": "(ISC) · Schrift:",
   "fr": "(ISC) · Police :",
   "it": "(ISC) · Font:"
+ },
+ "Get started": {
+  "de": "Los geht’s",
+  "fr": "Pour commencer",
+  "it": "Inizia da qui"
+ },
+ "New here? Get started": {
+  "de": "Neu hier? Los geht’s",
+  "fr": "Première fois ? Pour commencer",
+  "it": "Prima volta qui? Inizia da qui"
  }
 }
