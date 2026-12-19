@@ -992,3 +992,165 @@
     display: none;
   }
 }
+
+/* ---------- Get started (support/start.mjs): the callout, the seven steps ---------- */
+
+.topright {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+/* a quiet line in a hero: an icon and one sentence (new here? start here / no account) */
+.start-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 40rem;
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--stone-700);
+}
+
+.start-callout .icon {
+  flex: none;
+  margin-top: 2px;
+  color: var(--stone-500);
+}
+
+.start-callout a {
+  font-weight: 600;
+  color: var(--stone-900);
+  text-underline-offset: 3px;
+}
+
+.start-steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.start-step {
+  padding: 20px;
+  min-width: 0;
+}
+
+.start-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.start-head h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--stone-900);
+}
+
+.step-n {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--stone-900);
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+
+.start-text {
+  margin: 12px 0 0;
+  max-width: 40rem;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--stone-600);
+  hyphens: manual;
+}
+
+.start-step .actions {
+  margin-top: 16px;
+}
+
+.start-sub {
+  margin: 16px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--stone-500);
+}
+
+.start-sub + .actions {
+  margin-top: 8px;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.role-grid .row.role {
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  background: #fff;
+}
+
+@media (min-width: 768px) {
+  .start-step {
+    padding: 24px;
+  }
+
+  .start-text {
+    text-align: justify;
+  }
+
+  .role-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .start-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .start-wide {
+    grid-column: 1 / -1;
+  }
+
+  .role-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Narrow phones: logo on the first line, the Get started link and the language switch on the second */
+@media (max-width: 479px) {
+  .support-page .topbar .wrap {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .support-page .topright {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .support-page .topnav a {
+    padding-left: 0;
+  }
+}

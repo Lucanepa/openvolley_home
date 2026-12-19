@@ -40,6 +40,18 @@ is the entry: a copy of the German page (canonical `/de/support`) that sends
 every visit, with or without `#<id>` (or `?lang=en|fr|it`), on to the reader's
 language: the one they picked with the language switch, else the browser's.
 
+## Get started page
+
+`/start` (entry, a copy of the German page that sends the visit on to the
+reader's language, as `/support`), `/de/start`, `/en/start`, `/fr/start`,
+`/it/start`: seven steps for new people (open the app, the tour, "Your first
+match", the dictation, the day-one guide for your role, Quick guide + "Prepare
+for offline", help). `startPage()` in `build.mjs` renders it; the words are in
+`start.mjs` (step texts only, the rest links to what exists; the French and
+Italian role guides are the English PDFs, listed as such). The header link and
+the callout in the support hero come from the same texts; the home page links
+`/en/start` in its nav and hero.
+
 ## Files
 
 | File | What | Served at |

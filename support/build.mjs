@@ -19,6 +19,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROUTES as LEGAL_ROUTES, legalLinksHtml, slug } from '../legal/build.mjs';
 import { hyphenate } from './hyphenate.mjs';
+import { START } from './start.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -36,8 +37,12 @@ const LANGS = ['de', 'en', 'fr', 'it'];
 // picks the browser's language).
 export const ROUTES = { de: '/de/support', en: '/en/support', fr: '/fr/support', it: '/it/support' };
 const ENTRY = '/support';
+// The "Get started" page: one per language, and /start as its entry (as /support)
+export const START_ROUTES = { de: '/de/start', en: '/en/start', fr: '/fr/start', it: '/it/start' };
+const START_ENTRY = '/start';
 const VIDEO_URL = '/support/videos';
 const GUIDE_URL = '/support/guides';
+const IOS_URL = 'https://apps.apple.com/ch/app/openvolley/id6832564965';
 const DICTATION_URL = 'https://app.openvolley.app/dictate/';
 // The list of the files the app saves for offline use (offlineManifest)
 const OFFLINE_URL = '/support/offline.json';
@@ -1045,20 +1050,14 @@ ${alternates}
 <body class="support-page">
   <a class="skip-link" href="#main">${esc(ui.skip)}</a>
 
-  <header class="topbar">
-    <div class="wrap">
-      <a class="brand" href="/" aria-label="${esc(ui.home)}">
-        <img src="/assets/brand/openvolley-lockup.svg" alt="OpenVolley" width="149" height="32" draggable="false">
-      </a>
-      <nav class="lang-switch" aria-label="${esc(ui.language)}">${switcher}</nav>
-    </div>
-  </header>
+  ${headerHtml(lang, ui, switcher, 'support')}
 
   <main id="main" class="wrap support-main">
     <section class="card support-hero" aria-labelledby="support-title">
       <p class="eyebrow">${t(ui.eyebrow, lang)}</p>
       <h1 id="support-title">${t(ui.title, lang)}</h1>
       <p class="lead">${t(ui.lead, lang)}</p>
+      <p class="start-callout">${icon('compass')}<span>${t(START[lang].prompt, lang)} <a href="${START_ROUTES[lang]}">${t(START[lang].promptLink, lang)}</a></span></p>
       <div class="search" role="search">
         <label class="sr-only" for="faq-search">${t(ui.search, lang)}</label>
         ${icon('search', 'search-icon')}
@@ -1095,15 +1094,164 @@ ${alternates}
     </div>
   </main>
 
-  <footer class="footer">
+  ${footerHtml(lang, ui)}
+
+  <script type="application/json" id="support-config">${JSON.stringify(config).replace(/</g, '\\u003c')}</script>
+</body>
+
+</html>
+`;
+}
+
+/** The top bar of the support and start pages: logo, the link to the other of the two, language switch. */
+function headerHtml(lang, ui, switcher, current) {
+  const link = current === 'start'
+    ? `<a href="${ROUTES[lang]}">${t(ui.help, lang)}</a>`
+    : `<a href="${START_ROUTES[lang]}">${t(START[lang].nav, lang)}</a>`;
+  return `<header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="${esc(ui.home)}">
+        <img src="/assets/brand/openvolley-lockup.svg" alt="OpenVolley" width="149" height="32" draggable="false">
+      </a>
+      <div class="topright">
+        <nav class="topnav" aria-label="${esc(ui.contents)}">${link}</nav>
+        <nav class="lang-switch" aria-label="${esc(ui.language)}">${switcher}</nav>
+      </div>
+    </div>
+  </header>`;
+}
+
+function footerHtml(lang, ui) {
+  return `<footer class="footer">
     <div class="wrap">
       <nav class="legal-links" aria-label="${esc(ui.legalNav)}">${legalLinksHtml(lang, null)}</nav>
       <p>OpenVolley · ${esc(ui.free)} <a href="https://github.com/Lucanepa/openvolley/blob/main/LICENSE">GPL-3.0</a> · <a href="https://github.com/Lucanepa/openvolley">${esc(ui.source)}</a></p>
       <p>Icons: <a href="https://lucide.dev">Lucide</a> (ISC) · Font: <a href="https://rsms.me/inter/">Inter</a> (SIL OFL 1.1)</p>
     </div>
-  </footer>
+  </footer>`;
+}
 
-  <script type="application/json" id="support-config">${JSON.stringify(config).replace(/</g, '\\u003c')}</script>
+/**
+ * The "Get started" page: what OpenVolley is, then seven steps, each with one
+ * action that links to what exists (the app, the tour in it, the first-match
+ * video and the dictation, the day-one guides, the Quick guide, the help).
+ */
+function startPage(lang, data, { entry = false } = {}) {
+  const ui = UI[lang];
+  const st = START[lang];
+  const url = SITE + START_ROUTES[lang];
+  const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l}" href="${SITE}${START_ROUTES[l]}">`).join('\n');
+  const switcher = LANGS.map((l) => {
+    const cur = l === lang ? ' aria-current="page"' : '';
+    return `<a href="${START_ROUTES[l]}" lang="${l}" hreflang="${l}" title="${UI[l].name}"${cur}>${l.toUpperCase()}</a>`;
+  }).join('');
+  const fm = data.firstMatch;
+  const guideOf = (key) => GUIDES.find((g) => g.key === key && g.docLang === lang) || GUIDES.find((g) => g.key === key && g.docLang === 'en');
+  const pdfRow = (key, title, desc) => {
+    const g = guideOf(key);
+    const meta = `${st.pdf} · ${ui.docLang[g.docLang]}`;
+    return `<a class="row role" href="${GUIDE_URL}/${g.file}" hreflang="${g.docLang}" type="application/pdf">
+                <span class="row-icon">${icon('file-text')}</span>
+                <span class="row-body">
+                  <span class="row-title">${t(title, lang)} <span class="row-host">${t(meta, lang)}</span></span>
+                  <span class="row-desc">${prose(desc, lang)}</span>
+                </span>
+                ${icon('download', 'row-go')}
+              </a>`;
+  };
+  const btn = (href, label, ic, kind = 'ghost', size = '') => `<a class="btn btn-${kind}${size ? ` btn-${size}` : ''}" href="${href}">${icon(ic)}${t(label, lang)}</a>`;
+  const install = [...DOWNLOADS, { label: st.iphone, href: IOS_URL, icon: 'smartphone' }]
+    .map((d) => btn(d.href, d.label, d.icon, 'ghost', 'sm')).join('\n            ');
+  const steps = [
+    { id: 'app', icon: 'rocket', body: `<div class="actions">
+            ${btn('https://app.openvolley.app', st.openApp, 'arrow-right', 'primary')}
+          </div>
+          <p class="start-sub">${t(st.install, lang)}</p>
+          <div class="actions">
+            ${install}
+          </div>` },
+    { id: 'tour', icon: 'route', body: `<div class="actions">${btn('https://app.openvolley.app', st.openApp, 'arrow-up-right')}</div>` },
+    { id: 'video', icon: 'clapperboard', time: fm && duration(fm.durationSec), body: `<div class="actions">${btn(`${ROUTES[lang]}#${FIRST_MATCH}`, st.watchVideo, 'play')}</div>` },
+    { id: 'dictation', icon: 'list-video', text: ui.guides.dictation.desc, body: `<div class="actions">${btn(DICTATION_URL, st.openDictation, 'arrow-up-right')}</div>` },
+    { id: 'role', icon: 'users', wide: true, body: `<div class="role-grid">
+            ${['scorers', 'clubs', 'referees', 'localServer'].map((k) => pdfRow(k, st.roles[k].title, st.roles[k].desc)).join('\n            ')}
+          </div>` },
+    { id: 'ready', icon: 'wifi-off', body: `<div class="actions">
+            ${btn(`${GUIDE_URL}/${guideOf('quick').file}`, `${st.quickGuide} (${st.pdf})`, 'download')}
+            ${btn(`${ROUTES[lang]}#q-sync-offline-prepare`, st.howToPrepare, 'arrow-right')}
+          </div>` },
+    { id: 'help', icon: 'life-buoy', body: `<div class="actions">
+            ${btn(ROUTES[lang], st.helpPage, 'circle-help')}
+            ${btn(`${ROUTES[lang]}#contact`, st.contact, 'mail')}
+          </div>` },
+  ];
+  const stepsHtml = steps.map((s, i) => {
+    const text = (s.text || st.steps[s.id].text).replace('{time}', s.time || '');
+    return `<li class="card start-step${s.wide ? ' start-wide' : ''}" id="step-${s.id}" aria-labelledby="step-${s.id}-title">
+          <div class="start-head">
+            <span class="step-n" aria-hidden="true">${i + 1}</span>
+            <h2 id="step-${s.id}-title"><span class="sr-only">${t(fill(st.step, { n: i + 1 }), lang)}: </span>${t(st.steps[s.id].title, lang)}</h2>
+            ${s.time ? `<span class="chip">${icon('clapperboard')}${s.time}</span>` : ''}
+          </div>
+          <p class="start-text">${prose(text, lang)}</p>
+          ${s.body}
+        </li>`;
+  }).join('\n        ');
+
+  return `<!DOCTYPE html>
+<html lang="${lang}"${entry ? ' data-lang-entry="always"' : ''}>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>${esc(st.title)} – OpenVolley</title>
+  <meta name="description" content="${esc(typo(st.description, lang))}">
+  <meta name="theme-color" content="#e2001a">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="${url}">
+${alternates}
+  <link rel="alternate" hreflang="x-default" href="${SITE}${START_ENTRY}">
+  <script src="/lang.js"></script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenVolley">
+  <meta property="og:title" content="${esc(st.title)} – OpenVolley">
+  <meta property="og:description" content="${esc(typo(st.description, lang))}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${SITE}/assets/brand/og-image.png">
+
+  <link rel="preload" href="/assets/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/landing.css">
+  <link rel="stylesheet" href="/legal.css">
+  <link rel="stylesheet" href="/support.css">
+</head>
+
+<body class="support-page start-page">
+  <a class="skip-link" href="#main">${esc(ui.skip)}</a>
+
+  ${headerHtml(lang, ui, switcher, 'start')}
+
+  <main id="main" class="wrap support-main">
+    <section class="card support-hero" aria-labelledby="start-title">
+      <p class="eyebrow">${t(st.eyebrow, lang)}</p>
+      <h1 id="start-title">${t(st.h1, lang)}</h1>
+      <p class="lead">${prose(st.lead, lang)}</p>
+      <p class="start-callout">${icon('user-round-check')}<span>${prose(st.noAccount, lang)}</span></p>
+      <div class="actions">
+        ${btn('https://app.openvolley.app', st.openApp, 'arrow-right', 'primary')}
+        ${fm ? btn(`${ROUTES[lang]}#${FIRST_MATCH}`, st.watch, 'play') : ''}
+      </div>
+    </section>
+
+    <ol class="start-steps" aria-label="${esc(st.stepsLabel)}">
+        ${stepsHtml}
+    </ol>
+  </main>
+
+  ${footerHtml(lang, ui)}
 </body>
 
 </html>
@@ -1170,6 +1318,14 @@ function build() {
   }
   // the entry: German for a German reader, everyone else is sent on (canonical: the German page)
   writeFileSync(join(OUT, `${ENTRY.slice(1)}.html`), page('de', data, { entry: true }));
+
+  // "Get started": /<lang>/start per language, /start the entry (German copy, as /support)
+  for (const lang of LANGS) {
+    const outFile = join(OUT, `${START_ROUTES[lang].slice(1)}.html`);
+    mkdirSync(dirname(outFile), { recursive: true });
+    writeFileSync(outFile, startPage(lang, data));
+  }
+  writeFileSync(join(OUT, `${START_ENTRY.slice(1)}.html`), startPage('de', data, { entry: true }));
 
   // The videos at /support/videos/<id>.mp4 (the app streams them from there too)
   const videoDir = join(OUT, VIDEO_URL.slice(1));
