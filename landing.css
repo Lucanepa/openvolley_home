@@ -190,6 +190,42 @@ a {
   color: var(--stone-900);
 }
 
+/* ---------- Language switch (volleyui Segmented "pill"; home, legal and support pages) ---------- */
+
+.lang-switch {
+  display: inline-flex;
+  flex: none;
+  padding: 2px;
+  border: 1px solid var(--stone-200);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--stone-500);
+  text-decoration: none;
+  transition: background-color 150ms, color 150ms;
+}
+
+.lang-switch a:hover {
+  color: var(--stone-800);
+}
+
+.lang-switch a[aria-current="page"] {
+  background: #0f172a;
+  color: #fff;
+}
+
 /* ---------- Main rhythm ---------- */
 
 main {
@@ -651,6 +687,14 @@ main {
 
 @media (max-width: 399.98px) {
   .topnav .nav-optional-xs {
+    display: none;
+  }
+}
+
+/* The language switch needs the room: on small phones the nav links go (the
+   sections follow below, Support is in the contact section) */
+@media (max-width: 429.98px) {
+  .topnav {
     display: none;
   }
 }

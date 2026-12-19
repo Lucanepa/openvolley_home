@@ -21,7 +21,7 @@
     name: 'OpenVolley',
     nameEn: 'OpenVolley',
     key: 'ov-home',
-    lang: function () { return 'en'; } // the landing page is English only
+    lang: function () { return TEXT[document.documentElement.lang] ? document.documentElement.lang : 'en'; } // the page's own language (/, /de/, /fr/, /it/)
   };
 
   function easterSunday(y) {
@@ -66,6 +66,24 @@
       aug1: ['Schönen 1. August!', SITE.name + ' wünscht dir einen schönen Nationalfeiertag.'],
       halloween: ['Happy Halloween!', 'Süsses oder Saures – aber zuerst ins Training.'],
       close: 'Schliessen'
+    },
+    fr: {
+      xmas: ['Joyeux Noël !', SITE.name + ' te souhaite, à toi et à tes proches, de belles fêtes.'],
+      nye: ['Bonne fin d’année !', 'Merci pour une super année de volley.'],
+      newYear: ['Bonne année !', 'On se réjouit du second tour.'],
+      easter: ['Joyeuses Pâques !', 'Belles fêtes – à bientôt dans la salle.'],
+      aug1: ['Bonne fête nationale !', SITE.name + ' te souhaite un bon 1er août.'],
+      halloween: ['Happy Halloween !', 'Des bonbons ou un sort – mais l’entraînement d’abord.'],
+      close: 'Fermer'
+    },
+    it: {
+      xmas: ['Buon Natale!', SITE.name + ' augura a te e ai tuoi cari buone feste.'],
+      nye: ['Buon anno nuovo!', 'Grazie per un grande anno di pallavolo.'],
+      newYear: ['Buon anno!', 'Non vediamo l’ora di giocare il girone di ritorno.'],
+      easter: ['Buona Pasqua!', 'Buone feste – a presto in palestra.'],
+      aug1: ['Buona festa nazionale!', SITE.name + ' ti augura un buon 1° agosto.'],
+      halloween: ['Happy Halloween!', 'Dolcetto o scherzetto – ma prima l’allenamento.'],
+      close: 'Chiudi'
     },
     en: {
       xmas: ['Merry Christmas!', SITE.nameEn + ' wishes you and your loved ones happy holidays.'],
