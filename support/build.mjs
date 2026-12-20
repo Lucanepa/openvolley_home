@@ -382,7 +382,7 @@ const UI = {
     recorded: 'Enregistrée avec OpenVolley {version}',
     subtitles: 'Sous-titres',
     firstMatch: {
-      lead: 'Un match test de l’accueil à la fin du match, étape par étape : toutes les façons d’entrer un effectif, le tirage au sort, le set 1, le début du set 2, le set 5 et les signatures. La même visite se fait dans l’app : « ? » › « {title} ».',
+      lead: 'Un match test de l’accueil à la fin du match, étape par étape : toutes les façons d’entrer un effectif, le tirage au sort, le set 1, le début du set 2, le set 5 et les signatures. Le même tutoriel se fait dans l’app : « ? » › « {title} ».',
       chapters: 'Chapitres',
       jump: '{chapter} ({time})',
     },
