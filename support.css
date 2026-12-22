@@ -1154,3 +1154,99 @@
     padding-left: 0;
   }
 }
+
+/* ---------- Notice board (support/build.mjs infoPage, info/info.json) ---------- */
+
+.info-section {
+  margin: 32px 0 0;
+}
+
+.info-section > h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--stone-900);
+}
+
+.info-cards,
+.news-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.info-card,
+.news-item {
+  min-width: 0;
+  padding: 20px;
+}
+
+.info-kicker {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--stone-500);
+}
+
+.info-title,
+.news-title {
+  margin: 4px 0 0;
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--stone-900);
+}
+
+.info-text,
+.news-text,
+.news-points {
+  margin: 10px 0 0;
+  max-width: 40rem;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--stone-600);
+  hyphens: manual;
+}
+
+.news-points {
+  padding-left: 1.25em;
+}
+
+.news-note {
+  margin: 12px 0 0;
+  max-width: 40rem;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--stone-700);
+}
+
+.info-card .actions {
+  margin-top: 16px;
+}
+
+.news-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.news-date {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--stone-500);
+}
+
+@media (min-width: 768px) {
+  .info-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

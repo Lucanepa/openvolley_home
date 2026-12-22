@@ -20,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 import { ROUTES as LEGAL_ROUTES, legalLinksHtml, slug } from '../legal/build.mjs';
 import { hyphenate } from './hyphenate.mjs';
 import { START } from './start.mjs';
+import { INFO, INFO_ROUTES, INFO_ENTRY, visibleEntries, newestFirst, whenText, dateText } from './info.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -1105,16 +1106,18 @@ ${alternates}
 
 /** The top bar of the support and start pages: logo, the link to the other of the two, language switch. */
 function headerHtml(lang, ui, switcher, current) {
-  const link = current === 'start'
-    ? `<a href="${ROUTES[lang]}">${t(ui.help, lang)}</a>`
-    : `<a href="${START_ROUTES[lang]}">${t(START[lang].nav, lang)}</a>`;
+  const links = [
+    ['start', START_ROUTES, START[lang].nav],
+    ['support', ROUTES, ui.help],
+    ['info', INFO_ROUTES, INFO[lang].nav],
+  ].filter(([page]) => page !== current).map(([, routes, label]) => `<a href="${routes[lang]}">${t(label, lang)}</a>`).join('');
   return `<header class="topbar">
     <div class="wrap">
       <a class="brand" href="/" aria-label="${esc(ui.home)}">
         <img src="/assets/brand/openvolley-lockup.svg" alt="OpenVolley" width="149" height="32" draggable="false">
       </a>
       <div class="topright">
-        <nav class="topnav" aria-label="${esc(ui.contents)}">${link}</nav>
+        <nav class="topnav" aria-label="${esc(ui.contents)}">${links}</nav>
         <nav class="lang-switch" aria-label="${esc(ui.language)}">${switcher}</nav>
       </div>
     </div>
@@ -1259,6 +1262,116 @@ ${alternates}
 }
 
 /** A published file of `dir` for the offline list: its name, size and SHA-256 (hex). */
+/**
+ * The notice board: the important links (cards), then the news, newest first.
+ * Entries from info/info.json; an entry whose "until" has passed is left out,
+ * and support.js hides the ones that pass while the page stays open.
+ */
+function infoPage(lang, info, { entry = false, now = Date.now() } = {}) {
+  const ui = UI[lang];
+  const w = INFO[lang];
+  const url = SITE + INFO_ROUTES[lang];
+  const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l}" href="${SITE}${INFO_ROUTES[l]}">`).join('\n');
+  const switcher = LANGS.map((l) => {
+    const cur = l === lang ? ' aria-current="page"' : '';
+    return `<a href="${INFO_ROUTES[l]}" lang="${l}" hreflang="${l}" title="${UI[l].name}"${cur}>${l.toUpperCase()}</a>`;
+  }).join('');
+  const resolve = (href) => href.replace('{support}', ROUTES[lang]).replace('{start}', START_ROUTES[lang]);
+  const btn = (href, label, ic) => `<a class="btn btn-ghost btn-sm" href="${esc(resolve(href))}">${icon(ic)}${t(label, lang)}</a>`;
+  const card = (e) => {
+    const text = fill(e.text[lang], { when: e.at ? whenText(e.at, lang) : '' });
+    const actions = [
+      ...(e.downloads ? [...DOWNLOADS, { label: START[lang].iphone, href: IOS_URL, icon: 'smartphone' }] : []),
+      ...(e.actions || []),
+    ].map((a) => btn(a.href, a.label[lang] ?? a.label, a.icon));
+    return `<li class="card info-card" id="link-${e.id}"${e.until ? ` data-until="${e.until}"` : ''}>
+          ${e.kicker ? `<p class="info-kicker">${t(e.kicker[lang], lang)}</p>` : ''}
+          <h3 class="info-title">${t(e.title[lang], lang)}</h3>
+          <p class="info-text">${prose(text, lang)}</p>
+          <div class="actions">${actions.join('')}</div>
+        </li>`;
+  };
+  const post = (p) => {
+    const text = p.text ? `<p class="news-text">${prose(fill(p.text[lang], { when: p.at ? whenText(p.at, lang) : '' }), lang)}</p>` : '';
+    const points = p.items ? `<ul class="news-points">${p.items[lang].map((i) => `<li>${prose(i, lang)}</li>`).join('')}</ul>` : '';
+    const note = p.note ? `<p class="news-note">${prose(p.note[lang], lang)}</p>` : '';
+    return `<li class="card news-item" id="post-${p.id}"${p.until ? ` data-until="${p.until}"` : ''}>
+          <div class="news-head">
+            <time class="news-date" datetime="${p.date}">${t(dateText(p.date, lang), lang)}</time>
+            <span class="chip">${t(w.kinds[p.kind], lang)}</span>
+          </div>
+          <h3 class="news-title">${t(p.title[lang], lang)}</h3>
+          ${text}${points}${note}
+        </li>`;
+  };
+  const links = visibleEntries(info.links, now).map(card).join('\n          ');
+  const posts = visibleEntries(newestFirst(info.posts), now).map(post).join('\n          ');
+  return `<!DOCTYPE html>
+<html lang="${lang}"${entry ? ' data-lang-entry="always"' : ''}>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>${esc(w.title)} – OpenVolley</title>
+  <meta name="description" content="${esc(typo(w.description, lang))}">
+  <meta name="theme-color" content="#e2001a">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="${url}">
+${alternates}
+  <link rel="alternate" hreflang="x-default" href="${SITE}${INFO_ENTRY}">
+  <script src="/lang.js"></script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenVolley">
+  <meta property="og:title" content="${esc(w.title)} – OpenVolley">
+  <meta property="og:description" content="${esc(typo(w.description, lang))}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${SITE}/assets/brand/og-image.png">
+
+  <link rel="preload" href="/assets/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/landing.css">
+  <link rel="stylesheet" href="/legal.css">
+  <link rel="stylesheet" href="/support.css">
+</head>
+
+<body class="support-page info-page">
+  <a class="skip-link" href="#main">${esc(ui.skip)}</a>
+
+  ${headerHtml(lang, ui, switcher, 'info')}
+
+  <main id="main" class="wrap support-main">
+    <section class="card support-hero" aria-labelledby="info-title">
+      <p class="eyebrow">${t(w.eyebrow, lang)}</p>
+      <h1 id="info-title">${t(w.title, lang)}</h1>
+      <p class="lead">${prose(w.lead, lang)}</p>
+    </section>
+
+    <section class="info-section" aria-labelledby="links-title">
+      <h2 id="links-title">${t(w.linksTitle, lang)}</h2>
+      <ul class="info-cards">
+          ${links}
+      </ul>
+    </section>
+
+    <section class="info-section" aria-labelledby="news-title">
+      <h2 id="news-title">${t(w.newsTitle, lang)}</h2>
+      <ol class="news-list" aria-labelledby="news-title">
+          ${posts}
+      </ol>
+    </section>
+  </main>
+
+  ${footerHtml(lang, ui)}
+  <script src="/support.js" defer></script>
+</body>
+
+</html>
+`;
+}
+
 function offlineFile(dir, file) {
   const buf = readFileSync(join(dir, file));
   return { file, bytes: buf.length, sha256: createHash('sha256').update(buf).digest('hex') };
@@ -1326,6 +1439,15 @@ function build() {
     writeFileSync(outFile, startPage(lang, data));
   }
   writeFileSync(join(OUT, `${START_ENTRY.slice(1)}.html`), startPage('de', data, { entry: true }));
+
+  // The notice board: /<lang>/info per language, /info the entry (German copy, as /start)
+  const info = JSON.parse(readFileSync(join(ROOT, 'info', 'info.json'), 'utf8'));
+  for (const lang of LANGS) {
+    const outFile = join(OUT, `${INFO_ROUTES[lang].slice(1)}.html`);
+    mkdirSync(dirname(outFile), { recursive: true });
+    writeFileSync(outFile, infoPage(lang, info));
+  }
+  writeFileSync(join(OUT, `${INFO_ENTRY.slice(1)}.html`), infoPage('de', info, { entry: true }));
 
   // The videos at /support/videos/<id>.mp4 (the app streams them from there too)
   const videoDir = join(OUT, VIDEO_URL.slice(1));

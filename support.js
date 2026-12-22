@@ -8,6 +8,11 @@
 (() => {
   'use strict';
 
+  // The notice board (info/info.json): an entry whose data-until has passed while the page was open is hidden
+  document.querySelectorAll('[data-until]').forEach((el) => {
+    if (Date.parse(el.dataset.until) <= Date.now()) el.hidden = true;
+  });
+
   const configEl = document.getElementById('support-config');
   if (!configEl) return;
   const config = JSON.parse(configEl.textContent);
