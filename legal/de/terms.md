@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-**OpenVolley und OpenBeach** · Version 1.1 · Stand: 29. Oktober 2026
+**OpenVolley und OpenBeach** · Version 1.2 · Stand: 22. Dezember 2026
 
 Diese Bedingungen gibt es auf Deutsch, Englisch, Französisch und Italienisch.
 Massgebend ist die englische Fassung.
@@ -35,9 +35,8 @@ Die Dienste sind kostenlos. Es besteht kein Anspruch auf ihre Nutzung.
   sofort an support@openvolley.app.
 - Neue Konten haben zunächst keine Rolle. Rollen (zum Beispiel
   Schreiber/in, Schiedsrichter/in, Wettbewerbsmanager/in) vergibt die
-  Administration oder ein Einladungscode. Einladungscodes sind für die Person
-  oder den Verein bestimmt, für die sie ausgestellt wurden, und dürfen nicht
-  weitergegeben werden.
+  Administration, nachdem du sie in der App angefragt hast. Einladungscodes
+  und Vereins- oder Teamlinks wurden am 19.12.2026 abgeschafft; kein Code gewährt Zugang.
 - Wer jünger als 16 Jahre ist, braucht für ein Konto die Zustimmung eines
   Elternteils oder einer anderen gesetzlichen Vertretung.
 - Du kannst dein Konto jederzeit in der App löschen. Was danach bestehen
