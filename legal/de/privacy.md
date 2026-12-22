@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**OpenVolley und OpenBeach** · Version 1.38 · Stand: 19. Dezember 2026
+**OpenVolley und OpenBeach** · Version 1.39 · Stand: 22. Dezember 2026
 
 Diese Erklärung gibt es auf Deutsch, Englisch, Französisch und Italienisch.
 Massgebend ist die englische Fassung.
@@ -380,9 +380,8 @@ deiner eigenen Angaben im Spielbericht (Name, Land, Lizenznummer).
 Server speichert keines (seit dem 19. November 2026; vorher eingegebene
 Geburtsdaten wurden gelöscht, Abschnitt 16).
 
-**Neue Konten** haben zunächst keine Rolle. Eine Administratorin oder ein
-Administrator schaltet sie frei, oder du löst einen Einladungscode ein. Dabei
-wird gespeichert, wer welchen Code wann eingelöst hat.
+**Neue Konten** haben zunächst keine Rolle. Du beantragst Rollen in der App. Eine Administratorin oder ein
+Administrator schaltet sie frei.
 
 **Was du machst (Registrierung bei OpenVolley, freiwillig):** Bei der
 Registrierung kannst du angeben, was du machst (Schreiber, Schiedsrichter,
@@ -397,8 +396,7 @@ Vereins oder Teams für ihren eigenen Verein oder ihr eigenes Team); gespeichert
 wird, wer wann entschieden hat, in diesem Eintrag aber nicht dein Name oder deine
 Adresse.
 
-**Vereine (OpenVolley):** Eine Administratorin oder ein Administrator, oder ein
-Einladungscode, kann dein Konto einem oder mehreren Vereinen zuordnen. Du führst
+**Vereine (OpenVolley):** Eine Administratorin oder ein Administrator kann dein Konto einem oder mehreren Vereinen zuordnen. Du führst
 dann die offiziellen Heimspiele dieser Vereine. Gespeichert wird, zu welchen
 Vereinen dein Konto gehört, wer es zugeordnet hat und wann, bis der Verein oder
 die Zuordnung entfernt wird oder du das Konto löschst. Die App zum Spiel
@@ -408,8 +406,8 @@ offline prüfen kann; die Kopie wird beim Abmelden gelöscht.
 **Vereinsverantwortliche (OpenVolley):** Eine Administratorin oder ein
 Administrator kann Konten als Verantwortliche eines Vereins bestimmen. Diese
 sehen von den Konten, die für ihren Verein schreiben, Name, E-Mail-Adresse,
-Rollen und das Datum der Zuordnung. Ausserdem können sie Einladungscodes für
-ihren Verein erstellen und ein Konto vom Verein entfernen; das Konto selbst und
+Rollen und das Datum der Zuordnung. Ausserdem können sie Anmeldeanfragen für
+ihren Verein genehmigen und ein Konto vom Verein entfernen; das Konto selbst und
 seine Rollen bleiben bestehen. Ein Verein kann eine **Kontaktadresse** hinterlegen
 (die Administration oder die Vereinsverantwortlichen tragen sie ein); sie
 erhält die fertigen Spielberichte seiner Spiele (Abschnitt 7).
@@ -470,8 +468,7 @@ soweit es ihre Aufgabe verlangt:
   erfasst hat, in der Liste der Spielberichte.
 
 **Konto löschen:** Du kannst dein Konto jederzeit selbst in der App löschen.
-Dabei werden Konto, Profil, Sitzungen, eingelöste
-Einladungscodes, deine hochgeladenen Sicherungskopien und App-Protokolle und
+Dabei werden Konto, Profil, Sitzungen, deine hochgeladenen Sicherungskopien und App-Protokolle und
 deine Einträge im Aktivitätsprotokoll ohne Spiel gelöscht. **Bestehen
 bleiben** offizielle Unterlagen, an denen andere ein Interesse haben:
 Spielberichte, die du erfasst hast, gespeicherte Teams und Turniere,
@@ -760,10 +757,14 @@ mit der Spiel-PIN, wie bei den Tablets (Abschnitt 9).
 
 **Spielinfo per E-Mail:** Eine angemeldete Schreiberin oder ein angemeldeter
 Schreiber kann die Spielinfo eines Spiels, das sie oder er erfasst hat oder
-bearbeitet (Spielnummer, Teams, Datum und Ort, kein PIN), an die bestätigte
-E-Mail-Adresse des eigenen Kontos senden lassen; die App tut das beim Anlegen
-eines Spiels. Eine andere Adresse lässt sich nicht eingeben. Der Versand
-läuft über Amazon SES (Abschnitt 15).
+bearbeitet (Spielnummer, Teams, Datum und Ort), und den Spiel-PIN an die
+bestätigte E-Mail-Adresse des eigenen Kontos senden lassen. App-Versionen bis
+26.12.11 erhalten diese E-Mail ohne den PIN. Wer den PIN hat, kann das Spiel
+öffnen und ändern; behandle die E-Mail deshalb vertraulich. Gesendet wird nur
+auf Wunsch, eine andere Adresse lässt sich nicht eingeben, und der Server
+sendet den PIN nur, wenn es der für dieses Spiel gespeicherte ist. Sein
+Protokoll enthält weder den PIN noch die Adresse. Der Versand läuft über Amazon
+SES (Abschnitt 15).
 
 **Spiel-PIN per E-Mail:** Direkt nach dem Anlegen eines neuen offiziellen
 Spiels zeigt die App dessen Spiel-PIN einmal an. Eine angemeldete Schreiberin

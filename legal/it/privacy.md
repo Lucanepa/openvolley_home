@@ -1,6 +1,6 @@
 # Informativa sulla protezione dei dati
 
-**OpenVolley e OpenBeach** · Versione 1.38 · Aggiornata al 19 dicembre 2026
+**OpenVolley e OpenBeach** · Versione 1.39 · Aggiornata al 22 dicembre 2026
 
 Questa informativa esiste in tedesco, inglese, francese e italiano. Fa fede
 la versione inglese.
@@ -368,9 +368,8 @@ precompilazione dei tuoi dati nel referto (nome, paese, numero di licenza).
 il server non ne conserva (dal 19 novembre 2026; le date di nascita inserite
 prima sono state cancellate, sezione 16).
 
-**I nuovi account** non hanno inizialmente alcun ruolo. Un amministratore li
-abilita, oppure tu utilizzi un codice d'invito. Il sistema registra chi ha
-utilizzato quale codice e quando.
+**I nuovi account** non hanno inizialmente alcun ruolo. Chiedi i ruoli nell'app e un amministratore li
+abilita.
 
 **Che cosa fai (registrazione a OpenVolley, facoltativa):** alla registrazione
 puoi indicare che cosa fai (segnapunti, arbitro, responsabile della squadra o
@@ -383,7 +382,7 @@ quella squadra (da un amministratore, o dai responsabili della società o della
 squadra per la propria società o squadra); il sistema registra chi ha deciso e
 quando, ma in questa voce non il tuo nome né il tuo indirizzo.
 
-**Società (OpenVolley):** un amministratore, o un codice d'invito, può
+**Società (OpenVolley):** un amministratore può
 assegnare il tuo account a una o più società. Tu referti allora le partite
 ufficiali in casa di queste società. Il sistema registra a quali società
 appartiene il tuo account, chi l'ha assegnato e quando, finché la società o
@@ -394,7 +393,7 @@ una partita anche offline; la copia viene eliminata quando ti disconnetti.
 **Responsabili di società (OpenVolley):** un amministratore può nominare
 account responsabili di una società. Degli account che refertano per la loro
 società vedono nome, indirizzo e-mail, ruoli e data dell'assegnazione. Possono
-creare codici d'invito per la loro società e togliere un account dalla
+approvare le richieste di iscrizione per la loro società e togliere un account dalla
 società; l'account stesso e i suoi ruoli restano. Una società può indicare un
 **indirizzo di contatto** (inserito dagli amministratori o dai responsabili
 della società); riceve i referti finali delle partite della società
@@ -452,8 +451,8 @@ loro compito lo richiede:
   ogni partita, nell'elenco dei referti.
 
 **Cancellare l'account:** puoi cancellare il tuo account in qualsiasi momento
-nell'app. Vengono cancellati account, profilo, sessioni, codici d'invito
-utilizzati, le tue copie di sicurezza e i registri caricati e
+nell'app. Vengono cancellati account, profilo, sessioni,
+le tue copie di sicurezza e i registri caricati e
 le tue voci del registro attività senza partita. **Restano** i documenti
 ufficiali a cui altri hanno un interesse: i referti che hai registrato, le
 squadre e i tornei salvati, le voci del registro delle modifiche
@@ -720,10 +719,14 @@ segnapunti o di arbitro, oppure che la partita sia stata avviata senza account; 
 
 **Invio delle info della partita per e-mail:** un segnapunti che ha
 effettuato l'accesso può farsi inviare le info di una partita che ha
-registrato o che modifica (numero della partita, squadre, data e luogo, nessun
-PIN) all'indirizzo e-mail confermato del proprio account; l'app lo fa quando
-crea una partita. Non si può inserire nessun altro indirizzo. L'invio
-avviene tramite Amazon SES (sezione 15).
+registrato o che modifica (numero della partita, squadre, data e luogo) e il
+suo PIN all'indirizzo e-mail confermato del proprio account. Le versioni
+dell'app fino alla 26.12.11 ricevono questa e-mail senza il PIN. Chi ha il PIN
+può aprire e modificare la partita: tieni quindi privata l'e-mail. L'invio
+avviene solo su richiesta, non si può inserire nessun altro indirizzo e il
+server invia il PIN solo se è quello salvato per quella partita. Il suo registro
+non contiene né il PIN né l'indirizzo. L'invio avviene tramite Amazon SES
+(sezione 15).
 
 **Invio del PIN della partita per e-mail:** subito dopo la creazione di una
 nuova partita ufficiale, l'app mostra una volta il suo PIN della partita. Un
