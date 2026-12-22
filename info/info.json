@@ -1,0 +1,157 @@
+{
+  "links": [
+    {
+      "id": "course",
+      "kicker": { "de": "Nächster Kurs", "en": "Next course", "fr": "Prochain cours", "it": "Prossimo corso" },
+      "title": { "de": "eScorer-Training", "en": "eScorer training", "fr": "Formation eScorer", "it": "Formazione eScorer" },
+      "text": {
+        "de": "Online, auf Englisch: {when} (Schweizer Zeit), etwa 1 Stunde. Ein Kurs auf Deutsch folgt, das Datum steht noch nicht fest.",
+        "en": "Online, in English: {when} (Swiss time), about 1 hour. A course in German follows; its date is not fixed yet.",
+        "fr": "En ligne, en anglais : {when} (heure suisse), environ 1 heure. Un cours en allemand suivra ; sa date n'est pas encore fixée.",
+        "it": "Online, in inglese: {when} (ora svizzera), circa 1 ora. Seguirà un corso in tedesco; la data non è ancora fissata."
+      },
+      "at": "2027-01-21T18:00:00+01:00",
+      "until": "2027-01-21T18:00:00+01:00",
+      "actions": [
+        { "label": { "de": "Mit Google Meet beitreten", "en": "Join on Google Meet", "fr": "Rejoindre sur Google Meet", "it": "Partecipa su Google Meet" }, "href": "https://meet.google.com/thm-ddns-rco", "icon": "video" }
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "title": { "de": "WhatsApp-Gruppe für Vereine", "en": "WhatsApp group for clubs", "fr": "Groupe WhatsApp pour les clubs", "it": "Gruppo WhatsApp per le società" },
+      "text": {
+        "de": "Die Mitglieder der Gruppe können deine Telefonnummer sehen.",
+        "en": "Members of the group can see your phone number.",
+        "fr": "Les membres du groupe peuvent voir ton numéro de téléphone.",
+        "it": "I membri del gruppo possono vedere il tuo numero di telefono."
+      },
+      "actions": [
+        { "label": { "de": "Zur WhatsApp-Gruppe", "en": "Join the WhatsApp group", "fr": "Rejoindre le groupe WhatsApp", "it": "Entra nel gruppo WhatsApp" }, "href": "https://chat.whatsapp.com/GLZA5sdjVK112IGjmCzgLs", "icon": "message-circle" }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": { "de": "Kontakt", "en": "Contact", "fr": "Contact", "it": "Contatto" },
+      "text": {
+        "de": "Fragen, Probleme oder Ideen? Schreib uns, oder nimm das Formular auf der Support-Seite.",
+        "en": "Questions, problems or ideas? Write to us, or use the form on the support page.",
+        "fr": "Questions, problèmes ou idées ? Écris-nous, ou utilise le formulaire de la page support.",
+        "it": "Domande, problemi o idee? Scrivici, oppure usa il modulo nella pagina del supporto."
+      },
+      "actions": [
+        { "label": { "de": "support@openvolley.app", "en": "support@openvolley.app", "fr": "support@openvolley.app", "it": "support@openvolley.app" }, "href": "mailto:support@openvolley.app", "icon": "mail" },
+        { "label": { "de": "Support-Formular", "en": "Support form", "fr": "Formulaire support", "it": "Modulo di supporto" }, "href": "{support}#contact", "icon": "life-buoy" }
+      ]
+    },
+    {
+      "id": "app",
+      "title": { "de": "App holen", "en": "Get the app", "fr": "Obtenir l'app", "it": "Ottieni l'app" },
+      "text": {
+        "de": "Im Browser, oder auf Computer, Handy oder Tablet installieren.",
+        "en": "Use it in the browser, or install it on your computer, phone or tablet.",
+        "fr": "Dans le navigateur, ou installée sur ordinateur, téléphone ou tablette.",
+        "it": "Nel browser, oppure installata su computer, telefono o tablet."
+      },
+      "downloads": true,
+      "actions": [
+        { "label": { "de": "Los gehts", "en": "Get started", "fr": "Premiers pas", "it": "Per iniziare" }, "href": "{start}", "icon": "compass" },
+        { "label": { "de": "Hilfe und Videos", "en": "Help and videos", "fr": "Aide et vidéos", "it": "Aiuto e video" }, "href": "{support}", "icon": "circle-help" },
+        { "label": { "de": "Status", "en": "Status", "fr": "État du service", "it": "Stato" }, "href": "https://status.openvolley.app", "icon": "activity" }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2026-12-22-escorer-training",
+      "date": "2026-12-22",
+      "kind": "course",
+      "at": "2027-01-21T18:00:00+01:00",
+      "until": "2027-01-21T18:00:00+01:00",
+      "title": { "de": "eScorer-Training", "en": "eScorer training", "fr": "Formation eScorer", "it": "Formazione eScorer" },
+      "text": {
+        "de": "Online, auf Englisch: {when} (Schweizer Zeit), etwa 1 Stunde. Der Link zum Beitreten steht oben bei den wichtigen Links. Ein Kurs auf Deutsch folgt, das Datum steht noch nicht fest.",
+        "en": "Online, in English: {when} (Swiss time), about 1 hour. The link to join is in the important links above. A course in German follows; its date is not fixed yet.",
+        "fr": "En ligne, en anglais : {when} (heure suisse), environ 1 heure. Le lien pour rejoindre le cours est dans les liens importants ci-dessus. Un cours en allemand suivra ; sa date n'est pas encore fixée.",
+        "it": "Online, in inglese: {when} (ora svizzera), circa 1 ora. Il link per partecipare è tra i link importanti qui sopra. Seguirà un corso in tedesco; la data non è ancora fissata."
+      }
+    },
+    {
+      "id": "2026-12-21-26-12-11",
+      "date": "2026-12-21",
+      "kind": "version",
+      "title": { "de": "OpenVolley 26.12.11", "en": "OpenVolley 26.12.11", "fr": "OpenVolley 26.12.11", "it": "OpenVolley 26.12.11" },
+      "items": {
+        "de": [
+          "iPad und iPhone: Die Seite federt beim Ziehen nicht mehr",
+          "Backup-Wiederherstellung fragt nach, wenn ein Ballwechsel das Team wechseln würde",
+          "Global: 6 oder 8 Wechsel pro Satz, 2. Libero optional (13–14 Spieler)",
+          "Tablets im Browser: ab 800×570 (z. B. Galaxy Tab S8 in Chrome)",
+          "Sicherheits- und Stabilitätskorrekturen"
+        ],
+        "en": [
+          "iPad and iPhone: the page no longer bounces when you drag it",
+          "Restoring a backup asks first if a rally would change team",
+          "Global: 6 or 8 substitutions per set, 2nd libero optional (13–14 players)",
+          "Tablets in a browser: works from 800×570 (e.g. Galaxy Tab S8 in Chrome)",
+          "Security and stability fixes"
+        ],
+        "fr": [
+          "iPad et iPhone : la page ne rebondit plus quand tu la fais glisser",
+          "La restauration d'une sauvegarde demande d'abord si un échange changerait d'équipe",
+          "Global : 6 ou 8 remplacements par set, 2e libéro facultatif (13–14 joueurs)",
+          "Tablettes dans le navigateur : dès 800×570",
+          "Corrections de sécurité et de stabilité"
+        ],
+        "it": [
+          "iPad e iPhone: la pagina non rimbalza più quando la trascini",
+          "Il ripristino di un backup chiede prima se uno scambio cambierebbe squadra",
+          "Global: 6 o 8 sostituzioni per set, 2° libero facoltativo (13–14 giocatori)",
+          "Tablet nel browser: da 800×570 (es. Galaxy Tab S8 in Chrome)",
+          "Correzioni di sicurezza e stabilità"
+        ]
+      },
+      "note": {
+        "de": "Im App Store steht auf iPhone und iPad noch Version 26.12.7. Die neue Version folgt in ein paar Tagen.",
+        "en": "The App Store still has 26.12.7 for iPhone and iPad. The new version can follow a few days later.",
+        "fr": "L'App Store propose encore la 26.12.7 pour iPhone et iPad. La nouvelle version peut arriver quelques jours plus tard.",
+        "it": "Su App Store per iPhone e iPad c'è ancora la 26.12.7. La nuova versione può arrivare tra qualche giorno."
+      }
+    },
+    {
+      "id": "2026-12-20-26-12-10",
+      "date": "2026-12-20",
+      "kind": "version",
+      "title": { "de": "OpenVolley 26.12.10", "en": "OpenVolley 26.12.10", "fr": "OpenVolley 26.12.10", "it": "OpenVolley 26.12.10" },
+      "items": {
+        "de": [
+          "Das Profil öffnet im Manager, schon angemeldet",
+          "Schweiz oder Global richtet sich bei jedem Start nach deinem Standort (ausser ein Spiel liegt auf dem Gerät)",
+          "«Für offline vorbereiten» steht jetzt unten auf der Startseite",
+          "Zugang nur per Anfrage und Freigabe (keine Einladungscodes mehr)",
+          "Korrekturen: Schliessen beim Startcheck, Update-Hinweis (Desktop)"
+        ],
+        "en": [
+          "Profile opens in the Manager, already signed in",
+          "Swiss or Global follows your location at every start (unless a match is on the device)",
+          "“Prepare for offline” moved to the bottom of Home",
+          "Access only by sign-up request and approval (no more invite codes)",
+          "Fixes: Dismiss on the start-up check, desktop update notice"
+        ],
+        "fr": [
+          "Le profil s'ouvre dans le Manager, déjà connecté",
+          "Suisse ou Global suit ta position à chaque démarrage (sauf si un match est sur l'appareil)",
+          "« Préparer hors ligne » est en bas de l'accueil",
+          "Accès uniquement sur demande et validation (plus de codes d'invitation)",
+          "Corrections : Fermer au contrôle de démarrage, avis de mise à jour (ordinateur)"
+        ],
+        "it": [
+          "Il profilo si apre nel Manager, già connesso",
+          "Svizzera o Global segue la tua posizione a ogni avvio (salvo una partita sul dispositivo)",
+          "«Prepara per offline» è in fondo alla home",
+          "Accesso solo con richiesta e approvazione (niente più codici d'invito)",
+          "Correzioni: Chiudi nel controllo d'avvio, avviso di aggiornamento su desktop"
+        ]
+      }
+    }
+  ]
+}
