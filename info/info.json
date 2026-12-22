@@ -11,7 +11,7 @@
         "it": "Online, in inglese: {when} (ora svizzera), circa 1 ora. Seguirà un corso in tedesco; la data non è ancora fissata."
       },
       "at": "2027-01-21T18:00:00+01:00",
-      "until": "2027-01-21T18:00:00+01:00",
+      "until": "2027-01-21T19:30:00+01:00",
       "actions": [
         { "label": { "de": "Mit Google Meet beitreten", "en": "Join on Google Meet", "fr": "Rejoindre sur Google Meet", "it": "Partecipa su Google Meet" }, "href": "https://meet.google.com/thm-ddns-rco", "icon": "video" }
       ]
@@ -66,7 +66,7 @@
       "date": "2026-12-22",
       "kind": "course",
       "at": "2027-01-21T18:00:00+01:00",
-      "until": "2027-01-21T18:00:00+01:00",
+      "until": "2027-01-21T19:30:00+01:00",
       "title": { "de": "eScorer-Training", "en": "eScorer training", "fr": "Formation eScorer", "it": "Formazione eScorer" },
       "text": {
         "de": "Online, auf Englisch: {when} (Schweizer Zeit), etwa 1 Stunde. Der Link zum Beitreten steht oben bei den wichtigen Links. Ein Kurs auf Deutsch folgt, das Datum steht noch nicht fest.",
@@ -111,10 +111,10 @@
         ]
       },
       "note": {
-        "de": "Im App Store steht auf iPhone und iPad noch Version 26.12.7. Die neue Version folgt in ein paar Tagen.",
+        "de": "Im App Store steht auf iPhone und iPad noch Version 26.12.7. Die neue Version kann ein paar Tage später kommen.",
         "en": "The App Store still has 26.12.7 for iPhone and iPad. The new version can follow a few days later.",
         "fr": "L'App Store propose encore la 26.12.7 pour iPhone et iPad. La nouvelle version peut arriver quelques jours plus tard.",
-        "it": "Su App Store per iPhone e iPad c'è ancora la 26.12.7. La nuova versione può arrivare tra qualche giorno."
+        "it": "Su App Store per iPhone e iPad c'è ancora la 26.12.7. La nuova versione può arrivare qualche giorno dopo."
       }
     },
     {

@@ -58,21 +58,26 @@ test('the course is dated in Swiss time, written out per language', async () => 
   assert.match(whenText('2027-01-21T18:00:00+01:00', 'de'), /Donnerstag, 21\. Januar 2027, 18:00/);
 });
 
-test('the notice board is built in four languages, with its entry', () => {
+test('the notice board is built in four languages, with its entry', async () => {
+  // what the page shows today: a dated entry drops out by itself, this test must not fail then
+  const { visibleEntries } = await mod;
+  const shown = visibleEntries(info.links, Date.now());
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'ov-info-'));
   execFileSync(process.execPath, [path.join(ROOT, 'support', 'build.mjs'), out], { stdio: 'pipe', timeout: 120000 });
   for (const l of LANGS) {
     const html = fs.readFileSync(path.join(out, l, 'info.html'), 'utf8');
     assert.ok(html.includes(`<html lang="${l}"`), l);
     assert.ok(html.includes(`href="https://openvolley.app/${l}/info"`), `${l}: canonical`);
-    assert.ok(html.includes('https://chat.whatsapp.com/GLZA5sdjVK112IGjmCzgLs'), `${l}: whatsapp`);
-    assert.ok(html.includes('https://meet.google.com/thm-ddns-rco'), `${l}: meet`);
-    assert.ok(html.includes('data-until="2027-01-21T18:00:00+01:00"'), `${l}: until for the browser`);
+    for (const e of shown) {
+      if (e.until) assert.ok(html.includes(`data-until="${e.until}"`), `${l}: ${e.id} until for the browser`);
+      for (const a of e.actions || []) if (/^https:/.test(a.href)) assert.ok(html.includes(a.href), `${l}: ${a.href}`);
+    }
     assert.ok(!/volleymanager/i.test(html), `${l}: no VolleyManager`);
     if (l === 'de') assert.ok(!html.includes('ß'), 'de: no ß');
   }
   assert.ok(fs.existsSync(path.join(out, 'info.html')), '/info entry');
   // the header of the other pages links the notice board
   assert.ok(fs.readFileSync(path.join(out, 'de', 'support.html'), 'utf8').includes('href="/de/info"'));
+  assert.match(fs.readFileSync(path.join(out, 'de', 'support.html'), 'utf8'), /class="legal-links"[^>]*><a href="\/de\/info">Aktuelles/);
   fs.rmSync(out, { recursive: true, force: true });
 });

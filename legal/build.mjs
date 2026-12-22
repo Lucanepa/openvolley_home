@@ -28,6 +28,8 @@ if (MAIN && !OUT) {
 
 const SITE = 'https://openvolley.app';
 const LANGS = ['de', 'en', 'fr', 'it'];
+// The footer's first link on every page: the top bar hides its links on a phone
+const NEWS = { de: 'Aktuelles', en: 'News', fr: 'Actualités', it: 'Novità' };
 const DOCS = ['privacy', 'impressum', 'terms', 'opensource', 'deleteaccount'];
 
 // Clean URLs. Cloudflare Pages serves /datenschutz from datenschutz.html.
@@ -318,7 +320,7 @@ const FOOTER_ICONS = 'Icons: <a href="https://lucide.dev">Lucide</a> (ISC) · Fo
 
 export function legalLinksHtml(lang, current) {
   const ui = UI[lang];
-  return DOCS.map((doc) => {
+  return `<a href="/${lang}/info">${NEWS[lang]}</a> · ` + DOCS.map((doc) => {
     const cur = doc === current ? ' aria-current="page"' : '';
     return `<a href="${ROUTES[lang][doc]}"${cur}>${esc(ui.links[doc])}</a>`;
   }).join(' · ');
