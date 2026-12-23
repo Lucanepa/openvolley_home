@@ -58,6 +58,19 @@
         { "label": { "de": "Hilfe und Videos", "en": "Help and videos", "fr": "Aide et vidéos", "it": "Aiuto e video" }, "href": "{support}", "icon": "circle-help" },
         { "label": { "de": "Status", "en": "Status", "fr": "État du service", "it": "Stato" }, "href": "https://status.openvolley.app", "icon": "activity" }
       ]
+    },
+    {
+      "id": "reliability",
+      "title": { "de": "Kann man sich auf OpenVolley verlassen?", "en": "Can you rely on OpenVolley?", "fr": "Peut-on se fier à OpenVolley ?", "it": "Ci si può fidare di OpenVolley?" },
+      "text": {
+        "de": "Was ohne Internet funktioniert, unser Ziel für die Verfügbarkeit und was passiert, wenn etwas schiefgeht.",
+        "en": "What works without internet, what we aim for, and what happens when something goes wrong.",
+        "fr": "Ce qui marche sans internet, notre objectif de disponibilité et ce qui se passe si quelque chose ne va pas.",
+        "it": "Cosa funziona senza internet, il nostro obiettivo di disponibilità e cosa succede se qualcosa va storto."
+      },
+      "actions": [
+        { "label": { "de": "Mehr dazu", "en": "Read more", "fr": "En savoir plus", "it": "Scopri di più" }, "href": "{reliability}", "icon": "shield-check" }
+      ]
     }
   ],
   "posts": [
