@@ -133,3 +133,7 @@ backend mails support@openvolley.app with Reply-To the user, which FreeScout
 `action` and its Send button is disabled until the script runs, so without
 JavaScript nothing is posted and the page says to write to
 support@openvolley.app.
+
+## Reliability page (/reliability)
+
+The words of "Can you rely on OpenVolley?" are in `support/reliability.mjs` (four languages, one object per language). `support/build.mjs` (`reliabilityPage`) renders them. Keep the facts in step with the app help and the privacy policy. The link to the page is in `info/info.json` (card "reliability") and in the footer (`legal/build.mjs`). Tests: `test/reliability.test.js`.

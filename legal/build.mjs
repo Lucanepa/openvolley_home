@@ -15,6 +15,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { RELIABILITY, RELIABILITY_ROUTES } from '../support/reliability.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 // Run by build.sh it writes the pages; imported (support/build.mjs) it only
@@ -320,7 +321,7 @@ const FOOTER_ICONS = 'Icons: <a href="https://lucide.dev">Lucide</a> (ISC) · Fo
 
 export function legalLinksHtml(lang, current) {
   const ui = UI[lang];
-  return `<a href="/${lang}/info">${NEWS[lang]}</a> · ` + DOCS.map((doc) => {
+  return `<a href="/${lang}/info">${NEWS[lang]}</a> · <a href="${RELIABILITY_ROUTES[lang]}">${RELIABILITY[lang].nav}</a> · ` + DOCS.map((doc) => {
     const cur = doc === current ? ' aria-current="page"' : '';
     return `<a href="${ROUTES[lang][doc]}"${cur}>${esc(ui.links[doc])}</a>`;
   }).join(' · ');

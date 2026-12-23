@@ -21,6 +21,7 @@ import { ROUTES as LEGAL_ROUTES, legalLinksHtml, slug } from '../legal/build.mjs
 import { hyphenate } from './hyphenate.mjs';
 import { START } from './start.mjs';
 import { INFO, INFO_ROUTES, INFO_ENTRY, visibleEntries, newestFirst, whenText, dateText } from './info.mjs';
+import { RELIABILITY, RELIABILITY_ROUTES, RELIABILITY_ENTRY } from './reliability.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -1276,7 +1277,7 @@ function infoPage(lang, info, { entry = false, now = Date.now() } = {}) {
     const cur = l === lang ? ' aria-current="page"' : '';
     return `<a href="${INFO_ROUTES[l]}" lang="${l}" hreflang="${l}" title="${UI[l].name}"${cur}>${l.toUpperCase()}</a>`;
   }).join('');
-  const resolve = (href) => href.replace('{support}', ROUTES[lang]).replace('{start}', START_ROUTES[lang]);
+  const resolve = (href) => href.replace('{support}', ROUTES[lang]).replace('{start}', START_ROUTES[lang]).replace('{reliability}', RELIABILITY_ROUTES[lang]);
   const btn = (href, label, ic) => `<a class="btn btn-ghost btn-sm" href="${esc(resolve(href))}">${icon(ic)}${t(label, lang)}</a>`;
   const card = (e) => {
     const text = fill(e.text[lang], { when: e.at ? whenText(e.at, lang) : '' });
@@ -1372,6 +1373,92 @@ ${alternates}
 `;
 }
 
+/**
+ * "Can you rely on OpenVolley?": the words in support/reliability.mjs, one card
+ * per point (offline, goal, status, load test, data, trouble, who is behind it).
+ * {terms}, {privacy} and {imprint} in the links are the language's legal pages.
+ */
+function reliabilityPage(lang, { entry = false } = {}) {
+  const ui = UI[lang];
+  const w = RELIABILITY[lang];
+  const url = SITE + RELIABILITY_ROUTES[lang];
+  const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l}" href="${SITE}${RELIABILITY_ROUTES[l]}">`).join('\n');
+  const switcher = LANGS.map((l) => {
+    const cur = l === lang ? ' aria-current="page"' : '';
+    return `<a href="${RELIABILITY_ROUTES[l]}" lang="${l}" hreflang="${l}" title="${UI[l].name}"${cur}>${l.toUpperCase()}</a>`;
+  }).join('');
+  const legal = LEGAL_ROUTES[lang];
+  const resolve = (href) => href.replace('{terms}', legal.terms).replace('{privacy}', legal.privacy).replace('{imprint}', legal.impressum);
+  const btn = (a) => `<a class="btn btn-ghost btn-sm" href="${esc(resolve(a.href))}">${icon(a.icon)}${t(a.label, lang)}</a>`;
+  const card = (c) => {
+    const lists = (c.lists || []).map((l) => `<p class="news-note">${prose(l.lead, lang)}</p>
+          <ul class="news-points">${l.items.map((x) => `<li>${prose(x, lang)}</li>`).join('')}</ul>`).join('\n          ');
+    return `<li class="card info-card" id="${c.id}">
+          <h2 class="info-title" id="${c.id}-title">${t(c.title, lang)}</h2>
+          <p class="info-text">${prose(c.text, lang)}</p>
+          ${lists}
+          ${c.more ? `<p class="info-text">${prose(c.more, lang)}</p>` : ''}
+          ${c.note ? `<p class="news-note">${prose(c.note, lang)}</p>` : ''}
+          ${c.actions ? `<div class="actions">${c.actions.map(btn).join('')}</div>` : ''}
+        </li>`;
+  };
+  return `<!DOCTYPE html>
+<html lang="${lang}"${entry ? ' data-lang-entry="always"' : ''}>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>${esc(typo(w.title, lang))} – OpenVolley</title>
+  <meta name="description" content="${esc(typo(w.description, lang))}">
+  <meta name="theme-color" content="#e2001a">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="${url}">
+${alternates}
+  <link rel="alternate" hreflang="x-default" href="${SITE}${RELIABILITY_ENTRY}">
+  <script src="/lang.js"></script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenVolley">
+  <meta property="og:title" content="${esc(typo(w.title, lang))} – OpenVolley">
+  <meta property="og:description" content="${esc(typo(w.description, lang))}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${SITE}/assets/brand/og-image.png">
+
+  <link rel="preload" href="/assets/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/landing.css">
+  <link rel="stylesheet" href="/legal.css">
+  <link rel="stylesheet" href="/support.css">
+</head>
+
+<body class="support-page info-page">
+  <a class="skip-link" href="#main">${esc(ui.skip)}</a>
+
+  ${headerHtml(lang, ui, switcher, 'reliability')}
+
+  <main id="main" class="wrap support-main">
+    <section class="card support-hero" aria-labelledby="reliability-title">
+      <p class="eyebrow">${t(w.eyebrow, lang)}</p>
+      <h1 id="reliability-title">${t(w.title, lang)}</h1>
+      <p class="lead">${prose(w.lead, lang)}</p>
+    </section>
+
+    <section class="info-section" aria-label="${esc(typo(w.title, lang))}">
+      <ol class="info-cards">
+          ${w.cards.map(card).join('\n          ')}
+      </ol>
+    </section>
+  </main>
+
+  ${footerHtml(lang, ui)}
+</body>
+
+</html>
+`;
+}
+
 function offlineFile(dir, file) {
   const buf = readFileSync(join(dir, file));
   return { file, bytes: buf.length, sha256: createHash('sha256').update(buf).digest('hex') };
@@ -1448,6 +1535,14 @@ function build() {
     writeFileSync(outFile, infoPage(lang, info));
   }
   writeFileSync(join(OUT, `${INFO_ENTRY.slice(1)}.html`), infoPage('de', info, { entry: true }));
+
+  // "Can you rely on OpenVolley?": /<lang>/reliability per language, /reliability the entry (German copy, as /info)
+  for (const lang of LANGS) {
+    const outFile = join(OUT, `${RELIABILITY_ROUTES[lang].slice(1)}.html`);
+    mkdirSync(dirname(outFile), { recursive: true });
+    writeFileSync(outFile, reliabilityPage(lang));
+  }
+  writeFileSync(join(OUT, `${RELIABILITY_ENTRY.slice(1)}.html`), reliabilityPage('de', { entry: true }));
 
   // The videos at /support/videos/<id>.mp4 (the app streams them from there too)
   const videoDir = join(OUT, VIDEO_URL.slice(1));
