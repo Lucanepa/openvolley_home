@@ -75,6 +75,47 @@
   ],
   "posts": [
     {
+      "id": "2026-12-23-26-12-12",
+      "date": "2026-12-23",
+      "kind": "version",
+      "title": {
+        "de": "OpenVolley 26.12.12",
+        "en": "OpenVolley 26.12.12",
+        "fr": "OpenVolley 26.12.12",
+        "it": "OpenVolley 26.12.12"
+      },
+      "items": {
+        "de": [
+          "«Match-Info senden» schickt dir jetzt auch die Spiel-PIN per E-Mail",
+          "Spielaufbau: kürzer, ohne die grauen Hinweise",
+          "Das E-Ink-Design ist weg; hell und dunkel bleiben",
+          "Diktat: Die Seite scrollt mit Maus oder Trackpad überall",
+          "Manager-Kalender: nur Spiele deiner Region, keine nationalen Ligen"
+        ],
+        "en": [
+          "\"Send match info\" now also emails you the game PIN",
+          "Match setup: shorter, without the grey notes",
+          "The e-ink theme is gone; light and dark stay",
+          "Dictation: the page scrolls with a mouse or trackpad everywhere",
+          "Manager calendar: only your region's games, no national leagues"
+        ],
+        "fr": [
+          "« Envoyer les infos du match » t'envoie aussi le PIN du match par e-mail",
+          "Préparation du match : plus courte, sans les notes grises",
+          "Le thème e-ink disparaît ; clair et sombre restent",
+          "Dictée : la page défile partout avec la souris ou le trackpad",
+          "Calendrier Manager : seulement les matchs de ta région, sans ligues nationales"
+        ],
+        "it": [
+          "«Invia le info della partita» ti manda per e-mail anche il PIN della partita",
+          "Impostazione partita: più corta, senza le note grigie",
+          "Il tema e-ink non c'è più; restano chiaro e scuro",
+          "Dettatura: la pagina scorre ovunque con mouse o trackpad",
+          "Calendario Manager: solo partite della tua regione, senza leghe nazionali"
+        ]
+      }
+    },
+    {
       "id": "2026-12-22-escorer-training",
       "date": "2026-12-22",
       "kind": "course",
