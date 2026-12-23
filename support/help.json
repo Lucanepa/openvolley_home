@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T11:09:57.194Z",
-  "appVersion": "26.12.7",
+  "generatedAt": "2026-12-23T16:36:52.115Z",
+  "appVersion": "26.12.12",
   "languages": [
     "en",
     "de",
@@ -166,10 +166,10 @@
             "it": "Come cambio la lingua o le impostazioni?"
           },
           "answer": {
-            "en": "The language is in the menu (☰) of the header. The other settings are in “Options”: on Home, in Match setup, or on the scoring screen under Match › Options. There you find “Tool” (Swiss or Global, on Home), “Theme” (“Light”, “Dark” for a dim hall, “E-ink” in black and white for bright light), “Show tap hints” (the small finger on the buttons you can tap now) and “Interval between sets” (the countdown of each break between sets; when the break after set 2 is extended to 10 minutes, switch on “10-minute interval after set 2” in Match info instead).",
-            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in «Optionen»: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du «Werkzeug» (Swiss oder Global, auf Home), «Farbschema» («Hell», «Dunkel» für eine dunkle Halle, «E-Ink» schwarz-weiss für helles Licht), «Tipp-Hinweise anzeigen» (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und «Pause zwischen den Sätzen» (der Countdown jeder Pause zwischen zwei Sätzen; wird die Pause nach Satz 2 auf 10 Minuten verlängert, schalte stattdessen «10-Minuten-Pause nach Satz 2» in den Spielinfos ein).",
-            "fr": "La langue est dans le menu (☰) de l'en-tête. Les autres réglages sont dans « Options » : sur l'accueil, dans la préparation du match ou dans l'écran de marque sous Match › Options. Tu y trouves « Outil » (Swiss ou Global, sur l'accueil), « Thème » (« Clair », « Sombre » pour une salle sombre, « E-ink » en noir et blanc pour une lumière vive), « Afficher le doigt sur les boutons » (le petit doigt sur les boutons que tu peux toucher maintenant) et « Pause entre les sets » (le compte à rebours de chaque pause entre deux sets ; si la pause après le set 2 est prolongée à 10 minutes, active plutôt « Pause de 10 minutes après le set 2 » dans les infos du match).",
-            "it": "La lingua è nel menu (☰) dell'intestazione. Le altre impostazioni sono in «Opzioni»: nella pagina iniziale, nell'impostazione partita o nella schermata di segnatura sotto Partita › Opzioni. Lì trovi «Strumento» (Swiss o Global, nella pagina iniziale), «Tema» («Chiaro», «Scuro» per una palestra buia, «E-ink» in bianco e nero per la luce forte), «Mostra il dito sui pulsanti» (il piccolo dito sui pulsanti che puoi toccare adesso) e «Pausa tra i set» (il conto alla rovescia di ogni pausa tra due set; se la pausa dopo il set 2 viene prolungata a 10 minuti, attiva invece «Intervallo di 10 minuti dopo il set 2» nelle info della partita)."
+            "en": "The language is in the menu (☰) of the header. The other settings are in “Options”: on Home, in Match setup, or on the scoring screen under Match › Options. There you find “Tool” (Swiss or Global, on Home), “Theme” (“Light”, “Dark” for a dim hall), “Show tap hints” (the small finger on the buttons you can tap now) and “Interval between sets” (the countdown of each break between sets; when the break after set 2 is extended to 10 minutes, switch on “10-minute interval after set 2” in Match info instead).",
+            "de": "Die Sprache ist im Menü (☰) der Kopfzeile. Die anderen Einstellungen sind in «Optionen»: auf Home, in der Spieleinrichtung oder im Schreibbildschirm unter Spiel › Optionen. Dort findest du «Werkzeug» (Swiss oder Global, auf Home), «Farbschema» («Hell», «Dunkel» für eine dunkle Halle), «Tipp-Hinweise anzeigen» (der kleine Finger auf den Knöpfen, die du gerade antippen kannst) und «Pause zwischen den Sätzen» (der Countdown jeder Pause zwischen zwei Sätzen; wird die Pause nach Satz 2 auf 10 Minuten verlängert, schalte stattdessen «10-Minuten-Pause nach Satz 2» in den Spielinfos ein).",
+            "fr": "La langue est dans le menu (☰) de l'en-tête. Les autres réglages sont dans « Options » : sur l'accueil, dans la préparation du match ou dans l'écran de marque sous Match › Options. Tu y trouves « Outil » (Swiss ou Global, sur l'accueil), « Thème » (« Clair », « Sombre » pour une salle sombre), « Afficher le doigt sur les boutons » (le petit doigt sur les boutons que tu peux toucher maintenant) et « Pause entre les sets » (le compte à rebours de chaque pause entre deux sets ; si la pause après le set 2 est prolongée à 10 minutes, active plutôt « Pause de 10 minutes après le set 2 » dans les infos du match).",
+            "it": "La lingua è nel menu (☰) dell'intestazione. Le altre impostazioni sono in «Opzioni»: nella pagina iniziale, nell'impostazione partita o nella schermata di segnatura sotto Partita › Opzioni. Lì trovi «Strumento» (Swiss o Global, nella pagina iniziale), «Tema» («Chiaro», «Scuro» per una palestra buia), «Mostra il dito sui pulsanti» (il piccolo dito sui pulsanti che puoi toccare adesso) e «Pausa tra i set» (il conto alla rovescia di ogni pausa tra due set; se la pausa dopo il set 2 viene prolungata a 10 minuti, attiva invece «Intervallo di 10 minuti dopo il set 2» nelle info della partita)."
           }
         },
         {
@@ -181,10 +181,10 @@
             "it": "Svizzera o Globale?"
           },
           "answer": {
-            "en": "The app picks the tool from where you are: in Switzerland “Swiss” (Swiss league games from the official schedule, the Einsatzliste and rosters, no account needed; signed in, also your club's games, club rosters and the cloud), anywhere else “Global” (any tournament or friendly, no sign-in, games and rosters from Excel; teams and players stay on this device). Only if that check fails does it ask “How do you use OpenVolley?”. Change it in “Options” › “Tool”, as long as no match is on this device.",
-            "de": "Die App wählt das Werkzeug nach deinem Standort: in der Schweiz «Schweiz» (Schweizer Ligaspiele aus dem offiziellen Spielplan, Einsatzliste und Kader, ohne Konto möglich; angemeldet auch die Spiele deines Vereins, Vereinskader und die Cloud), überall sonst «Global» (jedes Turnier oder Freundschaftsspiel, ohne Anmeldung, Spiele und Kader aus Excel; Teams und Spieler bleiben auf diesem Gerät). Nur wenn diese Prüfung scheitert, fragt sie «Wie nutzt du OpenVolley?». Du kannst das in «Optionen» › «Werkzeug» ändern, solange kein Spiel auf diesem Gerät ist.",
-            "fr": "L'app choisit l'outil selon l'endroit où tu te trouves : en Suisse « Suisse » (les matchs des ligues suisses du calendrier officiel, l'Einsatzliste et les effectifs, sans compte ; connecté, aussi les matchs de ton club, les effectifs du club et le cloud), ailleurs « Global » (n'importe quel tournoi ou match entre amis, sans connexion, matchs et effectifs depuis Excel ; les équipes et les joueurs restent sur cet appareil). Seulement si cette vérification échoue, elle demande « Comment utilises-tu OpenVolley ? ». Change-le dans « Options » › « Outil », tant qu'aucun match n'est sur cet appareil.",
-            "it": "L'app sceglie lo strumento in base a dove ti trovi: in Svizzera «Svizzera» (partite dei campionati svizzeri dal calendario ufficiale, Einsatzliste e roster, senza account; con l'accesso anche le partite della tua società, i roster della società e il cloud), altrove «Globale» (qualsiasi torneo o amichevole, senza accesso, partite e roster da Excel; squadre e giocatori restano su questo dispositivo). Solo se questo controllo non riesce chiede «Come usi OpenVolley?». Puoi cambiarlo in «Opzioni» › «Strumento», finché su questo dispositivo non c'è nessuna partita."
+            "en": "The app picks the tool from where you are: in Switzerland “Swiss” (Swiss league games from the official schedule, the Einsatzliste and rosters, no account needed; signed in, also your club's games, club rosters and the cloud), anywhere else “Global” (any tournament or friendly, no sign-in, games and rosters from Excel; teams and players stay on this device). Only if that check fails does it ask “How do you use OpenVolley?”. Change it in “Options” › “Tool”, as long as no match is on this device. It checks again at every start while no match is on this device, so a change in Options lasts until the app restarts.",
+            "de": "Die App wählt das Werkzeug nach deinem Standort: in der Schweiz «Schweiz» (Schweizer Ligaspiele aus dem offiziellen Spielplan, Einsatzliste und Kader, ohne Konto möglich; angemeldet auch die Spiele deines Vereins, Vereinskader und die Cloud), überall sonst «Global» (jedes Turnier oder Freundschaftsspiel, ohne Anmeldung, Spiele und Kader aus Excel; Teams und Spieler bleiben auf diesem Gerät). Nur wenn diese Prüfung scheitert, fragt sie «Wie nutzt du OpenVolley?». Du kannst das in «Optionen» › «Werkzeug» ändern, solange kein Spiel auf diesem Gerät ist. Bei jedem Start prüft sie das neu, solange kein Spiel auf diesem Gerät ist; eine Änderung in den Optionen gilt also bis zum nächsten Start.",
+            "fr": "L'app choisit l'outil selon l'endroit où tu te trouves : en Suisse « Suisse » (les matchs des ligues suisses du calendrier officiel, l'Einsatzliste et les effectifs, sans compte ; connecté, aussi les matchs de ton club, les effectifs du club et le cloud), ailleurs « Global » (n'importe quel tournoi ou match entre amis, sans connexion, matchs et effectifs depuis Excel ; les équipes et les joueurs restent sur cet appareil). Seulement si cette vérification échoue, elle demande « Comment utilises-tu OpenVolley ? ». Change-le dans « Options » › « Outil », tant qu'aucun match n'est sur cet appareil. Elle vérifie à nouveau à chaque démarrage tant qu’aucun match n’est sur cet appareil : un changement dans les Options vaut donc jusqu’au prochain démarrage.",
+            "it": "L'app sceglie lo strumento in base a dove ti trovi: in Svizzera «Svizzera» (partite dei campionati svizzeri dal calendario ufficiale, Einsatzliste e roster, senza account; con l'accesso anche le partite della tua società, i roster della società e il cloud), altrove «Globale» (qualsiasi torneo o amichevole, senza accesso, partite e roster da Excel; squadre e giocatori restano su questo dispositivo). Solo se questo controllo non riesce chiede «Come usi OpenVolley?». Puoi cambiarlo in «Opzioni» › «Strumento», finché su questo dispositivo non c'è nessuna partita. Lo ricontrolla a ogni avvio finché su questo dispositivo non c’è nessuna partita: una modifica nelle Opzioni vale quindi fino al prossimo avvio."
           }
         },
         {
@@ -4181,10 +4181,10 @@
             "it": "Come passo da Svizzera a Globale?"
           },
           "answer": {
-            "en": "The app picks it from where you are at the first open; change it in “Options” › “Tool”. You can only switch while no match is on the device, so delete it first.",
-            "de": "Die App wählt es beim ersten Öffnen nach deinem Standort; ändern kannst du es in «Optionen» › «Werkzeug». Wechseln kannst du nur, solange kein Spiel auf dem Gerät ist, lösche es also zuerst.",
-            "fr": "L'app le choisit à la première ouverture selon l'endroit où tu te trouves ; change-le dans « Options » › « Outil ». Tu ne peux changer que si aucun match n'est sur l'appareil : supprime-le donc d'abord.",
-            "it": "L'app lo sceglie alla prima apertura in base a dove ti trovi; puoi cambiarlo in «Opzioni» › «Strumento». Puoi cambiare solo quando sul dispositivo non c'è nessuna partita, quindi eliminala prima."
+            "en": "The app picks it from where you are at every start while no match is on the device; change it in “Options” › “Tool”. You can only switch while no match is on the device, so delete it first.",
+            "de": "Die App wählt es bei jedem Start, solange kein Spiel auf dem Gerät ist, nach deinem Standort; ändern kannst du es in «Optionen» › «Werkzeug». Wechseln kannst du nur, solange kein Spiel auf dem Gerät ist, lösche es also zuerst.",
+            "fr": "L'app le choisit à chaque démarrage, tant qu’aucun match n’est sur l’appareil, selon l'endroit où tu te trouves ; change-le dans « Options » › « Outil ». Tu ne peux changer que si aucun match n'est sur l'appareil : supprime-le donc d'abord.",
+            "it": "L'app lo sceglie a ogni avvio, finché sul dispositivo non c’è nessuna partita, in base a dove ti trovi; puoi cambiarlo in «Opzioni» › «Strumento». Puoi cambiare solo quando sul dispositivo non c'è nessuna partita, quindi eliminala prima."
           }
         },
         {
@@ -4406,10 +4406,10 @@
             "it": "Dove gestisco la mia società?"
           },
           "answer": {
-            "en": "On manager.openvolley.app, with the same account as in the app. Tap “My Club”. Under it are Requests, Members, Teams, Licences, Invite Codes and API.",
-            "de": "Auf manager.openvolley.app, mit demselben Konto wie in der App. Tippe auf «Mein Verein». Darunter sind Anfragen, Mitglieder, Teams, Lizenzen, Einladungscodes und API.",
-            "fr": "Sur manager.openvolley.app, avec le même compte que dans l'app. Appuie sur « Mon club ». En dessous se trouvent Demandes, Membres, Équipes, Licences, Codes d'invitation et API.",
-            "it": "Su manager.openvolley.app, con lo stesso account dell'app. Tocca «La mia società». Lì sotto ci sono Richieste, Membri, Squadre, Licenze, Codici d'invito e API."
+            "en": "On manager.openvolley.app, with the same account as in the app. Tap “My Club”. Under it are Requests, Members, Teams and Licences.",
+            "de": "Auf manager.openvolley.app, mit demselben Konto wie in der App. Tippe auf „Mein Club“. Darunter stehen Anfragen, Mitglieder, Teams und Lizenzen.",
+            "fr": "Sur manager.openvolley.app, avec le même compte que dans l'app. Touche « Mon club ». Dessous, il y a Demandes, Membres, Équipes et Licences.",
+            "it": "Su manager.openvolley.app, con lo stesso account dell'app. Tocca «Il mio club». Sotto ci sono Richieste, Membri, Squadre e Licenze."
           }
         },
         {
@@ -4421,10 +4421,10 @@
             "it": "Non vedo «La mia società»."
           },
           "answer": {
-            "en": "Your account is not a club manager yet. An admin adds you on the club's page, or sends you a club manager link by e-mail. Ask your club or support@openvolley.app.",
-            "de": "Dein Konto ist noch nicht als Vereinsverantwortliche/r eingetragen. Ein Admin fügt dich auf der Seite des Vereins hinzu oder schickt dir per E-Mail einen Link als Vereinsverantwortliche/r. Frage deinen Verein oder support@openvolley.app.",
-            "fr": "Ton compte n'est pas encore responsable du club. Un administrateur t'ajoute sur la page du club, ou t'envoie par e-mail un lien de responsable du club. Demande à ton club ou à support@openvolley.app.",
-            "it": "Il tuo account non è ancora responsabile della società. Un amministratore ti aggiunge nella pagina della società, o ti invia via e-mail un link da responsabile della società. Chiedi alla tua società o a support@openvolley.app."
+            "en": "Your account is not a club manager yet. An admin adds you on the club's page. Ask your club or support@openvolley.app.",
+            "de": "Dein Konto ist noch kein Club-Manager. Ein Admin fügt dich auf der Seite des Clubs hinzu. Frag deinen Club oder support@openvolley.app.",
+            "fr": "Ton compte n'est pas encore manager de club. Un admin t'ajoute sur la page du club. Demande à ton club ou à support@openvolley.app.",
+            "it": "Il tuo account non è ancora manager di società. Un admin ti aggiunge nella pagina della società. Chiedi alla tua società o a support@openvolley.app."
           }
         },
         {
@@ -4458,18 +4458,18 @@
           }
         },
         {
-          "id": "inviteCodes",
+          "id": "askAccess",
           "question": {
-            "en": "How do I give a scorer access?",
-            "de": "Wie gebe ich einem Schreiber Zugang?",
-            "fr": "Comment donner l'accès à un marqueur ?",
-            "it": "Come do l'accesso a un segnapunti?"
+            "en": "How do I give someone access?",
+            "de": "Wie gebe ich jemandem Zugang?",
+            "fr": "Comment donner accès à quelqu'un ?",
+            "it": "Come do accesso a una persona?"
           },
           "answer": {
-            "en": "Open “Invite Codes” and tap “New invite code”. Choose Scorer or Referee, how many people may use it (1 to 50) and until when (at most 90 days ahead). Send the code: whoever enters it gets the role and your club at once.",
-            "de": "Öffne «Einladungscodes» und tippe auf «Neuer Einladungscode». Wähle Schreiber oder Schiedsrichter, wie viele Personen ihn verwenden dürfen (1 bis 50) und bis wann (höchstens 90 Tage im Voraus). Schicke den Code: Wer ihn eingibt, erhält sofort die Rolle und deinen Verein.",
-            "fr": "Ouvre « Codes d'invitation » et appuie sur « Nouveau code d’invitation ». Choisis Marqueur ou Arbitre, combien de personnes peuvent l'utiliser (1 à 50) et jusqu'à quand (au plus 90 jours à l'avance). Envoie le code : quiconque le saisit reçoit aussitôt le rôle et ton club.",
-            "it": "Apri «Codici d'invito» e tocca «Nuovo codice d’invito». Scegli Segnapunti o Arbitro, quante persone possono usarlo (da 1 a 50) e fino a quando (al massimo 90 giorni). Invia il codice: chi lo inserisce riceve subito il ruolo e la tua società."
+            "en": "There are no invite codes any more. The person signs up in Manager and asks for the role it needs. Once you approve the request, the role is there at once.",
+            "de": "Es gibt keine Einladungscodes mehr. Die Person meldet sich in Manager an und fragt die Rolle an, die sie braucht. Sobald du die Anfrage freigibst, hat sie die Rolle sofort.",
+            "fr": "Il n'y a plus de codes d'invitation. La personne s'inscrit dans Manager et demande le rôle dont elle a besoin. Dès que tu valides la demande, le rôle est là.",
+            "it": "Non ci sono più codici di invito. La persona si registra in Manager e chiede il ruolo che le serve. Appena approvi la richiesta, il ruolo c'è subito."
           }
         },
         {
@@ -4481,10 +4481,10 @@
             "it": "Possiamo avere più di un responsabile della società?"
           },
           "answer": {
-            "en": "Yes. An admin adds them on the club's page, picked from your club's accounts or with a club manager link sent by e-mail. The link works once, for 14 days.",
-            "de": "Ja. Ein Admin fügt sie auf der Seite des Vereins hinzu, ausgewählt aus den Konten deines Vereins oder mit einem Link als Vereinsverantwortliche/r per E-Mail. Der Link funktioniert einmal, während 14 Tagen.",
-            "fr": "Oui. Un administrateur les ajoute sur la page du club, en les choisissant parmi les comptes de ton club ou avec un lien de responsable du club envoyé par e-mail. Le lien fonctionne une fois, pendant 14 jours.",
-            "it": "Sì. Un amministratore li aggiunge nella pagina della società, scelti tra gli account della tua società o con un link da responsabile della società inviato via e-mail. Il link funziona una volta, per 14 giorni."
+            "en": "Yes. An admin adds them on the club's page, picked from the club's accounts. Anyone else first asks for a role, and gets it once it is approved.",
+            "de": "Ja. Ein Admin fügt sie auf der Seite des Clubs hinzu, aus den Konten des Clubs. Alle anderen fragen zuerst eine Rolle an und erhalten sie, sobald sie freigegeben ist.",
+            "fr": "Oui. Un admin les ajoute sur la page du club, parmi les comptes du club. Les autres demandent d'abord un rôle, et l'obtiennent une fois la demande validée.",
+            "it": "Sì. Un admin li aggiunge nella pagina della società, scegliendoli tra gli account della società. Gli altri chiedono prima un ruolo e lo ottengono quando la richiesta è approvata."
           }
         },
         {
@@ -4535,166 +4535,6 @@
       ]
     },
     {
-      "id": "team-links",
-      "url": "https://openvolley.app/support#team-links",
-      "title": {
-        "en": "Team links",
-        "de": "Team-Links",
-        "fr": "Liens d'équipe",
-        "it": "Link per le squadre"
-      },
-      "video": null,
-      "screens": [
-        {
-          "id": "manageMyClubTeams",
-          "app": "manager",
-          "name": {
-            "en": "Manager",
-            "de": "Manager",
-            "fr": "Gestion",
-            "it": "Manager"
-          }
-        },
-        {
-          "id": "manageMyTeams",
-          "app": "manager",
-          "name": {
-            "en": "Manager",
-            "de": "Manager",
-            "fr": "Gestion",
-            "it": "Manager"
-          }
-        },
-        {
-          "id": "manageMyClub",
-          "app": "manager",
-          "name": {
-            "en": "Manager",
-            "de": "Manager",
-            "fr": "Gestion",
-            "it": "Manager"
-          }
-        },
-        {
-          "id": "manageAdmin",
-          "app": "manager",
-          "name": {
-            "en": "Manager",
-            "de": "Manager",
-            "fr": "Gestion",
-            "it": "Manager"
-          }
-        }
-      ],
-      "faq": [
-        {
-          "id": "what",
-          "question": {
-            "en": "What is a team link?",
-            "de": "Was ist ein Team-Link?",
-            "fr": "Qu'est-ce qu'un lien d'équipe ?",
-            "it": "Cos'è un link per la squadra?"
-          },
-          "answer": {
-            "en": "A link for a team's coach or manager. Whoever opens it and signs in becomes team manager of that team: they keep its players up to date and send each game's roster ahead.",
-            "de": "Ein Link für den Trainer oder die verantwortliche Person eines Teams. Wer ihn öffnet und sich anmeldet, wird Teamverantwortliche/r dieses Teams: hält dessen Spieler aktuell und schickt den Kader jedes Spiels vorab.",
-            "fr": "Un lien pour le coach ou le responsable d'une équipe. Quiconque l'ouvre et se connecte devient responsable d'équipe de cette équipe : il tient ses joueurs à jour et envoie à l'avance la liste de chaque match.",
-            "it": "Un link per l'allenatore o il responsabile di una squadra. Chi lo apre ed effettua l'accesso diventa responsabile di quella squadra: tiene aggiornati i suoi giocatori e invia in anticipo l'elenco di ogni partita."
-          }
-        },
-        {
-          "id": "create",
-          "question": {
-            "en": "How do I make one?",
-            "de": "Wie erstelle ich einen?",
-            "fr": "Comment en créer un ?",
-            "it": "Come ne creo uno?"
-          },
-          "answer": {
-            "en": "My Club › Teams, then “Create link” at the team. A ready message with the link appears: tap “Share”, “Copy message” or “Copy link”.",
-            "de": "Mein Verein › Teams, dann «Link erstellen» beim Team. Eine fertige Nachricht mit dem Link erscheint: Tippe auf «Teilen», «Nachricht kopieren» oder «Link kopieren».",
-            "fr": "Mon club › Équipes, puis « Créer un lien » à côté de l'équipe. Un message prêt avec le lien apparaît : appuie sur « Partager », « Copier le message » ou « Copier le lien ».",
-            "it": "La mia società › Squadre, poi «Crea link» accanto alla squadra. Compare un messaggio pronto con il link: tocca «Condividi», «Copia messaggio» o «Copia link»."
-          }
-        },
-        {
-          "id": "once",
-          "question": {
-            "en": "I closed the window. Where is the link?",
-            "de": "Ich habe das Fenster geschlossen. Wo ist der Link?",
-            "fr": "J'ai fermé la fenêtre. Où est le lien ?",
-            "it": "Ho chiuso la finestra. Dov'è il link?"
-          },
-          "answer": {
-            "en": "It is shown only once. Make a new one with “Create link”.",
-            "de": "Er wird nur einmal angezeigt. Erstelle mit «Link erstellen» einen neuen.",
-            "fr": "Il n'est affiché qu'une seule fois. Crées-en un nouveau avec « Créer un lien ».",
-            "it": "Viene mostrato una sola volta. Creane uno nuovo con «Crea link»."
-          }
-        },
-        {
-          "id": "limits",
-          "question": {
-            "en": "How long does a link work?",
-            "de": "Wie lange funktioniert ein Link?",
-            "fr": "Combien de temps un lien fonctionne-t-il ?",
-            "it": "Per quanto tempo funziona un link?"
-          },
-          "answer": {
-            "en": "For 3 people and 30 days; the message says until when. An unused link shows as an open link at the team. “Invite Codes” lists it too, and “Revoke” ends it.",
-            "de": "Für 3 Personen und 30 Tage; die Nachricht sagt, bis wann. Ein unbenutzter Link erscheint beim Team als offener Link. «Einladungscodes» listet ihn auch, und «Widerrufen» beendet ihn.",
-            "fr": "Pour 3 personnes et 30 jours ; le message indique jusqu'à quand. Un lien pas encore utilisé s'affiche comme lien ouvert à côté de l'équipe. « Codes d'invitation » le liste aussi, et « Révoquer » y met fin.",
-            "it": "Per 3 persone e 30 giorni; il messaggio dice fino a quando. Un link non usato compare come link aperto accanto alla squadra. Lo elenca anche «Codici d'invito», e «Revoca» lo chiude."
-          }
-        },
-        {
-          "id": "who",
-          "question": {
-            "en": "How do I see who manages a team?",
-            "de": "Wie sehe ich, wer ein Team verwaltet?",
-            "fr": "Comment voir qui gère une équipe ?",
-            "it": "Come vedo chi gestisce una squadra?"
-          },
-          "answer": {
-            "en": "Their name appears at the team once they opened the link and said yes. The × beside the name takes the team away from them; their account stays.",
-            "de": "Der Name erscheint beim Team, sobald die Person den Link geöffnet und Ja gesagt hat. Das × neben dem Namen nimmt ihr das Team weg; ihr Konto bleibt.",
-            "fr": "Son nom apparaît à côté de l'équipe dès qu'il a ouvert le lien et dit oui. Le × à côté du nom lui retire l'équipe ; son compte reste.",
-            "it": "Il suo nome compare accanto alla squadra appena ha aperto il link e ha detto sì. La × accanto al nome gli toglie la squadra; il suo account resta."
-          }
-        },
-        {
-          "id": "open",
-          "question": {
-            "en": "I got a team link. What do I do?",
-            "de": "Ich habe einen Team-Link erhalten. Was tue ich?",
-            "fr": "J'ai reçu un lien d'équipe. Que faire ?",
-            "it": "Ho ricevuto un link per la squadra. Cosa faccio?"
-          },
-          "answer": {
-            "en": "Open it and sign in, or create an account first. When asked whether to manage the team with your e-mail, tap “Yes, with this account”. The team opens under “My Teams”. You don't need to tick anything under “What do you do?”.",
-            "de": "Öffne ihn und melde dich an, oder erstelle zuerst ein Konto. Wenn du gefragt wirst, ob du das Team mit deiner E-Mail verwalten willst, tippe auf «Ja, mit diesem Konto». Das Team öffnet sich unter «Meine Teams». Unter «Was machst du?» musst du nichts ankreuzen.",
-            "fr": "Ouvre-le et connecte-toi, ou crée d'abord un compte. Quand l'app te demande si tu veux gérer l'équipe avec ton e-mail, appuie sur « Oui, avec ce compte ». L'équipe s'ouvre sous « Mes équipes ». Tu n'as rien à cocher sous « Que fais-tu ? ».",
-            "it": "Aprilo ed effettua l'accesso, o crea prima un account. Quando ti chiede se gestire la squadra con la tua e-mail, tocca «Sì, con questo account». La squadra si apre in «Le mie squadre». Non devi spuntare niente in «Che cosa fai?»."
-          }
-        },
-        {
-          "id": "otherAccount",
-          "question": {
-            "en": "The link asks about the wrong account.",
-            "de": "Der Link fragt nach dem falschen Konto.",
-            "fr": "Le lien parle du mauvais compte.",
-            "it": "Il link chiede dell'account sbagliato."
-          },
-          "answer": {
-            "en": "Tap “Use another account” and sign in with the right one. “Forget this link” drops the link from this device.",
-            "de": "Tippe auf «Anderes Konto verwenden» und melde dich mit dem richtigen an. «Link vergessen» entfernt den Link von diesem Gerät.",
-            "fr": "Appuie sur « Utiliser un autre compte » et connecte-toi avec le bon. « Oublier ce lien » retire le lien de cet appareil.",
-            "it": "Tocca «Usa un altro account» e accedi con quello giusto. «Dimentica questo link» toglie il link da questo dispositivo."
-          }
-        }
-      ]
-    },
-    {
       "id": "requests",
       "url": "https://openvolley.app/support#requests",
       "title": {
@@ -4726,7 +4566,7 @@
           }
         },
         {
-          "id": "manageAdmin",
+          "id": "manageMyTeams",
           "app": "manager",
           "name": {
             "en": "Manager",
@@ -4736,7 +4576,7 @@
           }
         },
         {
-          "id": "manageMyTeams",
+          "id": "manageAdmin",
           "app": "manager",
           "name": {
             "en": "Manager",
@@ -4841,10 +4681,10 @@
             "it": "Alla registrazione ho chiesto un ruolo. E adesso?"
           },
           "answer": {
-            "en": "The manager page lists your requests. An admin or your club approves them, and the page updates by itself. Until then you can score test matches, or enter an invite code if you have one.",
-            "de": "Die Manager-Seite listet deine Anfragen. Ein Admin oder dein Verein gibt sie frei, und die Seite aktualisiert sich von selbst. Bis dahin kannst du Testspiele erfassen oder einen Einladungscode eingeben, falls du einen hast.",
-            "fr": "La page de gestion liste tes demandes. Un administrateur ou ton club les valide, et la page se met à jour toute seule. D'ici là, tu peux marquer des matchs test, ou saisir un code d'invitation si tu en as un.",
-            "it": "La pagina del manager elenca le tue richieste. Un amministratore o la tua società le approva, e la pagina si aggiorna da sola. Fino ad allora puoi refertare partite test, o inserire un codice d'invito se ne hai uno."
+            "en": "The manager page lists your requests. An admin or your club approves them, and the page updates by itself. Until then you can score test matches.",
+            "de": "Die Manager-Seite zeigt deine Anfragen. Ein Admin oder dein Club gibt sie frei, und die Seite aktualisiert sich von selbst. Bis dahin kannst du Testspiele erfassen.",
+            "fr": "La page Manager affiche tes demandes. Un admin ou ton club les valide, et la page se met à jour toute seule. D'ici là, tu peux saisir des matchs d'essai.",
+            "it": "La pagina Manager elenca le tue richieste. Un admin o la tua società le approva e la pagina si aggiorna da sola. Fino ad allora puoi registrare partite di prova."
           }
         }
       ]
@@ -5361,10 +5201,10 @@
             "it": "Perché vedo pagine diverse da un mio collega?"
           },
           "answer": {
-            "en": "The menu follows your roles. Admins: accounts, invite codes, clubs, games, matches, scoresheets, logs, saved teams and settings. Competition managers: scoresheets, saved teams and settings. Club managers: My Club and My Teams. Team managers: My Teams.",
-            "de": "Das Menü folgt deinen Rollen. Admins: Konten, Einladungscodes, Vereine, offizielle Spiele, abgeschlossene Spiele, Matchblätter, Protokolle, gespeicherte Teams und Einstellungen. Wettbewerbsverantwortliche: Matchblätter, gespeicherte Teams und Einstellungen. Vereinsverantwortliche: Mein Verein und Meine Teams. Teamverantwortliche: Meine Teams.",
-            "fr": "Le menu suit tes rôles. Administrateurs : comptes, codes d'invitation, clubs, matchs officiels, matchs clôturés, feuilles de match, journaux, équipes enregistrées et réglages. Responsables de compétition : feuilles de match, équipes enregistrées et réglages. Responsables du club : Mon club et Mes équipes. Responsables d'équipe : Mes équipes.",
-            "it": "Il menu segue i tuoi ruoli. Amministratori: account, codici d'invito, società, partite, partite chiuse, referti, registri, squadre salvate e impostazioni. Responsabili competizione: referti, squadre salvate e impostazioni. Responsabili della società: La mia società e Le mie squadre. Responsabili della squadra: Le mie squadre."
+            "en": "The menu follows your roles. Admins: accounts, clubs, games, matches, scoresheets, logs, saved teams and settings. Competition managers: scoresheets, saved teams and settings. Club managers: My Club and My Teams. Team managers: My Teams.",
+            "de": "Das Menü folgt deinen Rollen. Admins: Accounts, Clubs, Spiele, Partien, Spielberichte, Protokolle, gespeicherte Teams und Einstellungen. Wettkampfleiter: Spielberichte, gespeicherte Teams und Einstellungen. Club-Manager: Mein Club und Meine Teams. Team-Manager: Meine Teams.",
+            "fr": "Le menu suit tes rôles. Admins : comptes, clubs, matchs officiels, matchs, feuilles de match, journaux, équipes enregistrées et réglages. Responsables de compétition : feuilles de match, équipes enregistrées et réglages. Managers de club : Mon club et Mes équipes. Managers d'équipe : Mes équipes.",
+            "it": "Il menu segue i tuoi ruoli. Admin: account, società, gare, partite, referti, log, squadre salvate e impostazioni. Responsabili di competizione: referti, squadre salvate e impostazioni. Manager di società: Il mio club e Le mie squadre. Manager di squadra: Le mie squadre."
           }
         },
         {
@@ -5380,21 +5220,6 @@
             "de": "Dein Konto ist ein Schreiberkonto und hat nichts zu verwalten. Melde dich mit derselben E-Mail und demselben Passwort in der Schreiber-App an.",
             "fr": "Ton compte est un compte de marqueur et n'a rien à gérer. Connecte-toi à l'app du marqueur avec le même e-mail et le même mot de passe.",
             "it": "Il tuo account è un segnapunti e non ha niente da gestire. Accedi all'app del segnapunti con la stessa e-mail e la stessa password."
-          }
-        },
-        {
-          "id": "inviteCode",
-          "question": {
-            "en": "Where do I enter an invite code?",
-            "de": "Wo gebe ich einen Einladungscode ein?",
-            "fr": "Où saisir un code d'invitation ?",
-            "it": "Dove inserisco un codice d'invito?"
-          },
-          "answer": {
-            "en": "Right after sign-up, on the invite code page, or later in the scorer app's user menu. The code gives the role it was made for at once.",
-            "de": "Direkt nach der Registrierung, auf der Seite für den Einladungscode, oder später im Benutzermenü der Schreiber-App. Der Code gibt sofort die Rolle, für die er erstellt wurde.",
-            "fr": "Juste après l'inscription, sur la page du code d'invitation, ou plus tard dans le menu utilisateur de l'app du marqueur. Le code donne aussitôt le rôle pour lequel il a été créé.",
-            "it": "Subito dopo la registrazione, nella pagina del codice d'invito, o più tardi nel menu utente dell'app del segnapunti. Il codice dà subito il ruolo per cui è stato creato."
           }
         },
         {
@@ -5421,10 +5246,10 @@
             "it": "Come configuro una società? (amministratori)"
           },
           "answer": {
-            "en": "Clubs › “New club”: name, contact e-mail and the club's teams as in the official schedule. Save it, then pick its club managers from its accounts, or send a club manager link.",
-            "de": "Vereine › «Neuer Verein»: Name, Kontakt-E-Mail und die Teams des Vereins, wie im offiziellen Spielplan. Speichere ihn, wähle dann seine Vereinsverantwortlichen aus seinen Konten oder schicke einen Link als Vereinsverantwortliche/r.",
-            "fr": "Clubs › « Nouveau club » : nom, e-mail de contact et les équipes du club, comme dans le calendrier officiel. Enregistre-le, puis choisis ses responsables du club parmi ses comptes, ou envoie un lien de responsable du club.",
-            "it": "Società › «Nuova società»: nome, e-mail di contatto e le squadre della società, come nel calendario ufficiale. Salvala, poi scegli i suoi responsabili tra i suoi account, o invia un link da responsabile della società."
+            "en": "Clubs › “New club”: name, contact e-mail and the club's teams as in the official schedule. Save it, then pick its club managers from its accounts.",
+            "de": "Clubs › „Neuer Club“: Name, Kontakt-E-Mail und die Teams des Clubs wie im offiziellen Spielplan. Speichere ihn, dann wähle seine Club-Manager aus den Konten des Clubs.",
+            "fr": "Clubs › « Nouveau club » : nom, e-mail de contact et équipes du club comme dans le calendrier officiel. Enregistre-le, puis choisis ses managers parmi ses comptes.",
+            "it": "Società › «Nuova società»: nome, e-mail di contatto e squadre della società come nel calendario ufficiale. Salvala, poi scegli i suoi manager tra i suoi account."
           }
         },
         {
@@ -5667,7 +5492,6 @@
       "sections": [
         "club-manager",
         "requests",
-        "team-links",
         "club-licences",
         "club-api",
         "team-manager",
@@ -5683,7 +5507,6 @@
         "it": "Manager"
       },
       "sections": [
-        "team-links",
         "club-manager",
         "team-manager",
         "requests"
@@ -5738,7 +5561,6 @@
       },
       "sections": [
         "team-manager",
-        "team-links",
         "requests",
         "club-licences"
       ]
@@ -5754,8 +5576,7 @@
       "sections": [
         "manager-accounts",
         "requests",
-        "club-manager",
-        "team-links"
+        "club-manager"
       ]
     }
   }
