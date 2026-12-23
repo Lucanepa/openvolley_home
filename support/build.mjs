@@ -89,6 +89,9 @@ const GUIDES = [
   ...['en', 'de', 'fr', 'it'].map((l) => ({
     key: 'quick', src: `support/guides/openvolley-quick-guide-${l}.pdf`, file: `openvolley-quick-guide-${l}.pdf`, docLang: l,
   })),
+  // SVRZ's blank paper form «Matchblatt E-Scoring», fillable (openvolley repository,
+  // frontend/src/assets/svrz). German only, listed on every page; /paper-scoring-report-svrz opens it.
+  { key: 'matchblatt', src: 'support/guides/openvolley-matchblatt-e-scoring-de.pdf', file: 'openvolley-matchblatt-e-scoring-de.pdf', docLang: 'de', everyPage: true },
 ];
 
 // The help sections in groups, in page order: a title above each group on the
@@ -177,6 +180,7 @@ const UI = {
       clubs: { title: 'Tag 1 für Vereine', desc: 'Für Vereinsverantwortliche: Konto ja oder nein, einmal einrichten, Schreiber:innen einladen, Datenschutz.' },
       localServer: { title: 'Tablets in der Halle mit der Desktop-App', desc: 'Die Desktop-App als lokaler Server: Tablets im WLAN der Halle oder im WLAN des Laptops verbinden, was ohne Internet passiert und was hilft, wenn etwas nicht geht.' },
       quick: { title: 'Kurzanleitung', desc: 'Das eScoresheet Schritt für Schritt, vom ersten Öffnen bis zum Spielende (OpenVolley 26.12.7).' },
+      matchblatt: { title: 'Matchblatt E-Scoring (SVRZ), leer', desc: 'Das Papierblatt der Region Zürich, das neben dem eScoresheet geführt wird. Leer ausdrucken oder vorher am Computer ausfüllen.' },
       rollout: { title: 'Roll-out-Info', desc: 'Was das eScoresheet bietet und die nächsten Schritte der Einführung.' },
       dictation: { title: 'Diktat zum Testspiel', desc: 'Video und Schritte zum Mitschreiben im Testspiel, mit Endresultat und Druckversion.' },
     },
@@ -288,6 +292,7 @@ const UI = {
       clubs: { title: 'Day one for clubs', desc: 'For club managers: account or not, the one-time setup, inviting scorers, data protection.' },
       localServer: { title: 'Tablets in the hall with the desktop app', desc: 'The desktop app as the local server: connect the tablets on the hall Wi-Fi or the laptop’s own Wi-Fi, what happens without internet, and what helps when something does not work.' },
       quick: { title: 'Quick guide', desc: 'The eScoresheet step by step, from the first open to the match end (OpenVolley 26.12.7).' },
+      matchblatt: { title: 'Paper scoring report (SVRZ), blank', desc: 'The Zurich region’s paper sheet «Matchblatt E-Scoring», kept next to the eScoresheet. Print it empty or fill it in on the computer first.' },
       rollout: { title: 'Roll-out info', desc: 'What the eScoresheet offers and the next steps of the roll-out.' },
       dictation: { title: 'Test match dictation', desc: 'Video and steps to score along in the test match, with the end result and a printable list.' },
     },
@@ -395,6 +400,7 @@ const UI = {
     guidesLead: 'Les applications à installer et quelle application va sur quel appareil.',
     guides: {
       quick: { title: 'Guide rapide', desc: 'L’eScoresheet pas à pas, de la première ouverture à la fin du match (OpenVolley 26.12.7).' },
+      matchblatt: { title: 'Feuille papier (SVRZ), vierge', desc: 'La feuille papier «Matchblatt E-Scoring» de la région de Zurich, tenue à côté de l’eScoresheet. À imprimer vierge ou à remplir d’abord à l’ordinateur.' },
       rollout: { title: 'Infos sur le déploiement', desc: 'Ce que propose l’eScoresheet et les prochaines étapes du déploiement.' },
       dictation: { title: 'Dictée du match test', desc: 'Vidéo et étapes pour scorer en même temps dans le match test, avec le résultat final et une version imprimable.' },
     },
@@ -501,6 +507,7 @@ const UI = {
     guidesLead: 'Le app da installare e quale app va su quale dispositivo.',
     guides: {
       quick: { title: 'Guida rapida', desc: 'L’eScoresheet passo per passo, dalla prima apertura alla fine della partita (OpenVolley 26.12.7).' },
+      matchblatt: { title: 'Foglio cartaceo (SVRZ), vuoto', desc: 'Il foglio cartaceo «Matchblatt E-Scoring» della regione di Zurigo, da tenere accanto all’eScoresheet. Stampalo vuoto o compilalo prima al computer.' },
       rollout: { title: 'Info sull’introduzione', desc: 'Cosa offre l’eScoresheet e i prossimi passi dell’introduzione.' },
       dictation: { title: 'Dettato della partita test', desc: 'Video e passaggi per segnare insieme nella partita test, con il risultato finale e una versione stampabile.' },
     },
@@ -810,7 +817,7 @@ function sectionHtml(section, v, lang, ui, first) {
 }
 
 function guidesHtml(lang, ui) {
-  const guideRows = GUIDES.filter((g) => g.docLang === lang).map((g) => {
+  const guideRows = GUIDES.filter((g) => g.everyPage || g.docLang === lang).map((g) => {
     const size = statSync(join(ROOT, g.src)).size;
     const meta = `PDF · ${ui.docLang[g.docLang]} · ${megabytes(size, lang)}`;
     return `<li>
