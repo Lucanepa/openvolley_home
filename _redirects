@@ -20,3 +20,7 @@
 /support/guides/  /support#guides  302
 /guides           /support#guides  302
 /guides/          /support#guides  302
+# SVRZ's blank paper form «Matchblatt E-Scoring» (GUIDES matchblatt in
+# support/build.mjs): a short address to share.
+/paper-scoring-report-svrz   /support/guides/openvolley-matchblatt-e-scoring-de.pdf  302
+/paper-scoring-report-svrz/  /support/guides/openvolley-matchblatt-e-scoring-de.pdf  302
