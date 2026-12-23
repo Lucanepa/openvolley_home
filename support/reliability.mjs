@@ -20,7 +20,7 @@ export const RELIABILITY = {
       {
         id: 'offline',
         title: 'Scoring works without internet',
-        text: 'If the server or the connection fails during a match, you keep scoring. The match is saved on the device and sent to the server when the connection is back. Without an account, the match stays on the device only.',
+        text: 'If the server or the connection fails during a match, you keep scoring. The match is saved on the device. If you are signed in, it syncs with the server when the connection is back.',
         lists: [
           { lead: 'These need the server, so they need internet:', items: [
             'Signing in.',
@@ -39,7 +39,7 @@ export const RELIABILITY = {
       {
         id: 'goal',
         title: 'Our goal: 99.5% availability',
-        text: 'We aim for the server to be available 99.5% of the time, measured per month. That is at most about 3.5 hours a month. This is a goal, not a guarantee: the terms of use promise no particular availability (section 7).',
+        text: 'We aim for the server to be available 99.5% of the time, measured per month. That is at most about 3.5 hours of downtime a month. This is a goal, not a guarantee: the terms of use promise no particular availability (section 7).',
         more: 'We plan no maintenance during match times: Monday to Friday from 18:00, and all day on Saturday and Sunday (Swiss time). Urgent fixes are the exception.',
         actions: [{ label: 'Terms of use', href: '{terms}', icon: 'scale' }],
       },
@@ -52,18 +52,18 @@ export const RELIABILITY = {
       {
         id: 'load',
         title: 'Tested under load',
-        text: 'In October 2026 we tested the busiest match day of a Swiss region: 39 matches, all starting at the same time. Twice that number also worked.',
+        text: 'In October 2026 we replayed the busiest match day of a Swiss region on a test system: 39 matches, all starting at the same time. Twice that number also worked.',
       },
       {
         id: 'data',
         title: 'Your data',
-        text: 'The server is in Switzerland, rented from Infomaniak. The storage is encrypted. The database is backed up every hour. An encrypted copy is kept at a second place, my own storage device, also in Switzerland.',
+        text: 'The server is in Switzerland, rented from Infomaniak. The storage is encrypted. The database is backed up every hour. An encrypted copy is kept in a second place, also in Switzerland.',
         actions: [{ label: 'Privacy policy', href: '{privacy}', icon: 'lock' }],
       },
       {
         id: 'trouble',
         title: 'If something goes wrong during a match',
-        text: 'Keep a paper scoresheet ready. The apps can restore a match from a backup file. The desktop and Android apps save one after every point. In a browser, download a backup in the options. Contact: support@openvolley.app. We make no promise about how fast we reply.',
+        text: 'Keep a paper scoresheet ready. The apps can restore a match from a backup file. The installed apps save one after every point. In a browser, download a backup in the options. Contact: support@openvolley.app. We make no promise about how fast we reply.',
       },
       {
         id: 'who',
@@ -86,7 +86,7 @@ export const RELIABILITY = {
       {
         id: 'offline',
         title: 'Das Spiel läuft auch ohne Internet weiter',
-        text: 'Fällt der Server oder die Verbindung während eines Spiels aus, schreibst du einfach weiter. Das Spiel wird auf dem Gerät gespeichert und an den Server geschickt, sobald die Verbindung zurück ist. Ohne Konto bleibt das Spiel nur auf dem Gerät.',
+        text: 'Fällt der Server oder die Verbindung während eines Spiels aus, schreibst du einfach weiter. Das Spiel wird auf dem Gerät gespeichert. Bist du angemeldet, wird es mit dem Server abgeglichen, sobald die Verbindung zurück ist.',
         lists: [
           { lead: 'Diese Funktionen brauchen den Server, also Internet:', items: [
             'Anmelden.',
@@ -97,7 +97,7 @@ export const RELIABILITY = {
           ] },
           { lead: 'Diese Funktionen gehen ohne Internet:', items: [
             'Das Schreiben auf dem Gerät, mit oder ohne Konto.',
-            'Schiedsrichter- und Bank-Tablets im WLAN der Halle, über einen mobilen Router oder über das WLAN, das die Desktop-App selbst aufspannt (Windows und Linux). Dafür muss die Desktop-App oder eine Venue-Box auf dem Computer der Schreiber:innen laufen.',
+            'Schiedsrichter- und Bank-Tablets im WLAN der Halle, über einen mobilen Router oder über das WLAN, das die Desktop-App selbst aufspannt (Windows und Linux). Dafür muss die Desktop-App oder eine Hallenbox auf dem Computer am Schreibertisch laufen.',
           ] },
         ],
         note: 'Im Browser: Öffne app.openvolley.app einmal, solange du online bist. Danach startet die App auch ohne Internet.',
@@ -118,23 +118,23 @@ export const RELIABILITY = {
       {
         id: 'load',
         title: 'Getestet unter Last',
-        text: 'Im Oktober 2026 haben wir den meistbelasteten Spieltag einer Schweizer Region nachgestellt: 39 Spiele, alle zur gleichen Zeit gestartet. Auch die doppelte Anzahl hat funktioniert.',
+        text: 'Im Oktober 2026 haben wir den Tag mit den meisten Spielen einer Schweizer Region auf einem Testsystem nachgestellt: 39 Spiele, alle gleichzeitig gestartet. Auch die doppelte Anzahl hat funktioniert.',
       },
       {
         id: 'data',
         title: 'Deine Daten',
-        text: 'Der Server steht in der Schweiz, bei Infomaniak. Der Speicher ist verschlüsselt. Die Datenbank wird jede Stunde gesichert. Eine verschlüsselte Kopie liegt an einem zweiten Ort, auf einem eigenen Speichergerät, ebenfalls in der Schweiz.',
+        text: 'Der Server steht in der Schweiz, bei Infomaniak. Der Speicher ist verschlüsselt. Die Datenbank wird jede Stunde gesichert. Eine verschlüsselte Kopie liegt an einem zweiten Ort, ebenfalls in der Schweiz.',
         actions: [{ label: 'Datenschutz', href: '{privacy}', icon: 'lock' }],
       },
       {
         id: 'trouble',
         title: 'Wenn beim Spiel etwas schiefgeht',
-        text: 'Halte ein Papier-Matchblatt bereit. Die App kann ein Spiel aus einer Backup-Datei wiederherstellen. Die Desktop- und die Android-App speichern nach jedem Punkt eine Backup-Datei. Im Browser lädst du in den Optionen ein Backup herunter. Kontakt: support@openvolley.app. Eine Antwortzeit versprechen wir nicht.',
+        text: 'Halte ein Papier-Matchblatt bereit. Die App kann ein Spiel aus einer Backup-Datei wiederherstellen. Die installierten Apps speichern nach jedem Punkt eine. Im Browser lädst du in den Optionen ein Backup herunter. Kontakt: support@openvolley.app. Eine Antwortzeit versprechen wir nicht.',
       },
       {
         id: 'who',
         title: 'Wer dahintersteht',
-        text: 'OpenVolley betreibt eine Privatperson. Die Software ist frei und quelloffen: Alle können den Code lesen oder selbst betreiben. Wer hinter dem Projekt steht, steht im Impressum.',
+        text: 'OpenVolley wird von einer Privatperson betrieben. Die Software ist frei und quelloffen: Alle können den Code lesen oder die App selbst betreiben. Wer dahintersteht, erfährst du im Impressum.',
         actions: [
           { label: 'Impressum', href: '{imprint}', icon: 'file-text' },
           { label: 'Quellcode', href: 'https://github.com/Lucanepa/openvolley', icon: 'server' },
@@ -152,7 +152,7 @@ export const RELIABILITY = {
       {
         id: 'offline',
         title: 'Le match continue sans internet',
-        text: 'Si le serveur ou la connexion tombe pendant un match, tu continues à marquer. Le match est enregistré sur l’appareil et envoyé au serveur dès que la connexion revient. Sans compte, le match reste uniquement sur l’appareil.',
+        text: 'Si le serveur ou la connexion tombe pendant un match, tu continues à marquer. Le match est enregistré sur l’appareil. Si tu es connecté à ton compte, il se synchronise avec le serveur dès que la connexion revient.',
         lists: [
           { lead: 'Ces fonctions ont besoin du serveur, donc d’internet :', items: [
             'Se connecter.',
@@ -162,8 +162,8 @@ export const RELIABILITY = {
             'Les tablettes arbitre et banc connectées par internet.',
           ] },
           { lead: 'Ces fonctions marchent sans internet :', items: [
-            'Marquer sur l’appareil de la personne qui note, avec ou sans compte.',
-            'Les tablettes arbitre et banc sur le Wi-Fi de la salle, sur un routeur de voyage, ou sur le Wi-Fi que l’application de bureau crée elle-même (Windows et Linux). Pour cela, l’application de bureau ou une Venue-Box doit tourner sur l’ordinateur de la personne qui note.',
+            'Marquer les points sur l’appareil du marqueur, avec ou sans compte.',
+            'Les tablettes arbitre et banc sur le Wi-Fi de la salle, sur un routeur de voyage, ou sur le Wi-Fi que l’application de bureau crée elle-même (Windows et Linux). Pour cela, l’application de bureau ou une Venue-Box doit tourner sur l’ordinateur du marqueur.',
           ] },
         ],
         note: 'Dans le navigateur : ouvre app.openvolley.app une fois pendant que tu es en ligne. Ensuite, l’application démarre aussi sans internet.',
@@ -184,23 +184,23 @@ export const RELIABILITY = {
       {
         id: 'load',
         title: 'Testé sous charge',
-        text: 'En octobre 2026, nous avons testé la journée de matchs la plus chargée d’une région suisse : 39 matchs, tous commencés en même temps. Le double a aussi fonctionné.',
+        text: 'En octobre 2026, nous avons rejoué, sur un système de test, la journée la plus chargée d’une région suisse : 39 matchs, tous commencés en même temps. Le double a aussi fonctionné.',
       },
       {
         id: 'data',
         title: 'Tes données',
-        text: 'Le serveur est en Suisse, chez Infomaniak. Le stockage est chiffré. La base de données est sauvegardée chaque heure. Une copie chiffrée est conservée à un second endroit, sur mon propre support de stockage, également en Suisse.',
+        text: 'Le serveur est en Suisse, chez Infomaniak. Le stockage est chiffré. La base de données est sauvegardée chaque heure. Une copie chiffrée est conservée à un second endroit, également en Suisse.',
         actions: [{ label: 'Confidentialité', href: '{privacy}', icon: 'lock' }],
       },
       {
         id: 'trouble',
         title: 'Si quelque chose tourne mal pendant un match',
-        text: 'Garde une feuille de match papier prête. L’application peut restaurer un match à partir d’un fichier de sauvegarde. Les applications de bureau et Android enregistrent un fichier après chaque point. Dans le navigateur, télécharge une sauvegarde dans les options. Contact : support@openvolley.app. Nous ne promettons aucun délai de réponse.',
+        text: 'Garde une feuille de match papier prête. L’application peut restaurer un match à partir d’un fichier de sauvegarde. Les applications installées en enregistrent un après chaque point. Dans le navigateur, télécharge une sauvegarde dans les options. Contact : support@openvolley.app. Nous ne promettons aucun délai de réponse.',
       },
       {
         id: 'who',
         title: 'Qui développe OpenVolley',
-        text: 'OpenVolley est développé par une personne privée. Le logiciel est libre et open source : chacun peut lire le code ou le faire tourner soi-même. Les mentions légales indiquent qui se cache derrière le projet.',
+        text: 'OpenVolley est développé par une personne privée. Le logiciel est libre et open source : chacun peut lire le code ou le faire tourner soi-même. Les mentions légales indiquent qui est derrière le projet.',
         actions: [
           { label: 'Mentions légales', href: '{imprint}', icon: 'file-text' },
           { label: 'Code source', href: 'https://github.com/Lucanepa/openvolley', icon: 'server' },
@@ -218,7 +218,7 @@ export const RELIABILITY = {
       {
         id: 'offline',
         title: 'La partita va avanti anche senza internet',
-        text: 'Se il server o la connessione cade durante una partita, tu continui a segnare. La partita viene salvata sul dispositivo e inviata al server appena la connessione torna. Senza account, la partita resta solo sul dispositivo.',
+        text: 'Se il server o la connessione cade durante una partita, tu continui a segnare. La partita viene salvata sul dispositivo. Se hai effettuato l’accesso, si sincronizza con il server appena la connessione torna.',
         lists: [
           { lead: 'Richiedono il server, quindi internet:', items: [
             'Accedere.',
@@ -250,18 +250,18 @@ export const RELIABILITY = {
       {
         id: 'load',
         title: 'Testato sotto carico',
-        text: 'Nell’ottobre 2026 abbiamo testato la giornata di partite più intensa di una regione svizzera: 39 partite, tutte con inizio contemporaneo. Anche il doppio ha funzionato.',
+        text: 'Nell’ottobre 2026 abbiamo riprodotto, su un sistema di test, la giornata con più partite di una regione svizzera: 39 partite, iniziate tutte insieme. Anche il doppio ha funzionato.',
       },
       {
         id: 'data',
         title: 'I tuoi dati',
-        text: 'Il server si trova in Svizzera, presso Infomaniak. La memoria è cifrata. Il database viene salvato ogni ora. Una copia cifrata si trova in un secondo luogo, su un mio dispositivo di archiviazione, anch’esso in Svizzera.',
+        text: 'Il server si trova in Svizzera, presso Infomaniak. La memoria è cifrata. Il database viene salvato ogni ora. Una copia cifrata si trova in un secondo luogo, anch’esso in Svizzera.',
         actions: [{ label: 'Protezione dei dati', href: '{privacy}', icon: 'lock' }],
       },
       {
         id: 'trouble',
         title: 'Se durante una partita qualcosa va storto',
-        text: 'Tieni pronto un referto cartaceo. L’app può ripristinare una partita da un file di backup. Le app desktop e Android salvano un file dopo ogni punto. Nel browser scarica un backup dalle opzioni. Contatto: support@openvolley.app. Non promettiamo un tempo di risposta.',
+        text: 'Tieni pronto un referto cartaceo. L’app può ripristinare una partita da un file di backup. Le app installate ne salvano uno dopo ogni punto. Nel browser scarica un backup dalle opzioni. Contatto: support@openvolley.app. Non promettiamo un tempo di risposta.',
       },
       {
         id: 'who',
