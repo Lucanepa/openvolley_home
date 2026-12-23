@@ -20,9 +20,9 @@ export const SITE = 'https://openvolley.app';
 
 // The support and legal pages of the same language (legal/build.mjs, support/build.mjs)
 const LINKS = {
-  de: { '/en/support': '/de/support', '/en/start': '/de/start', '/en/info': '/de/info', '/en/privacy': '/datenschutz', '/en/imprint': '/impressum', '/en/terms': '/nutzungsbedingungen', '/en/open-source': '/open-source' },
-  fr: { '/en/support': '/fr/support', '/en/start': '/fr/start', '/en/info': '/fr/info', '/en/privacy': '/fr/confidentialite', '/en/imprint': '/fr/mentions-legales', '/en/terms': '/fr/conditions', '/en/open-source': '/fr/open-source' },
-  it: { '/en/support': '/it/support', '/en/start': '/it/start', '/en/info': '/it/info', '/en/privacy': '/it/privacy', '/en/imprint': '/it/note-legali', '/en/terms': '/it/condizioni', '/en/open-source': '/it/open-source' },
+  de: { '/en/support': '/de/support', '/en/start': '/de/start', '/en/info': '/de/info', '/en/reliability': '/de/reliability', '/en/privacy': '/datenschutz', '/en/imprint': '/impressum', '/en/terms': '/nutzungsbedingungen', '/en/open-source': '/open-source' },
+  fr: { '/en/support': '/fr/support', '/en/start': '/fr/start', '/en/info': '/fr/info', '/en/reliability': '/fr/reliability', '/en/privacy': '/fr/confidentialite', '/en/imprint': '/fr/mentions-legales', '/en/terms': '/fr/conditions', '/en/open-source': '/fr/open-source' },
+  it: { '/en/support': '/it/support', '/en/start': '/it/start', '/en/info': '/it/info', '/en/reliability': '/it/reliability', '/en/privacy': '/it/privacy', '/en/imprint': '/it/note-legali', '/en/terms': '/it/condizioni', '/en/open-source': '/it/open-source' },
 };
 
 // Texts that are the same in every language (names, hosts, licences)
