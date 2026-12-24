@@ -75,6 +75,80 @@
   ],
   "posts": [
     {
+      "id": "2026-12-24-26-12-14",
+      "date": "2026-12-24",
+      "kind": "version",
+      "title": {
+        "de": "OpenVolley 26.12.14",
+        "en": "OpenVolley 26.12.14",
+        "fr": "OpenVolley 26.12.14",
+        "it": "OpenVolley 26.12.14"
+      },
+      "items": {
+        "de": [
+          "Startseite: ein Knopf «Neues Spiel», dann «Leeres Spiel» oder «Spiel aus dem Spielplan»",
+          "Die Anmeldung ist ein einfacher Knopf unten auf der Startseite",
+          "Weniger erklärende Hinweise auf allen Bildschirmen",
+          "Neue Hilfevideos und Anleitungen zur neuen Startseite"
+        ],
+        "en": [
+          "Home: one \"New match\" button, then \"Empty match\" or \"Scheduled match\"",
+          "Login is a plain button at the bottom of Home",
+          "Fewer explanatory notes on every screen",
+          "New help videos and guides for the new Home"
+        ],
+        "fr": [
+          "Accueil : un seul bouton « Nouveau match », puis « Match vide » ou « Match du calendrier »",
+          "La connexion est un simple bouton en bas de l'accueil",
+          "Moins de notes explicatives sur tous les écrans",
+          "Nouvelles vidéos d'aide et nouveaux guides pour le nouvel accueil"
+        ],
+        "it": [
+          "Home: un solo pulsante «Nuova partita», poi «Partita vuota» o «Partita dal calendario»",
+          "L'accesso è un semplice pulsante in fondo alla home",
+          "Meno note esplicative in tutte le schermate",
+          "Nuovi video di aiuto e guide per la nuova home"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-24-26-12-13",
+      "date": "2026-12-24",
+      "kind": "version",
+      "title": {
+        "de": "OpenVolley 26.12.13",
+        "en": "OpenVolley 26.12.13",
+        "fr": "OpenVolley 26.12.13",
+        "it": "OpenVolley 26.12.13"
+      },
+      "items": {
+        "de": [
+          "Im WLAN einer Anzeigetafel schickt die Android-App den Punktestand direkt an die Tafel, auch ohne Internet",
+          "Auch Easy-Matches erscheinen so auf der Tafel",
+          "Manager: das SVRZ-Papierblatt bei jedem Spiel",
+          "Neue Zeichnungen zu den Festtagen auf dem Ball"
+        ],
+        "en": [
+          "On a scoreboard's own Wi-Fi, the Android app sends the score straight to the board, even without internet",
+          "Easy matches show on the scoreboard this way too",
+          "Manager: the SVRZ paper sheet on each game",
+          "New holiday drawings on the ball"
+        ],
+        "fr": [
+          "Sur le Wi-Fi d'un tableau d'affichage, l'app Android envoie le score directement au tableau, même sans internet",
+          "Les matchs Easy s'affichent aussi ainsi sur le tableau",
+          "Manager : la feuille papier SVRZ pour chaque match",
+          "Nouveaux dessins de fête sur le ballon"
+        ],
+        "it": [
+          "Sul Wi-Fi di un tabellone, l'app Android invia il punteggio direttamente al tabellone, anche senza internet",
+          "Anche le partite Easy appaiono così sul tabellone",
+          "Manager: il foglio cartaceo SVRZ per ogni partita",
+          "Nuovi disegni delle feste sul pallone"
+        ]
+      }
+    },
+    {
       "id": "2026-12-23-26-12-12",
       "date": "2026-12-23",
       "kind": "version",
