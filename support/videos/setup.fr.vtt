@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:02.758
+00:00:00.000 --> 00:00:02.757
 Préparation : les informations du match, les deux équipes, puis le tirage au sort.
 
 2
-00:00:02.808 --> 00:00:05.404
+00:00:02.807 --> 00:00:05.385
 Match officiel : "Charger match depuis le calendrier" remplit tout.
 
 3
-00:00:05.454 --> 00:00:12.454
+00:00:05.435 --> 00:00:12.435
 "Modifier" : date, salle, arbitres, marqueur, juges de ligne et format du match.
 
 4
-00:00:14.460 --> 00:00:16.782
+00:00:14.556 --> 00:00:17.189
 "Modifier l'effectif" : joueurs, libéros, capitaine et officiels de banc.
 
 5
-00:00:16.832 --> 00:00:23.832
+00:00:17.239 --> 00:00:24.239
 Nouveau joueur : numéro, nom, numéro de licence (ou date de naissance), puis "Ajouter".
 
 6
-00:00:26.100 --> 00:00:29.532
+00:00:26.560 --> 00:00:29.997
 La colonne libéro indique L1 et L2, "C" désigne le capitaine.
 
 7
-00:00:29.582 --> 00:00:32.568
+00:00:30.047 --> 00:00:33.035
 "Import de l'effectif" : un seul sélecteur, "Distant", "PDF" ou "Photo". Seule la façon choisie s'affiche.
 
 8
-00:00:32.618 --> 00:00:36.820
-"PDF" : Le PDF de l'effectif de l'équipe ou l'Einsatzliste, depuis cet appareil.
+00:00:33.085 --> 00:00:37.283
+"PDF" : le PDF de l'effectif de l'équipe ou l'Einsatzliste, depuis cet appareil.
 
 9
-00:00:36.870 --> 00:00:41.674
+00:00:37.333 --> 00:00:42.154
 "Photo" : d'abord la "Langue de la liste", puis "Prendre une photo" ou "Choisir une image".
 
 10
-00:00:41.724 --> 00:00:45.990
+00:00:42.204 --> 00:00:46.486
 Les joueurs vont directement dans l'effectif, les champs à vérifier sont marqués.
 
 11
-00:00:46.040 --> 00:00:50.523
+00:00:46.536 --> 00:00:50.984
 Les coachs peuvent envoyer leur effectif : "Distant" affiche le Code PIN.
 
 12
-00:00:50.573 --> 00:00:53.890
+00:00:51.034 --> 00:00:54.317
 Sous les joueurs : les officiels de banc.
 
 13
-00:00:53.940 --> 00:00:56.178
+00:00:54.367 --> 00:00:56.606
 "Confirmer" enregistre l'effectif.
 
 14
-00:00:56.228 --> 00:01:00.896
+00:00:56.656 --> 00:01:01.289
 Appuie sur un maillot pour changer la couleur de l'équipe.
 
 15
-00:01:00.946 --> 00:01:04.962
+00:01:01.339 --> 00:01:05.340
 Tout est prêt : "Tirage au sort".

@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:02.569
+00:00:00.001 --> 00:00:02.571
 En haut à gauche : la connexion. Vert "Connecté" : tout est sur le serveur.
 
 2
-00:00:02.619 --> 00:00:08.436
+00:00:02.621 --> 00:00:08.382
 Appuie pour les détails : serveur, base de données, synchronisation et ce qui attend encore.
 
 3
-00:00:08.486 --> 00:00:15.486
+00:00:08.432 --> 00:00:15.432
 La connexion tombe ? Continue à marquer. Chaque modification est enregistrée sur l'appareil.
 
 4
-00:00:17.197 --> 00:00:22.922
+00:00:17.024 --> 00:00:22.698
 "en attente" : des modifications pas encore sur le serveur.
 
 5
-00:00:22.972 --> 00:00:25.663
+00:00:22.748 --> 00:00:25.318
 La connexion revient : elles partent toutes seules.
 
 6
-00:00:25.713 --> 00:00:32.057
+00:00:25.368 --> 00:00:31.659
 Sur l'accueil, le match affiche son état : "Tenu ici".
 
 7
-00:00:32.107 --> 00:00:34.884
+00:00:31.709 --> 00:00:34.481
 "Sur un autre appareil" : un autre appareil tient ce match maintenant.
 
 8
-00:00:34.934 --> 00:00:40.040
+00:00:34.531 --> 00:00:39.623
 "Continuer le match" l'ouvre en lecture seule, avec "Reprendre le match ici".

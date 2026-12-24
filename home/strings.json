@@ -174,10 +174,10 @@
   "fr": "Gestion",
   "it": "Manager"
  },
- "Accounts, invite codes, official games and saved teams, for admins and competition managers.": {
-  "de": "Konten, Einladungscodes, offizielle Spiele und gespeicherte Teams, für Admins und Wettbewerbsverantwortliche.",
-  "fr": "Comptes, codes d’invitation, matchs officiels et équipes enregistrées, pour les admins et les responsables de compétition.",
-  "it": "Account, codici d’invito, partite ufficiali e squadre salvate, per admin e responsabili di competizione."
+ "Accounts, clubs, official games and saved teams, for admins and competition managers.": {
+  "de": "Konten, Vereine, offizielle Spiele und gespeicherte Teams, für Admins und Wettbewerbsverantwortliche.",
+  "fr": "Comptes, clubs, matchs officiels et équipes enregistrées, pour les admins et les responsables de compétition.",
+  "it": "Account, società, partite ufficiali e squadre salvate, per admin e responsabili di competizione."
  },
  "Beach volleyball": {
   "de": "Beachvolleyball",
