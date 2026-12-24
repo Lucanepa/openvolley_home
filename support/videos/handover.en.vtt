@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:01.952
+00:00:00.000 --> 00:00:01.951
 The scoring device (left) fails? Continue on another one (right).
 
 2
-00:00:02.002 --> 00:00:09.002
+00:00:02.001 --> 00:00:09.001
 You need the game PIN ("Match" → "Show PINs") and the game number (top).
 
 3
-00:00:12.487 --> 00:00:19.487
+00:00:10.618 --> 00:00:16.871
 On the other device: "Restore match", then the game number and the game PIN.
 
 4
-00:00:19.904 --> 00:00:26.904
+00:00:16.921 --> 00:00:23.921
 "Search cloud backups", pick the match, check it, "Confirm restore".
 
 5
-00:00:30.806 --> 00:00:36.348
+00:00:25.903 --> 00:00:31.364
 The right device scores now. The left one is told: "Scored on another device".
 
 6
-00:00:36.398 --> 00:00:39.046
+00:00:31.414 --> 00:00:33.764
 To score on the first device again: "Take back scoring here".
 
 7
-00:00:39.096 --> 00:00:44.869
+00:00:33.814 --> 00:00:39.133
 It loads the score from the server first. Compare it, then "Yes, take back scoring here".
 
 8
-00:00:44.919 --> 00:00:51.919
+00:00:39.183 --> 00:00:46.183
 The left device scores again; the right one stops at its next action.

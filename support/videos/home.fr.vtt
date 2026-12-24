@@ -1,69 +1,77 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:05.038
+00:00:00.000 --> 00:00:05.158
 L'app choisit "Suisse" ou "Global" selon l'endroit où tu te trouves. Si elle ne peut pas le savoir, elle demande.
 
 2
-00:00:05.088 --> 00:00:06.846
+00:00:05.208 --> 00:00:06.963
 Chaque match commence sur l'accueil.
 
 3
-00:00:06.896 --> 00:00:10.066
-"Match SV" : le match à domicile de ton club du jour, ou saisis le match toi-même. Enregistré sur le serveur.
+00:00:07.013 --> 00:00:08.758
+"Nouveau match" demande lequel.
 
 4
-00:00:10.116 --> 00:00:16.484
-"Préparer pour hors ligne" : avant un jour de match, en ligne, garde l'app, les matchs du jour et les effectifs sur l'appareil.
+00:00:08.808 --> 00:00:11.767
+"Match du calendrier" : le match à domicile de ton club du jour, du calendrier officiel.
 
 5
-00:00:16.534 --> 00:00:19.200
-"Match test" : pour s'entraîner avec des équipes d'exemple. Jamais enregistré sur le serveur.
+00:00:11.817 --> 00:00:15.988
+"Match vide" : tu saisis le match toi-même.
 
 6
-00:00:19.250 --> 00:00:21.915
-"Match simplifié" : Non officiel · sans listes ni signatures.
+00:00:16.038 --> 00:00:22.419
+"Préparer pour hors ligne" : avant un jour de match, en ligne, garde l'app, les matchs du jour et les effectifs sur l'appareil.
 
 7
-00:00:21.965 --> 00:00:25.062
-Ici : "Match test".
+00:00:22.469 --> 00:00:25.134
+"Match test" : pour s'entraîner avec des équipes d'exemple. Jamais enregistré sur le serveur.
 
 8
-00:00:25.112 --> 00:00:29.347
-"Menu" → "Accueil" pour revenir. Le match reste sur l'appareil.
+00:00:25.184 --> 00:00:27.851
+"Match simplifié" : Non officiel · sans listes ni signatures.
 
 9
-00:00:29.397 --> 00:00:31.975
-"Continuer le match" le rouvre.
+00:00:27.901 --> 00:00:30.898
+Ici : "Match test".
 
 10
-00:00:32.025 --> 00:00:39.025
-"Supprimer le match", juste en dessous, le retire de cet appareil.
+00:00:30.948 --> 00:00:34.375
+"Menu" → "Accueil" pour revenir. Le match reste sur l'appareil.
 
 11
-00:00:39.949 --> 00:00:42.742
-Un match officiel : équipes, score, dernier enregistrement et son état.
+00:00:34.425 --> 00:00:36.983
+"Continuer le match" le rouvre.
 
 12
-00:00:42.792 --> 00:00:45.599
-"Tenu ici" : le serveur sait que cet appareil tient le match.
+00:00:37.033 --> 00:00:42.222
+"Supprimer le match", juste en dessous, le retire de cet appareil.
 
 13
-00:00:45.649 --> 00:00:52.649
-Pas de connexion ? Le score continue sur cet appareil.
+00:00:42.272 --> 00:00:45.047
+Un match officiel : équipes, score, dernier enregistrement et son état.
 
 14
-00:00:56.304 --> 00:00:59.394
-"Modifications non envoyées" : pas encore sur le serveur. Elles partent dès que l'appareil est en ligne.
+00:00:45.097 --> 00:00:47.862
+"Tenu ici" : le serveur sait que cet appareil tient le match.
 
 15
-00:00:59.444 --> 00:01:01.400
-De nouveau en ligne : envoyées.
+00:00:47.912 --> 00:00:54.912
+Pas de connexion ? Le score continue sur cet appareil.
 
 16
-00:01:01.450 --> 00:01:04.221
-Le "PIN du match" permet à un autre appareil de continuer ce match.
+00:00:57.417 --> 00:01:00.261
+"Modifications non envoyées" : pas encore sur le serveur. Elles partent dès que l'appareil est en ligne.
 
 17
-00:01:04.271 --> 00:01:11.271
+00:01:00.311 --> 00:01:02.265
+De nouveau en ligne : envoyées.
+
+18
+00:01:02.315 --> 00:01:04.980
+Le "PIN du match" permet à un autre appareil de continuer ce match.
+
+19
+00:01:05.030 --> 00:01:10.967
 "Restaurer le match" charge un match depuis le serveur ou un fichier de sauvegarde.

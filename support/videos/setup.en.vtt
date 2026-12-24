@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.001 --> 00:00:02.758
+00:00:00.000 --> 00:00:02.757
 Match setup: the match info, both teams, then the coin toss.
 
 2
-00:00:02.808 --> 00:00:05.404
+00:00:02.807 --> 00:00:05.385
 Official match: "Load match from schedule" fills it in.
 
 3
-00:00:05.454 --> 00:00:12.454
+00:00:05.435 --> 00:00:12.435
 "Edit": date, hall, referees, scorer, line judges and the match format.
 
 4
-00:00:14.460 --> 00:00:16.782
+00:00:14.556 --> 00:00:17.189
 "Edit roster": players, liberos, captain and bench officials.
 
 5
-00:00:16.832 --> 00:00:23.832
+00:00:17.239 --> 00:00:24.239
 A new player: number, name, licence number (or date of birth), then "Add".
 
 6
-00:00:26.100 --> 00:00:29.532
+00:00:26.560 --> 00:00:29.997
 The libero column marks L1 and L2, "C" marks the captain.
 
 7
-00:00:29.582 --> 00:00:32.568
+00:00:30.047 --> 00:00:33.035
 "Roster import": one switch, "Remote", "PDF" or "Photo". Only the chosen way shows.
 
 8
-00:00:32.618 --> 00:00:36.820
-"PDF": The team's roster PDF or the Einsatzliste, from this device.
+00:00:33.085 --> 00:00:37.283
+"PDF": the team's roster PDF or the Einsatzliste, from this device.
 
 9
-00:00:36.870 --> 00:00:41.674
+00:00:37.333 --> 00:00:42.154
 "Photo": first the "Language of the list", then "Take a photo" or "Choose a picture".
 
 10
-00:00:41.724 --> 00:00:45.990
+00:00:42.204 --> 00:00:46.486
 The players go straight into the roster; the fields to check are marked.
 
 11
-00:00:46.040 --> 00:00:50.523
+00:00:46.536 --> 00:00:50.984
 Coaches can send their own roster: "Remote" shows the Upload PIN.
 
 12
-00:00:50.573 --> 00:00:53.890
+00:00:51.034 --> 00:00:54.317
 Below the players: the bench officials.
 
 13
-00:00:53.940 --> 00:00:56.178
+00:00:54.367 --> 00:00:56.606
 "Confirm" saves the roster.
 
 14
-00:00:56.228 --> 00:01:00.896
+00:00:56.656 --> 00:01:01.289
 Tap a shirt to change the team colour.
 
 15
-00:01:00.946 --> 00:01:04.962
+00:01:01.339 --> 00:01:05.340
 All set: "Coin toss".

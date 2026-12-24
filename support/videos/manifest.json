@@ -7,8 +7,8 @@
       "fr": "Accueil",
       "it": "Home"
     },
-    "durationSec": 72.3,
-    "sizeBytes": 1307386,
+    "durationSec": 71,
+    "sizeBytes": 1281145,
     "file": "home.mp4",
     "poster": "home.jpg",
     "tracks": {
@@ -17,8 +17,8 @@
       "fr": "home.fr.vtt",
       "it": "home.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:58:27.019Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T12:45:28.423Z"
   },
   {
     "id": "setup",
@@ -28,8 +28,8 @@
       "fr": "Préparer le match",
       "it": "Preparare la partita"
     },
-    "durationSec": 65,
-    "sizeBytes": 1525403,
+    "durationSec": 65.4,
+    "sizeBytes": 1514378,
     "file": "setup.mp4",
     "poster": "setup.jpg",
     "tracks": {
@@ -38,8 +38,8 @@
       "fr": "setup.fr.vtt",
       "it": "setup.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T20:10:57.403Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:18:19.849Z"
   },
   {
     "id": "coin-toss",
@@ -154,8 +154,8 @@
       "fr": "Fin du match",
       "it": "Fine partita"
     },
-    "durationSec": 39.1,
-    "sizeBytes": 1125899,
+    "durationSec": 37.3,
+    "sizeBytes": 1014924,
     "file": "match-end.mp4",
     "poster": "match-end.jpg",
     "tracks": {
@@ -164,8 +164,8 @@
       "fr": "match-end.fr.vtt",
       "it": "match-end.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:08:08.551Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:29:08.730Z"
   },
   {
     "id": "corrections",
@@ -280,8 +280,8 @@
       "fr": "Continuer sur un autre appareil",
       "it": "Continuare su un altro dispositivo"
     },
-    "durationSec": 67.6,
-    "sizeBytes": 2310819,
+    "durationSec": 61.6,
+    "sizeBytes": 2203509,
     "file": "handover.mp4",
     "poster": "handover.jpg",
     "tracks": {
@@ -290,8 +290,8 @@
       "fr": "handover.fr.vtt",
       "it": "handover.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:20:19.816Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:24:15.004Z"
   },
   {
     "id": "sync-offline",
@@ -301,8 +301,8 @@
       "fr": "En ligne, hors ligne et synchronisation",
       "it": "Online, offline e sincronizzazione"
     },
-    "durationSec": 40.1,
-    "sizeBytes": 1247978,
+    "durationSec": 39.7,
+    "sizeBytes": 1231287,
     "file": "sync-offline.mp4",
     "poster": "sync-offline.jpg",
     "tracks": {
@@ -311,8 +311,8 @@
       "fr": "sync-offline.fr.vtt",
       "it": "sync-offline.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:17:35.212Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:05:43.400Z"
   },
   {
     "id": "install-updates",
@@ -323,7 +323,7 @@
       "it": "Installare e aggiornare"
     },
     "durationSec": 35.4,
-    "sizeBytes": 806857,
+    "sizeBytes": 723393,
     "file": "install-updates.mp4",
     "poster": "install-updates.jpg",
     "tracks": {
@@ -332,8 +332,8 @@
       "fr": "install-updates.fr.vtt",
       "it": "install-updates.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:23:28.839Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:21:43.232Z"
   },
   {
     "id": "first-match",
@@ -343,8 +343,8 @@
       "fr": "Ton premier match",
       "it": "La tua prima partita"
     },
-    "durationSec": 484,
-    "sizeBytes": 10739289,
+    "durationSec": 481.6,
+    "sizeBytes": 10519260,
     "file": "first-match.mp4",
     "poster": "first-match.jpg",
     "tracks": {
@@ -359,7 +359,7 @@
       "fr": "first-match.chapters.fr.vtt",
       "it": "first-match.chapters.it.vtt"
     },
-    "appVersion": "26.12.7",
-    "recordedAt": "2026-12-18T21:55:13.589Z"
+    "appVersion": "26.12.13",
+    "recordedAt": "2026-12-24T13:40:18.819Z"
   }
 ]

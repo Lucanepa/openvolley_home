@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:01.952
+00:00:00.000 --> 00:00:01.951
 L'appareil du marqueur (à gauche) tombe en panne ? Continue sur un autre (à droite).
 
 2
-00:00:02.002 --> 00:00:09.002
+00:00:02.001 --> 00:00:09.001
 Il faut le PIN du match ("Match" → "Afficher les codes PIN") et son numéro (en haut).
 
 3
-00:00:12.487 --> 00:00:19.487
+00:00:10.618 --> 00:00:16.871
 Sur l'autre appareil : "Restaurer le match", puis le numéro et le PIN du match.
 
 4
-00:00:19.904 --> 00:00:26.904
+00:00:16.921 --> 00:00:23.921
 "Rechercher les sauvegardes cloud", choisis le match, vérifie, "Confirmer la restauration".
 
 5
-00:00:30.806 --> 00:00:36.348
+00:00:25.903 --> 00:00:31.364
 L'appareil de droite tient le match. Celui de gauche est averti : "Tenu sur un autre appareil".
 
 6
-00:00:36.398 --> 00:00:39.046
+00:00:31.414 --> 00:00:33.764
 Pour reprendre sur le premier appareil : "Reprendre le match ici".
 
 7
-00:00:39.096 --> 00:00:44.869
+00:00:33.814 --> 00:00:39.133
 Il charge d'abord le score du serveur. Compare, puis "Oui, reprendre le match ici".
 
 8
-00:00:44.919 --> 00:00:51.919
+00:00:39.183 --> 00:00:46.183
 L'appareil de gauche reprend ; celui de droite s'arrête à sa prochaine action.

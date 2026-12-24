@@ -1,33 +1,33 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:01.952
+00:00:00.000 --> 00:00:01.951
 Das Gerät des Schreibers (links) fällt aus? Auf einem anderen (rechts) weiterführen.
 
 2
-00:00:02.002 --> 00:00:09.002
+00:00:02.001 --> 00:00:09.001
 Du brauchst die Spiel-PIN ("Spiel" → "PINs anzeigen") und die Spielnummer (oben).
 
 3
-00:00:12.487 --> 00:00:19.487
+00:00:10.618 --> 00:00:16.871
 Auf dem anderen Gerät: "Spiel wiederherstellen", dann Spielnummer und Spiel-PIN.
 
 4
-00:00:19.904 --> 00:00:26.904
+00:00:16.921 --> 00:00:23.921
 "Cloud-Backups suchen", Spiel wählen, prüfen, "Wiederherstellen".
 
 5
-00:00:30.806 --> 00:00:36.348
+00:00:25.903 --> 00:00:31.364
 Jetzt führt das rechte Gerät. Das linke erfährt es: "Auf einem anderen Gerät geführt".
 
 6
-00:00:36.398 --> 00:00:39.046
+00:00:31.414 --> 00:00:33.764
 Um wieder auf dem ersten Gerät zu führen: "Hier wieder übernehmen".
 
 7
-00:00:39.096 --> 00:00:44.869
+00:00:33.814 --> 00:00:39.133
 Es lädt zuerst den Spielstand vom Server. Vergleichen, dann "Ja, hier wieder übernehmen".
 
 8
-00:00:44.919 --> 00:00:51.919
+00:00:39.183 --> 00:00:46.183
 Das linke Gerät führt wieder; das rechte stoppt bei seiner nächsten Aktion.
