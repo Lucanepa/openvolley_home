@@ -1,5 +1,16 @@
 # Cloudflare Pages response headers (build.sh copies this file to dist/).
-#
+
+# Browser protection for every page: only the site's own files, no foreign
+# script, nobody may put a page in a frame. The one inline script (closes the
+# contents list on a phone; legal/build.mjs, support/build.mjs) is allowed by
+# its hash: test/headers.test.js fails when it changes. First in the file:
+# the guides below take the policy off again. 'unsafe-inline' for
+# styles: festive.js adds a <style>. connect-src: the contact form, /api/geo.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-hSdl1b7YYAHSRZoc/7tpeeHgI7LKKCW7nKiUPQjzzOA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://backend.openvolley.app; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
 # The OpenVolley app saves the guides and the help videos for offline use
 # ("Prepare for offline") and shows the videos' subtitles, so it reads these
 # files from another origin: app.openvolley.app in a browser, https://localhost
@@ -15,7 +26,9 @@
 /support/offline.json
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+# (a PDF opened by itself: the browser's own viewer may not work under a policy)
 /support/guides/*
+  ! Content-Security-Policy
   Access-Control-Allow-Origin: *
 /support/videos/*
   Access-Control-Allow-Origin: *
