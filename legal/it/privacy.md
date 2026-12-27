@@ -264,11 +264,12 @@ di Anthropic (sezione 15). Ci sono due modi, e Anthropic riceve cose diverse:
 - **Automaticamente, in forma anonima:** per un nuovo errore il mio server può
   passare una breve descrizione a Claude Code, che propone una correzione. Il
   mio server la rende prima anonima: contiene solo il tipo di errore, la
-  formulazione standard del browser (ogni altro messaggio d'errore viene
-  omesso), il file e la riga del programma, l'app, lo strumento e la sua
+  formulazione standard del browser, delle librerie del programma o della banca
+  dati (ogni altro messaggio d'errore viene omesso), il punto nel programma, l'app, lo strumento e la sua
   versione, il nome e la versione principale del sistema operativo e del
   browser, come funziona l'app, quante volte e su quanti dispositivi si è
-  verificato l'errore e un numero casuale dell'errore. **Non vengono mai
+  verificato l'errore, se è nuovo, se lo hanno segnalato solo dispositivi senza
+  account e un numero casuale dell'errore. **Non vengono mai
   trasmessi** il tuo account, i ruoli, le società, gli identificativi del
   dispositivo o della visita, la partita, la pagina o i passi prima
   dell'errore. La segnalazione stessa resta sul mio server in Svizzera.

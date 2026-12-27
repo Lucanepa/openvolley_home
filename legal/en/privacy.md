@@ -242,11 +242,12 @@ There are two ways, and they differ in what Anthropic receives:
 
 - **Automatically, anonymous:** for a new error my server can pass a short
   description to Claude Code, which proposes a correction. My server makes it
-  anonymous first: it contains only the kind of error, the browser's own
-  standard wording (any other error message is left out), the file and line in
-  the program, the app, the tool and its version, the name and main version of
+  anonymous first: it contains only the kind of error, the
+  standard wording of the browser, the program's libraries or the database (any
+  other error message is left out), the place in the program, the app, the tool and its version, the name and main version of
   the operating system and of the browser, how the app runs, how often the
-  error happened and on how many devices, and a random number of the error.
+  error happened and on how many devices, whether it is new, whether only
+  devices without an account reported it, and a random number of the error.
   **Never passed on** are your account, roles, clubs, identifiers of the device
   or the visit, the match, the page or the steps before the error. The report
   itself stays on my server in Switzerland.

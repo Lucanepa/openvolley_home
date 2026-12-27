@@ -283,11 +283,13 @@ chose :
 - **Automatiquement, de façon anonyme :** pour une nouvelle erreur, mon serveur
   peut transmettre une courte description à Claude Code, qui propose une
   correction. Mon serveur la rend d'abord anonyme : elle contient seulement le
-  type d'erreur, la formulation standard du navigateur (tout autre message
-  d'erreur est laissé de côté), le fichier et la ligne du programme,
+  type d'erreur, la formulation standard du navigateur, des bibliothèques du
+  programme ou de la base de données (tout autre message d'erreur est laissé de
+  côté), l'endroit dans le programme,
   l'application, l'outil et sa version, le nom et la version principale du
   système d'exploitation et du navigateur, la manière dont l'application
-  fonctionne, le nombre d'occurrences et d'appareils concernés, et un numéro
+  fonctionne, le nombre d'occurrences et d'appareils concernés, si elle est
+  nouvelle, si seuls des appareils sans compte l'ont signalée, et un numéro
   aléatoire de l'erreur. **Ne sont jamais transmis** ton compte, les rôles, les
   clubs, les identifiants de l'appareil ou de la visite, le match, la page ou les
   étapes avant l'erreur. Le rapport lui-même reste sur mon serveur en Suisse.

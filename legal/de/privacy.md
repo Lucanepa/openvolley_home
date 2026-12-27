@@ -271,11 +271,11 @@ Unterschiedliches:
 - **Automatisch, anonym:** Zu einem neuen Fehler kann mein Server eine kurze
   Beschreibung an Claude Code geben, das eine Korrektur vorschlägt. Mein Server
   macht sie vorher anonym: Sie enthält nur die Art des Fehlers, den
-  Standardwortlaut des Browsers (jede andere Fehlermeldung wird weggelassen),
-  Datei und Zeile im Programm, die App, das Werkzeug und seine Version, Name und
+  Standardwortlaut des Browsers, der Programmbibliotheken oder der Datenbank
+  (jede andere Fehlermeldung wird weggelassen), die Stelle im Programm, die App, das Werkzeug und seine Version, Name und
   Hauptversion des Betriebssystems und des Browsers, wie die App läuft, wie oft
-  und auf wie vielen Geräten der Fehler auftrat, und eine zufällige Nummer des
-  Fehlers. **Nie weitergegeben** werden dein Konto, Rollen, Vereine, Kennungen
+  und auf wie vielen Geräten der Fehler auftrat, ob er neu ist, ob ihn nur Geräte
+  ohne Konto gemeldet haben, und eine zufällige Nummer des Fehlers. **Nie weitergegeben** werden dein Konto, Rollen, Vereine, Kennungen
   des Geräts oder des Besuchs, das Spiel, die Seite oder die Schritte vor dem
   Fehler. Der Bericht selbst bleibt auf meinem Server in der Schweiz.
 - **Wenn ich einem Fehler selbst nachgehe:** Ich kann Claude Code zeigen, was
