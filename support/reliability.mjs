@@ -40,7 +40,7 @@ export const RELIABILITY = {
         id: 'goal',
         title: 'Our goal: 99.5% availability',
         text: 'We aim for the server to be available 99.5% of the time, measured per month. That is at most about 3.5 hours of downtime a month. This is a goal, not a guarantee: the terms of use promise no particular availability (section 7).',
-        more: 'We plan no maintenance during match times: Monday to Friday from 18:00, and all day on Saturday and Sunday (Swiss time). Urgent fixes are the exception.',
+        more: 'We plan no maintenance around a match: nothing from 2 hours before it until 2 hours after it. Urgent fixes are the exception.',
         actions: [{ label: 'Terms of use', href: '{terms}', icon: 'scale' }],
       },
       {
@@ -106,7 +106,7 @@ export const RELIABILITY = {
         id: 'goal',
         title: 'Unser Ziel: 99,5 % Verfügbarkeit',
         text: 'Wir wollen, dass der Server 99,5 % der Zeit erreichbar ist, gemessen pro Monat. Das sind höchstens etwa 3,5 Stunden Ausfall im Monat. Das ist ein Ziel, keine Garantie. Die Nutzungsbedingungen versprechen keine bestimmte Verfügbarkeit (Abschnitt 7).',
-        more: 'Wir planen keine Wartung in den Spielzeiten: montags bis freitags ab 18:00 Uhr und ganztags am Samstag und Sonntag (Schweizer Zeit). Dringende Korrekturen sind die Ausnahme.',
+        more: 'Rund um ein Spiel planen wir keine Wartung: nichts ab 2 Stunden vorher bis 2 Stunden nachher. Dringende Korrekturen sind die Ausnahme.',
         actions: [{ label: 'Nutzungsbedingungen', href: '{terms}', icon: 'scale' }],
       },
       {
@@ -172,7 +172,7 @@ export const RELIABILITY = {
         id: 'goal',
         title: 'Notre objectif : 99,5 % de disponibilité',
         text: 'Nous visons une disponibilité du serveur de 99,5 % du temps, mesurée par mois. Cela représente au maximum environ 3,5 heures d’indisponibilité par mois. C’est un objectif, pas une garantie : les conditions d’utilisation ne promettent aucune disponibilité précise (section 7).',
-        more: 'Nous ne prévoyons aucune maintenance pendant les matchs : du lundi au vendredi dès 18 h 00, et toute la journée le samedi et le dimanche (heure suisse). Les corrections urgentes font exception.',
+        more: 'Nous ne prévoyons aucune maintenance autour d’un match : rien de 2 heures avant jusqu’à 2 heures après. Les corrections urgentes font exception.',
         actions: [{ label: 'Conditions d’utilisation', href: '{terms}', icon: 'scale' }],
       },
       {
@@ -238,7 +238,7 @@ export const RELIABILITY = {
         id: 'goal',
         title: 'Il nostro obiettivo: disponibilità del 99,5 %',
         text: 'Puntiamo a una disponibilità del server del 99,5 % del tempo, misurata ogni mese. Significa al massimo circa 3,5 ore di interruzione al mese. È un obiettivo, non una garanzia: le condizioni d’uso non promettono una disponibilità precisa (sezione 7).',
-        more: 'Non pianifichiamo manutenzioni durante le partite: dal lunedì al venerdì dalle 18:00, e tutto il giorno il sabato e la domenica (ora svizzera). Le correzioni urgenti fanno eccezione.',
+        more: 'Non pianifichiamo manutenzioni attorno a una gara: niente da 2 ore prima fino a 2 ore dopo. Le correzioni urgenti fanno eccezione.',
         actions: [{ label: 'Condizioni d’uso', href: '{terms}', icon: 'scale' }],
       },
       {
